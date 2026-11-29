@@ -13,12 +13,12 @@
   "level": "SV  Lv.?",
   "name": "SOAP MUMMIES",
   "preview": "https://phira.5wyxi.com/files/f8b131be-f849-4eae-b58b-8df239641277",
-  "ranked": false,
-  "rating": 0.8457702,
-  "ratingCount": 37,
+  "ranked": true,
+  "rating": 0.8438042,
+  "ratingCount": 53,
   "reviewed": true,
-  "stable": false,
-  "stableRequest": true,
+  "stable": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],
