@@ -1,6 +1,93 @@
 {
-  "count": 3428,
+  "count": 3431,
   "results": [
+    {
+      "id": 85938,
+      "name": "Destroyer",
+      "level": "4K Destroyer Lv.28",
+      "difficulty": 6.6999993,
+      "charter": "YMEA vs. 冷影",
+      "composer": "Le Dos-on/Tlahuizcalpantecuhtli",
+      "illustrator": "UK",
+      "description": "这个谱我重新翻改了一遍，也可以算是我自己写的谱。这个冷影dump起来了\n@尘晰常间#4379248（合作）\n\nmingancinimasile\n",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/540d4401-6bcc-4989-ae84-a06e11ac43cd",
+      "preview": "https://phira.5wyxi.com/files/488e90d7-2e1f-4068-bf32-7b6780d413cd",
+      "file": "https://phira.5wyxi.com/files/8d5ad7c9-ffd8-4dbe-ad1b-70e359ae0402",
+      "uploader": 4477288,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.8423025,
+      "ratingCount": 0,
+      "created": "2026-12-02T13:39:02.138844Z",
+      "updated": "2026-12-02T15:18:44.202717635Z",
+      "chartUpdated": "2026-12-02T13:39:02.138844Z",
+      "hidden": false
+    },
+    {
+      "id": 85817,
+      "name": "蒼の音階",
+      "level": "4k Lv.31",
+      "difficulty": 10.0,
+      "charter": "尘晰",
+      "composer": "涼海ネモ",
+      "illustrator": "",
+      "description": "写的一个很有趣的4k谱 添加了很多自己的想法 感觉还不错～大概5dan吧？写了挺多小零食，没固定键型～@若风三问#1269426 负责了尾杀一点的采音，其他由尘晰一人完成，感谢各位的游玩，还请大家五星支持一下喵～新手就不要轻易尝试啦……",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/de3f1339-e6d4-4074-81d5-797f385f4a92",
+      "preview": "https://phira.5wyxi.com/files/d4a18a59-9102-44ea-8bc4-6f0b90b7e8be",
+      "file": "https://phira.5wyxi.com/files/a2f55c17-8f8f-4a7d-bfcf-25d846c0e4f8",
+      "uploader": 4379248,
+      "tags": [
+        "4k",
+        "plain"
+      ],
+      "rating": 0.9068022,
+      "ratingCount": 0,
+      "created": "2026-11-30T15:58:58.543792Z",
+      "updated": "2026-12-02T13:20:14.479810869Z",
+      "chartUpdated": "2026-11-30T15:58:58.543792Z",
+      "hidden": false
+    },
+    {
+      "id": 85880,
+      "name": "笙 · 宴",
+      "level": "Flourish Lv.11",
+      "difficulty": 11.0,
+      "charter": "TEC109",
+      "composer": "Daliy天利",
+      "illustrator": "芝士帽",
+      "description": "本人上传\n1011/2300，98.19%\n双指低难谱面，多指谨慎游玩",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/541f07fb-f527-44eb-a2e4-1939f32c825c",
+      "preview": "https://phira.5wyxi.com/files/48f9de6b-b47a-44fc-9786-5fbe98f079da",
+      "file": "https://phira.5wyxi.com/files/f9a19181-c43f-404d-95cb-8b5ec3f1d907",
+      "uploader": 3992187,
+      "tags": [
+        "滚动的天空",
+        "DFC",
+        "叠",
+        "技",
+        "研究",
+        "plain"
+      ],
+      "rating": 0.82499236,
+      "ratingCount": 0,
+      "created": "2026-12-01T14:46:35.526935Z",
+      "updated": "2026-12-02T00:16:01.151658797Z",
+      "chartUpdated": "2026-12-01T14:46:35.526935Z",
+      "hidden": false
+    },
     {
       "id": 85827,
       "name": "异星对决",
@@ -27,7 +114,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.7482895,
+      "rating": 0.8775407,
       "ratingCount": 0,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443497Z",
@@ -55,7 +142,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.85501283,
+      "rating": 0.90056545,
       "ratingCount": 0,
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969894Z",
@@ -82,7 +169,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94780153,
+      "rating": 0.94701415,
       "ratingCount": 0,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851007Z",
@@ -110,7 +197,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.88804096,
+      "rating": 0.89731246,
       "ratingCount": 0,
       "created": "2026-11-23T13:15:47.504419Z",
       "updated": "2026-11-26T13:26:12.293636556Z",
@@ -168,7 +255,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.7773834,
+      "rating": 0.76872563,
       "ratingCount": 0,
       "created": "2026-07-19T09:17:58.376002Z",
       "updated": "2026-11-23T16:09:26.615059823Z",
@@ -222,7 +309,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.85810226,
+      "rating": 0.8725438,
       "ratingCount": 0,
       "created": "2026-08-24T14:26:11.996530Z",
       "updated": "2026-11-23T12:37:42.972445525Z",
@@ -249,7 +336,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.93675095,
+      "rating": 0.93989134,
       "ratingCount": 0,
       "created": "2026-02-12T07:08:37.582787Z",
       "updated": "2026-11-23T12:27:35.224530355Z",
@@ -338,7 +425,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.78191245,
+      "rating": 0.7803696,
       "ratingCount": 0,
       "created": "2026-11-20T10:51:42.861057Z",
       "updated": "2026-11-21T12:20:17.538679555Z",
@@ -371,7 +458,7 @@
         "Tea",
         "plain"
       ],
-      "rating": 0.8879031,
+      "rating": 0.89492923,
       "ratingCount": 0,
       "created": "2026-11-20T14:25:28.653901Z",
       "updated": "2026-11-20T14:38:42.488253334Z",
@@ -398,7 +485,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89919895,
+      "rating": 0.89784294,
       "ratingCount": 0,
       "created": "2026-11-20T06:24:12.060125Z",
       "updated": "2026-11-20T11:34:47.217904994Z",
@@ -427,7 +514,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.81950647,
+      "rating": 0.8246505,
       "ratingCount": 0,
       "created": "2026-11-11T09:27:32.704857Z",
       "updated": "2026-11-20T10:11:07.494664018Z",
@@ -460,7 +547,7 @@
         "Tea",
         "plain"
       ],
-      "rating": 0.8778362,
+      "rating": 0.88649786,
       "ratingCount": 0,
       "created": "2026-10-30T17:05:14.718122Z",
       "updated": "2026-11-19T18:58:25.176536Z",
@@ -518,7 +605,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9399921,
+      "rating": 0.93895465,
       "ratingCount": 0,
       "created": "2026-11-13T14:34:29.078083Z",
       "updated": "2026-11-19T15:00:07.517120527Z",
@@ -545,7 +632,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8963477,
+      "rating": 0.89966613,
       "ratingCount": 14,
       "created": "2026-11-17T13:20:00.732063Z",
       "updated": "2026-11-19T09:59:48.253268Z",
@@ -572,7 +659,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9502187,
+      "rating": 0.9513809,
       "ratingCount": 19,
       "created": "2025-11-19T12:30:34.185621Z",
       "updated": "2026-11-19T01:41:57.790402Z",
@@ -661,7 +748,7 @@
         "电信宽带",
         "plain"
       ],
-      "rating": 0.923757,
+      "rating": 0.92143464,
       "ratingCount": 104,
       "created": "2025-07-26T06:47:31.574183Z",
       "updated": "2026-11-19T01:38:36.940955533Z",
@@ -690,7 +777,7 @@
         "emo",
         "plain"
       ],
-      "rating": 0.94047904,
+      "rating": 0.9403747,
       "ratingCount": 729,
       "created": "2025-07-16T04:40:55.550182Z",
       "updated": "2026-11-19T01:37:33.392591433Z",
@@ -776,95 +863,11 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9459824,
+      "rating": 0.94611424,
       "ratingCount": 358,
       "created": "2024-09-15T23:41:48.882693Z",
       "updated": "2026-11-19T01:33:55.909039270Z",
       "chartUpdated": "2024-09-15T23:41:48.882693Z",
-      "hidden": false
-    },
-    {
-      "id": 84384,
-      "name": "午前1時39分にdieにたい",
-      "level": "4K Lv.纵",
-      "difficulty": 20.0,
-      "charter": "世一涩/柚_子/shaowu",
-      "composer": "Magens",
-      "illustrator": "AUT",
-      "description": "已经过所有谱师同意，神曲粉扑\n三位大粉谱师齐聚一堂只为让你吃上最纯真的史\n@shaowu#1597616 （吉祥物）@Phira世一柚#4331640（负责前后）",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/133432f9-b0fd-4c73-a285-eb09ab5d48e7",
-      "preview": "https://phira.5wyxi.com/files/40faa5ed-adc2-4c1f-b7b9-6398c8f438a9",
-      "file": "https://phira.5wyxi.com/files/6f0d1c36-6f7c-4f66-ba5f-0a7620c44057",
-      "uploader": 4331547,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.85655105,
-      "ratingCount": 0,
-      "created": "2026-11-18T16:22:17.474618Z",
-      "updated": "2026-11-18T23:43:50.058940700Z",
-      "chartUpdated": "2026-11-18T16:22:17.474618Z",
-      "hidden": false
-    },
-    {
-      "id": 83524,
-      "name": "Rose Quartz",
-      "level": "4k Rainy Alley Lv.32",
-      "difficulty": 30.0,
-      "charter": "DIZzY",
-      "composer": "SHIKI",
-      "illustrator": "UK",
-      "description": "各位好这里是DIZzY\n此谱为雨巷/Rainy Alley 集谱面\n谢谢各位的支持与喜爱 目前选曲已全部确定 会保持高效产出 大家敬请期待！\n实时更新请留意b站/phira搜索DIZzY（RainyAlley或雨巷也可以）\n石英真的很好听！尾杀结束的有点仓促我还在想要不要留白来着hhh\n@DIZzY#2326063（后半段编写 配置修改）\n@naoqian#1758649（前中段基础配置编写）\n——————\nB站：ResoNancE27\nDy：S.R",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/1e8a039f-155f-4bd7-a1fa-54b2006d5a41",
-      "preview": "https://phira.5wyxi.com/files/6f6261b8-e9bd-492b-b5cb-9a65bb2be173",
-      "file": "https://phira.5wyxi.com/files/2800fa09-dffd-41fd-a410-e630cc531f4f",
-      "uploader": 1758649,
-      "tags": [
-        "4k",
-        "雨巷集",
-        "RainyAlley",
-        "plain"
-      ],
-      "rating": 0.95463544,
-      "ratingCount": 9,
-      "created": "2026-11-09T15:16:32.162762Z",
-      "updated": "2026-11-18T14:01:16.635483Z",
-      "chartUpdated": "2026-11-09T15:16:32.162762Z",
-      "hidden": false
-    },
-    {
-      "id": 82119,
-      "name": "Bite！咬合力(REDALICE Remix)",
-      "level": "Jack δ",
-      "difficulty": 20.0,
-      "charter": "ColdSnow",
-      "composer": "REDALICE",
-      "illustrator": "Convert by MVP",
-      "description": null,
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/7050bb8b-e590-4c4e-9520-2efe6f89d00d",
-      "preview": "https://phira.5wyxi.com/files/f4797993-6f5b-468c-8451-55807a716acc",
-      "file": "https://phira.5wyxi.com/files/f87ea7be-f700-4232-950f-5baeb886b8da",
-      "uploader": 2420,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.8927294,
-      "ratingCount": 2,
-      "created": "2026-10-25T06:30:08.531887Z",
-      "updated": "2026-11-18T10:45:50.711681Z",
-      "chartUpdated": "2026-10-25T06:30:08.531887Z",
       "hidden": false
     }
   ]
