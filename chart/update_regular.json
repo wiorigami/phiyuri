@@ -2,6 +2,60 @@
   "count": 9810,
   "results": [
     {
+      "id": 85844,
+      "name": "In the Rain",
+      "level": "IN Lv.10",
+      "difficulty": 10.0,
+      "charter": "YuaNxu&软雪Reaser",
+      "composer": "Jérémy Zag/Noam Kaniel",
+      "illustrator": "",
+      "description": "谱师：\nYuaNxu （配置动效）\n@软雪Reaser#1267792（剧情板创作）\n选曲为《Ladybug》动漫第一季第二集雨中递伞的背景音乐\n解锁动画剪了一点原片进去´◡`",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/785ab874-eeec-4e60-876b-29d0ccb807be",
+      "preview": "https://phira.5wyxi.com/files/80c34040-d58d-48be-bf47-0187e637bb40",
+      "file": "https://phira.5wyxi.com/files/e5eac720-ec3d-4dc2-ab35-2ff302bc4f68",
+      "uploader": 595411,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.901361,
+      "ratingCount": 0,
+      "created": "2026-12-01T05:58:35.912014Z",
+      "updated": "2026-12-02T15:18:55.153989309Z",
+      "chartUpdated": "2026-12-01T05:58:35.912014Z",
+      "hidden": false
+    },
+    {
+      "id": 85949,
+      "name": "Time Machine",
+      "level": "IN Lv.9",
+      "difficulty": 9.0,
+      "charter": "YSTAR-T",
+      "composer": "Michelangelo Apanay/aren park",
+      "illustrator": "YSTAR-T+Original",
+      "description": "谱师本人上传\r\n物量 700\r\n定数 7.5\r\nTime Machine谱面追加IN难度",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/96f4526a-eecf-4358-8fbd-91e424077f3a",
+      "preview": "https://phira.5wyxi.com/files/88dbd7f0-2f21-49b1-89ed-673be8670236",
+      "file": "https://phira.5wyxi.com/files/bff82913-8545-436e-81a9-487e7c9a9605",
+      "uploader": 1213694,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9450935,
+      "ratingCount": 0,
+      "created": "2026-12-02T14:45:23.407942Z",
+      "updated": "2026-12-02T14:50:08.644847442Z",
+      "chartUpdated": "2026-12-02T14:45:23.407942Z",
+      "hidden": false
+    },
+    {
       "id": 85843,
       "name": "アフター・フレーバー",
       "level": "IN Lv.15 ",
@@ -21,7 +75,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8257998,
+      "rating": 0.89639,
       "ratingCount": 0,
       "created": "2026-12-01T05:10:46.848837Z",
       "updated": "2026-12-01T13:28:10.844272529Z",
@@ -48,39 +102,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9171176,
-      "ratingCount": 0,
+      "rating": 0.92361194,
+      "ratingCount": 56,
       "created": "2026-11-27T16:28:51.625340Z",
-      "updated": "2026-12-01T02:46:51.075807239Z",
+      "updated": "2026-12-01T02:46:51.075807Z",
       "chartUpdated": "2026-11-27T16:28:51.625340Z",
-      "hidden": false
-    },
-    {
-      "id": 85628,
-      "name": "℉",
-      "level": "Fahrenheit Lv.18",
-      "difficulty": 18.400002,
-      "charter": "屑是小萌新",
-      "composer": "DJ Raisei",
-      "illustrator": "mary",
-      "description": "本人上传\n新人初谱 很烂 很烂",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/fa799c3e-a094-434c-8d4f-cc1e1235f359",
-      "preview": "https://phira.5wyxi.com/files/cceb0750-885e-4ce5-b009-c18ad2fe6eb3",
-      "file": "https://phira.5wyxi.com/files/1bc98e58-b793-4324-8700-7fced070df2c",
-      "uploader": 4353150,
-      "tags": [
-        "键盘",
-        "regular"
-      ],
-      "rating": 0.80508715,
-      "ratingCount": 0,
-      "created": "2026-11-29T05:56:18.999872Z",
-      "updated": "2026-11-30T17:38:20.290760985Z",
-      "chartUpdated": "2026-11-29T05:56:18.999872Z",
       "hidden": false
     },
     {
@@ -103,7 +129,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.96433836,
+      "rating": 0.9611706,
       "ratingCount": 0,
       "created": "2026-11-30T10:09:17.496119Z",
       "updated": "2026-11-30T15:45:07.614635227Z",
@@ -133,7 +159,7 @@
         "看到这个的是给",
         "regular"
       ],
-      "rating": 0.8690847,
+      "rating": 0.8646664,
       "ratingCount": 0,
       "created": "2026-11-30T05:51:05.275607Z",
       "updated": "2026-11-30T12:44:53.588921642Z",
@@ -160,7 +186,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.81853515,
+      "rating": 0.82004803,
       "ratingCount": 0,
       "created": "2026-11-29T12:10:22.609678Z",
       "updated": "2026-11-29T13:52:32.545221503Z",
@@ -187,7 +213,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8876241,
+      "rating": 0.8715031,
       "ratingCount": 6,
       "created": "2026-11-29T12:54:20.375505Z",
       "updated": "2026-11-29T13:52:23.755977Z",
@@ -214,7 +240,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8532249,
+      "rating": 0.87171215,
       "ratingCount": 0,
       "created": "2026-11-29T11:50:04.332031Z",
       "updated": "2026-11-29T12:41:55.095819233Z",
@@ -241,7 +267,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88483775,
+      "rating": 0.89217985,
       "ratingCount": 0,
       "created": "2026-10-21T14:45:11.097489Z",
       "updated": "2026-11-29T12:41:40.991614110Z",
@@ -268,7 +294,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94049233,
+      "rating": 0.94282234,
       "ratingCount": 0,
       "created": "2026-07-26T04:28:16.970802Z",
       "updated": "2026-11-29T12:41:14.213484786Z",
@@ -295,7 +321,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92505664,
+      "rating": 0.92764336,
       "ratingCount": 0,
       "created": "2026-11-28T06:03:21.919723Z",
       "updated": "2026-11-29T10:40:53.355680542Z",
@@ -322,7 +348,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9355476,
+      "rating": 0.9452284,
       "ratingCount": 12,
       "created": "2026-11-28T14:54:17.360795Z",
       "updated": "2026-11-29T08:00:01.515529Z",
@@ -349,7 +375,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9274544,
+      "rating": 0.9295784,
       "ratingCount": 231,
       "created": "2026-11-22T12:57:10.690017Z",
       "updated": "2026-11-29T05:14:18.756141013Z",
@@ -376,7 +402,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90618414,
+      "rating": 0.90777797,
       "ratingCount": 83,
       "created": "2026-11-29T02:34:53.241676Z",
       "updated": "2026-11-29T03:36:30.460467Z",
@@ -403,7 +429,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9224911,
+      "rating": 0.92311513,
       "ratingCount": 6,
       "created": "2026-11-28T18:55:23.379517Z",
       "updated": "2026-11-29T02:13:53.472065Z",
@@ -430,7 +456,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9540682,
+      "rating": 0.95539695,
       "ratingCount": 0,
       "created": "2026-11-28T01:02:42.356343Z",
       "updated": "2026-11-29T02:07:21.429631138Z",
@@ -463,7 +489,7 @@
         "协调",
         "regular"
       ],
-      "rating": 0.9428881,
+      "rating": 0.94028705,
       "ratingCount": 0,
       "created": "2026-11-23T13:59:37.794891Z",
       "updated": "2026-11-28T15:33:00.136877405Z",
@@ -490,7 +516,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8993734,
+      "rating": 0.9033205,
       "ratingCount": 43,
       "created": "2026-11-15T16:19:58.472134Z",
       "updated": "2026-11-28T12:26:16.160315Z",
@@ -517,38 +543,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9239015,
+      "rating": 0.92035586,
       "ratingCount": 0,
       "created": "2026-11-28T11:41:08.320960Z",
       "updated": "2026-11-28T11:42:48.013210Z",
       "chartUpdated": "2026-11-28T11:41:08.320960Z",
-      "hidden": false
-    },
-    {
-      "id": 85383,
-      "name": "小鳥",
-      "level": "IN Lv.8",
-      "difficulty": 8.0,
-      "charter": "YSTAR-T",
-      "composer": "延续痛",
-      "illustrator": "CN",
-      "description": "谱师本人上传\r\n已经获得延续痛本人许可，并且他非常开心\r\n物量 518\r\n定数 8.0\r\n二心",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/5b2bd59c-432f-48c8-a7f6-f5ca3d8a7ccb",
-      "preview": "https://phira.5wyxi.com/files/3eca646f-2ca6-4a73-8086-46fb067bcd93",
-      "file": "https://phira.5wyxi.com/files/95cfbf7d-ee80-4b12-9ddf-1e977fd3ba47",
-      "uploader": 1213694,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9008257,
-      "ratingCount": 0,
-      "created": "2026-11-28T03:36:53.497273Z",
-      "updated": "2026-11-28T03:41:27.146585001Z",
-      "chartUpdated": "2026-11-28T03:36:53.497273Z",
       "hidden": false
     },
     {
@@ -571,7 +570,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9131885,
+      "rating": 0.9084216,
       "ratingCount": 0,
       "created": "2026-11-28T02:36:04.273927Z",
       "updated": "2026-11-28T02:49:45.815924Z",
@@ -598,7 +597,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.84816754,
+      "rating": 0.8546175,
       "ratingCount": 0,
       "created": "2026-09-25T08:45:37.809600Z",
       "updated": "2026-11-27T15:48:22.531777014Z",
@@ -627,7 +626,7 @@
         "CHUNITHM",
         "regular"
       ],
-      "rating": 0.88376856,
+      "rating": 0.8837247,
       "ratingCount": 200,
       "created": "2026-10-04T03:11:51.818261Z",
       "updated": "2026-11-27T15:46:57.915692064Z",
@@ -654,7 +653,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.864695,
+      "rating": 0.87250555,
       "ratingCount": 46,
       "created": "2026-09-15T15:26:20.324975Z",
       "updated": "2026-11-27T15:46:43.948064Z",
@@ -681,7 +680,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9033679,
+      "rating": 0.90158725,
       "ratingCount": 0,
       "created": "2026-11-26T07:39:14.042207Z",
       "updated": "2026-11-27T10:48:40.869701703Z",
@@ -708,7 +707,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9194337,
+      "rating": 0.920784,
       "ratingCount": 296,
       "created": "2026-11-25T14:11:40.380884Z",
       "updated": "2026-11-26T15:09:50.328063Z",
@@ -735,7 +734,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90552247,
+      "rating": 0.91037995,
       "ratingCount": 0,
       "created": "2026-08-08T15:14:09.655915Z",
       "updated": "2026-11-26T13:17:45.230624850Z",
@@ -764,7 +763,7 @@
         "科学",
         "regular"
       ],
-      "rating": 0.9233773,
+      "rating": 0.91999555,
       "ratingCount": 0,
       "created": "2026-11-21T16:06:52.713908Z",
       "updated": "2026-11-26T13:07:11.924304249Z",
@@ -791,7 +790,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9010906,
+      "rating": 0.90212977,
       "ratingCount": 0,
       "created": "2026-11-01T02:09:26.096719Z",
       "updated": "2026-11-26T06:14:17.493512723Z",
@@ -818,7 +817,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9207589,
+      "rating": 0.9245607,
       "ratingCount": 0,
       "created": "2026-11-16T12:10:25.228191Z",
       "updated": "2026-11-26T06:13:35.109535156Z",
