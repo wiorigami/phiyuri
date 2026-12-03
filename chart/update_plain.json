@@ -2,6 +2,35 @@
   "count": 3431,
   "results": [
     {
+      "id": 84236,
+      "name": "BUZZ CUTZ",
+      "level": "おんがく Lv.18",
+      "difficulty": 18.6,
+      "charter": "绮汐",
+      "composer": "TWC Sound Team \"Strike Back Squad\"",
+      "illustrator": "Hiro/celestial",
+      "description": "首先非常感谢两位对谱面提出的建议：\nJu1uo\nZENITH_UZQueen\n\n——————————\n\n这是第三张我独立完成的纯配置，配置想了也挺久的，还算较为创新吧，整体手感和衔接之类的还有所欠缺，以我现在的谱力要改比较困难，故先进行上传\n\n我是因为这首歌才开始听Hyperflip的，我非常喜欢这首歌，所以在几个月前就脑子一热打算写，但是这歌比我前两张总时长还要长一倍，中途放弃了一段时间，但是我想了想，这里面还有很多我想写的段落没写，于是我又爬起来补完了。\n\n——————————\n\n基本信息：\n时长：10分2秒\nBPM：193\n难度：AT.18.6\n歌曲来源：osu！TWC2025 Grand Finals Tiebreaker\n曲师：7_7/A2/akimalo/Aquestion/Chinatsu/DJ Raisei/fuluca/maezawa/Negimiso/Sar7\n画师：Hiro/celestial\n\n——————————\n\n最后，祝你游玩愉快！\n不要放弃音乐，它随时伴你左右！",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/45057b6f-3919-4e2b-9814-d23697341194",
+      "preview": "https://phira.5wyxi.com/files/f1e784ed-399d-4a43-b24a-06102df71ecc",
+      "file": "https://phira.5wyxi.com/files/3fb0c9cd-6e76-4005-b257-84889b3c4815",
+      "uploader": 301718,
+      "tags": [
+        "键盘",
+        "高难",
+        "plain"
+      ],
+      "rating": 0.8343682,
+      "ratingCount": 0,
+      "created": "2026-11-16T14:04:57.743459Z",
+      "updated": "2026-12-02T22:02:49.576681959Z",
+      "chartUpdated": "2026-11-16T14:04:57.743459Z",
+      "hidden": false
+    },
+    {
       "id": 85938,
       "name": "Destroyer",
       "level": "4K Destroyer Lv.28",
@@ -21,7 +50,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8423025,
+      "rating": 0.90628725,
       "ratingCount": 0,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717635Z",
@@ -49,7 +78,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9068022,
+      "rating": 0.9395563,
       "ratingCount": 0,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810869Z",
@@ -81,7 +110,7 @@
         "研究",
         "plain"
       ],
-      "rating": 0.82499236,
+      "rating": 0.8482453,
       "ratingCount": 0,
       "created": "2026-12-01T14:46:35.526935Z",
       "updated": "2026-12-02T00:16:01.151658797Z",
@@ -114,7 +143,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.8775407,
+      "rating": 0.9098538,
       "ratingCount": 0,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443497Z",
@@ -142,7 +171,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.90056545,
+      "rating": 0.872993,
       "ratingCount": 0,
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969894Z",
@@ -169,7 +198,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94701415,
+      "rating": 0.94405407,
       "ratingCount": 0,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851007Z",
@@ -197,7 +226,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.89731246,
+      "rating": 0.8930975,
       "ratingCount": 0,
       "created": "2026-11-23T13:15:47.504419Z",
       "updated": "2026-11-26T13:26:12.293636556Z",
@@ -226,7 +255,7 @@
         "大键盘",
         "plain"
       ],
-      "rating": 0.89955056,
+      "rating": 0.9024864,
       "ratingCount": 0,
       "created": "2026-11-24T17:29:23.323013Z",
       "updated": "2026-11-25T14:07:54.681838041Z",
@@ -309,7 +338,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8725438,
+      "rating": 0.8764232,
       "ratingCount": 0,
       "created": "2026-08-24T14:26:11.996530Z",
       "updated": "2026-11-23T12:37:42.972445525Z",
@@ -336,7 +365,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.93989134,
+      "rating": 0.94183713,
       "ratingCount": 0,
       "created": "2026-02-12T07:08:37.582787Z",
       "updated": "2026-11-23T12:27:35.224530355Z",
@@ -485,7 +514,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89784294,
+      "rating": 0.897924,
       "ratingCount": 0,
       "created": "2026-11-20T06:24:12.060125Z",
       "updated": "2026-11-20T11:34:47.217904994Z",
@@ -605,7 +634,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.93895465,
+      "rating": 0.93627477,
       "ratingCount": 0,
       "created": "2026-11-13T14:34:29.078083Z",
       "updated": "2026-11-19T15:00:07.517120527Z",
@@ -632,7 +661,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89966613,
+      "rating": 0.89928484,
       "ratingCount": 14,
       "created": "2026-11-17T13:20:00.732063Z",
       "updated": "2026-11-19T09:59:48.253268Z",
@@ -659,7 +688,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9513809,
+      "rating": 0.9523755,
       "ratingCount": 19,
       "created": "2025-11-19T12:30:34.185621Z",
       "updated": "2026-11-19T01:41:57.790402Z",
@@ -686,7 +715,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8739888,
+      "rating": 0.87197167,
       "ratingCount": 0,
       "created": "2025-11-18T17:12:36.593929Z",
       "updated": "2026-11-19T01:41:47.350418289Z",
@@ -748,7 +777,7 @@
         "电信宽带",
         "plain"
       ],
-      "rating": 0.92143464,
+      "rating": 0.921298,
       "ratingCount": 104,
       "created": "2025-07-26T06:47:31.574183Z",
       "updated": "2026-11-19T01:38:36.940955533Z",
@@ -777,7 +806,7 @@
         "emo",
         "plain"
       ],
-      "rating": 0.9403747,
+      "rating": 0.94051963,
       "ratingCount": 729,
       "created": "2025-07-16T04:40:55.550182Z",
       "updated": "2026-11-19T01:37:33.392591433Z",
@@ -836,38 +865,11 @@
         "5",
         "plain"
       ],
-      "rating": 0.9370056,
+      "rating": 0.93548256,
       "ratingCount": 78,
       "created": "2025-03-23T02:21:48.864829Z",
       "updated": "2026-11-19T01:35:57.887515521Z",
       "chartUpdated": "2026-11-19T01:35:57.887515521Z",
-      "hidden": false
-    },
-    {
-      "id": 27737,
-      "name": "動いてないのに暑いよ(quilt heron remix)",
-      "level": "4K Lv.22",
-      "difficulty": 22.0,
-      "charter": "一花依世界",
-      "composer": "quilt heron",
-      "illustrator": "",
-      "description": "哔站关注—花一世界，新人初谱",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/1ca03ea9-4cae-44b2-b871-8ab6bfe31aa7",
-      "preview": "https://phira.5wyxi.com/files/40601eab-e1b2-4b19-a5cb-93cf3072a63b",
-      "file": "https://phira.5wyxi.com/files/1c2f44ab-b5f2-4ee6-8ceb-0f60597de7a7",
-      "uploader": 246551,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.94611424,
-      "ratingCount": 358,
-      "created": "2024-09-15T23:41:48.882693Z",
-      "updated": "2026-11-19T01:33:55.909039270Z",
-      "chartUpdated": "2024-09-15T23:41:48.882693Z",
       "hidden": false
     }
   ]
