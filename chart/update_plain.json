@@ -2,6 +2,33 @@
   "count": 3431,
   "results": [
     {
+      "id": 15698,
+      "name": "有兽焉主题曲",
+      "level": "4K",
+      "difficulty": 30.0,
+      "charter": "喜食天禄",
+      "composer": "洛天依",
+      "illustrator": "",
+      "description": "b站@喜食天禄",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/96fd250a-5cf2-4fff-8e1c-020845072bb4",
+      "preview": "https://phira.5wyxi.com/files/bbc3236f-5fc2-4a0b-97d3-ee476f83b978",
+      "file": "https://phira.5wyxi.com/files/417fddb7-c31d-4fee-940a-5bf1c1c5db00",
+      "uploader": 4797,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.92625195,
+      "ratingCount": 109,
+      "created": "2024-02-15T01:19:41.719670Z",
+      "updated": "2026-12-04T04:15:47.637103997Z",
+      "chartUpdated": "2024-02-15T01:19:41.719670Z",
+      "hidden": false
+    },
+    {
       "id": 84236,
       "name": "BUZZ CUTZ",
       "level": "おんがく Lv.18",
@@ -23,7 +50,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.8343682,
+      "rating": 0.83848566,
       "ratingCount": 0,
       "created": "2026-11-16T14:04:57.743459Z",
       "updated": "2026-12-02T22:02:49.576681959Z",
@@ -50,7 +77,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.90628725,
+      "rating": 0.92270166,
       "ratingCount": 0,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717635Z",
@@ -78,7 +105,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9395563,
+      "rating": 0.94250154,
       "ratingCount": 0,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810869Z",
@@ -110,7 +137,7 @@
         "研究",
         "plain"
       ],
-      "rating": 0.8482453,
+      "rating": 0.8433913,
       "ratingCount": 0,
       "created": "2026-12-01T14:46:35.526935Z",
       "updated": "2026-12-02T00:16:01.151658797Z",
@@ -171,7 +198,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.872993,
+      "rating": 0.880631,
       "ratingCount": 0,
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969894Z",
@@ -198,7 +225,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94405407,
+      "rating": 0.9444204,
       "ratingCount": 0,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851007Z",
@@ -226,7 +253,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.8930975,
+      "rating": 0.89644045,
       "ratingCount": 0,
       "created": "2026-11-23T13:15:47.504419Z",
       "updated": "2026-11-26T13:26:12.293636556Z",
@@ -365,7 +392,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94183713,
+      "rating": 0.94276375,
       "ratingCount": 0,
       "created": "2026-02-12T07:08:37.582787Z",
       "updated": "2026-11-23T12:27:35.224530355Z",
@@ -454,7 +481,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.7803696,
+      "rating": 0.78243124,
       "ratingCount": 0,
       "created": "2026-11-20T10:51:42.861057Z",
       "updated": "2026-11-21T12:20:17.538679555Z",
@@ -543,7 +570,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.8246505,
+      "rating": 0.8012036,
       "ratingCount": 0,
       "created": "2026-11-11T09:27:32.704857Z",
       "updated": "2026-11-20T10:11:07.494664018Z",
@@ -634,7 +661,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.93627477,
+      "rating": 0.9344907,
       "ratingCount": 0,
       "created": "2026-11-13T14:34:29.078083Z",
       "updated": "2026-11-19T15:00:07.517120527Z",
@@ -661,7 +688,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89928484,
+      "rating": 0.90081394,
       "ratingCount": 14,
       "created": "2026-11-17T13:20:00.732063Z",
       "updated": "2026-11-19T09:59:48.253268Z",
@@ -688,7 +715,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9523755,
+      "rating": 0.95240253,
       "ratingCount": 19,
       "created": "2025-11-19T12:30:34.185621Z",
       "updated": "2026-11-19T01:41:57.790402Z",
@@ -747,7 +774,7 @@
         "乱",
         "plain"
       ],
-      "rating": 0.9473201,
+      "rating": 0.94761753,
       "ratingCount": 159,
       "created": "2025-10-06T15:07:53.234125Z",
       "updated": "2026-11-19T01:40:30.874143252Z",
@@ -777,7 +804,7 @@
         "电信宽带",
         "plain"
       ],
-      "rating": 0.921298,
+      "rating": 0.9199677,
       "ratingCount": 104,
       "created": "2025-07-26T06:47:31.574183Z",
       "updated": "2026-11-19T01:38:36.940955533Z",
@@ -806,7 +833,7 @@
         "emo",
         "plain"
       ],
-      "rating": 0.94051963,
+      "rating": 0.9406158,
       "ratingCount": 729,
       "created": "2025-07-16T04:40:55.550182Z",
       "updated": "2026-11-19T01:37:33.392591433Z",
@@ -840,36 +867,6 @@
       "created": "2025-07-08T13:55:04.697894Z",
       "updated": "2026-11-19T01:37:17.988719424Z",
       "chartUpdated": "2026-11-19T01:37:17.988719424Z",
-      "hidden": false
-    },
-    {
-      "id": 35603,
-      "name": "far in the blue sky...",
-      "level": "Simple Lv.5",
-      "difficulty": 12.1,
-      "charter": "miantiao lose in the blue sky...",
-      "composer": "Saikoro",
-      "illustrator": "",
-      "description": "好玩简单\n本人上传",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/8b270eae-a2fc-459c-863f-35444536803a",
-      "preview": "https://phira.5wyxi.com/files/a4451d85-ebce-4d2a-b831-cfb8719ff4b3",
-      "file": "https://phira.5wyxi.com/files/7557e6fe-942a-444a-b1c6-f64c9c3535c8",
-      "uploader": 30924,
-      "tags": [
-        "双指",
-        "DFC",
-        "5",
-        "plain"
-      ],
-      "rating": 0.93548256,
-      "ratingCount": 78,
-      "created": "2025-03-23T02:21:48.864829Z",
-      "updated": "2026-11-19T01:35:57.887515521Z",
-      "chartUpdated": "2026-11-19T01:35:57.887515521Z",
       "hidden": false
     }
   ]
