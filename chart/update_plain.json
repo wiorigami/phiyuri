@@ -1,6 +1,33 @@
 {
-  "count": 3431,
+  "count": 3432,
   "results": [
+    {
+      "id": 86285,
+      "name": "❤︎#009",
+      "level": "4K Myself Lv.30",
+      "difficulty": 30.0,
+      "charter": "YMEA",
+      "composer": "sath4",
+      "illustrator": "UK",
+      "description": "本谱为SOS宣传谱，不做任何实际考核内容\n考核群 1076662686\nSV总事件300+\n（后面音频不是我放的）\n\n哎，不是这个sv怎么这么难写呀？\n后面忘了的训练几乎要了我的67\n我不管迷你世界是最好玩的游戏\n\n快手 x B站 洋漫YMEA\nDY YMEA\n@洋漫YM#4477288（谱师）\n",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/5742f9e6-3050-43b4-b766-a65e1b8d85d8",
+      "preview": "https://phira.5wyxi.com/files/f0b60cf2-7507-4aaf-b877-b6dae2287245",
+      "file": "https://phira.5wyxi.com/files/3d519c7d-49de-4191-9abf-b6447961feb8",
+      "uploader": 400827,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.8891076,
+      "ratingCount": 0,
+      "created": "2026-12-05T13:43:22.678229Z",
+      "updated": "2026-12-05T16:11:09.873723317Z",
+      "chartUpdated": "2026-12-05T13:43:22.678229Z",
+      "hidden": false
+    },
     {
       "id": 15698,
       "name": "有兽焉主题曲",
@@ -21,7 +48,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9269012,
+      "rating": 0.9293877,
       "ratingCount": 109,
       "created": "2024-02-15T01:19:41.719670Z",
       "updated": "2026-12-04T04:15:47.637103997Z",
@@ -50,7 +77,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.8417035,
+      "rating": 0.8583801,
       "ratingCount": 0,
       "created": "2026-11-16T14:04:57.743459Z",
       "updated": "2026-12-02T22:02:49.576681959Z",
@@ -77,7 +104,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9305639,
+      "rating": 0.935393,
       "ratingCount": 0,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717635Z",
@@ -105,7 +132,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9345214,
+      "rating": 0.9361982,
       "ratingCount": 0,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810869Z",
@@ -137,7 +164,7 @@
         "研究",
         "plain"
       ],
-      "rating": 0.8592376,
+      "rating": 0.86766243,
       "ratingCount": 0,
       "created": "2026-12-01T14:46:35.526935Z",
       "updated": "2026-12-02T00:16:01.151658797Z",
@@ -170,7 +197,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.9114825,
+      "rating": 0.8957375,
       "ratingCount": 0,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443497Z",
@@ -198,7 +225,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.88675886,
+      "rating": 0.88909745,
       "ratingCount": 0,
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969894Z",
@@ -225,7 +252,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94541514,
+      "rating": 0.9451131,
       "ratingCount": 0,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851007Z",
@@ -253,7 +280,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.8943786,
+      "rating": 0.8944837,
       "ratingCount": 0,
       "created": "2026-11-23T13:15:47.504419Z",
       "updated": "2026-11-26T13:26:12.293636556Z",
@@ -311,7 +338,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.76569015,
+      "rating": 0.7797373,
       "ratingCount": 0,
       "created": "2026-07-19T09:17:58.376002Z",
       "updated": "2026-11-23T16:09:26.615059823Z",
@@ -392,7 +419,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9436614,
+      "rating": 0.94171435,
       "ratingCount": 0,
       "created": "2026-02-12T07:08:37.582787Z",
       "updated": "2026-11-23T12:27:35.224530355Z",
@@ -452,7 +479,7 @@
         "Tea",
         "plain"
       ],
-      "rating": 0.8018367,
+      "rating": 0.81795555,
       "ratingCount": 0,
       "created": "2026-11-21T23:00:10.564546Z",
       "updated": "2026-11-22T09:38:05.646169881Z",
@@ -481,7 +508,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.78445435,
+      "rating": 0.7883891,
       "ratingCount": 0,
       "created": "2026-11-20T10:51:42.861057Z",
       "updated": "2026-11-21T12:20:17.538679555Z",
@@ -570,7 +597,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.8012036,
+      "rating": 0.81239814,
       "ratingCount": 0,
       "created": "2026-11-11T09:27:32.704857Z",
       "updated": "2026-11-20T10:11:07.494664018Z",
@@ -633,7 +660,7 @@
         "Stamina",
         "plain"
       ],
-      "rating": 0.8904196,
+      "rating": 0.894565,
       "ratingCount": 0,
       "created": "2026-11-19T07:15:26.267165Z",
       "updated": "2026-11-19T15:35:39.686920046Z",
@@ -661,7 +688,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9358923,
+      "rating": 0.934748,
       "ratingCount": 0,
       "created": "2026-11-13T14:34:29.078083Z",
       "updated": "2026-11-19T15:00:07.517120527Z",
@@ -688,7 +715,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.90326154,
+      "rating": 0.90479094,
       "ratingCount": 14,
       "created": "2026-11-17T13:20:00.732063Z",
       "updated": "2026-11-19T09:59:48.253268Z",
@@ -715,7 +742,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9542037,
+      "rating": 0.95587444,
       "ratingCount": 19,
       "created": "2025-11-19T12:30:34.185621Z",
       "updated": "2026-11-19T01:41:57.790402Z",
@@ -774,7 +801,7 @@
         "乱",
         "plain"
       ],
-      "rating": 0.94761753,
+      "rating": 0.9479116,
       "ratingCount": 159,
       "created": "2025-10-06T15:07:53.234125Z",
       "updated": "2026-11-19T01:40:30.874143252Z",
@@ -804,7 +831,7 @@
         "电信宽带",
         "plain"
       ],
-      "rating": 0.9199677,
+      "rating": 0.9214128,
       "ratingCount": 104,
       "created": "2025-07-26T06:47:31.574183Z",
       "updated": "2026-11-19T01:38:36.940955533Z",
@@ -833,40 +860,11 @@
         "emo",
         "plain"
       ],
-      "rating": 0.9409732,
+      "rating": 0.94146645,
       "ratingCount": 729,
       "created": "2025-07-16T04:40:55.550182Z",
       "updated": "2026-11-19T01:37:33.392591433Z",
       "chartUpdated": "2025-07-16T04:40:55.550182Z",
-      "hidden": false
-    },
-    {
-      "id": 41191,
-      "name": "LiFE Garden",
-      "level": "Simple Lv.14",
-      "difficulty": 14.200001,
-      "charter": "MiANTiao Garden",
-      "composer": "Yooh",
-      "illustrator": "",
-      "description": "本人上传\n2026/6/8日更新",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/fd3ff8ed-2a8f-46a5-94e3-506a6cf4dc24",
-      "preview": "https://phira.5wyxi.com/files/61d89b62-ca50-4859-9e80-6056157637d6",
-      "file": "https://phira.5wyxi.com/files/0454866f-4391-4333-87cf-a0d3281fcf4f",
-      "uploader": 30924,
-      "tags": [
-        "DFC",
-        "双指",
-        "plain"
-      ],
-      "rating": 0.90737736,
-      "ratingCount": 49,
-      "created": "2025-07-08T13:55:04.697894Z",
-      "updated": "2026-11-19T01:37:17.988719424Z",
-      "chartUpdated": "2026-11-19T01:37:17.988719424Z",
       "hidden": false
     }
   ]
