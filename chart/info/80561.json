@@ -13,12 +13,12 @@
   "level": "AT  Lv.18",
   "name": "Melodiniq",
   "preview": "https://phira.5wyxi.com/files/960f6d23-64fb-4993-8e2f-34d17df874d4",
-  "ranked": false,
-  "rating": 0.94559044,
-  "ratingCount": 275,
+  "ranked": true,
+  "rating": 0.94607747,
+  "ratingCount": 287,
   "reviewed": true,
-  "stable": false,
-  "stableRequest": true,
+  "stable": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],

@@ -14,11 +14,11 @@
   "name": "樱落繁花",
   "preview": "https://phira.5wyxi.com/files/e84d2684-6648-45ed-a04e-badacf11f9a4",
   "ranked": false,
-  "rating": 0.9234426,
-  "ratingCount": 429,
-  "reviewed": true,
+  "rating": 0.9242049,
+  "ratingCount": 484,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
