@@ -1,6 +1,66 @@
 {
-  "count": 3432,
+  "count": 3429,
   "results": [
+    {
+      "id": 77749,
+      "name": "vs.VIGVANGS",
+      "level": "AT Lv.18",
+      "difficulty": 18.0,
+      "charter": "L.vs.S",
+      "composer": "MisoilePunch♪/MisomyL/Ponchi♪",
+      "illustrator": "",
+      "description": "本人上传。",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/22051da9-91db-41ad-9f00-310deba3fc2f",
+      "preview": "https://phira.5wyxi.com/files/86bbec0a-50ac-4865-8a0b-662fd00e9af3",
+      "file": "https://phira.5wyxi.com/files/10d06bf4-db85-4bb2-a36e-1be233395b93",
+      "uploader": 1256584,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.7482895,
+      "ratingCount": 0,
+      "created": "2026-09-11T13:39:42.884774Z",
+      "updated": "2026-12-07T16:13:33.149472316Z",
+      "chartUpdated": "2026-09-11T13:39:42.884774Z",
+      "hidden": false
+    },
+    {
+      "id": 86524,
+      "name": "Inverted World",
+      "level": "Vertigo Lv.8",
+      "difficulty": 8.500002,
+      "charter": "TEC109",
+      "composer": "ARForest",
+      "illustrator": "Mechari（青鸟 Modified）",
+      "description": "本人上传\n392/1314，97.81%\n是可爱的低难综合谱哦\n双指低难谱面",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/7064c73c-5b03-402b-a7ad-57e20b0c8485",
+      "preview": "https://phira.5wyxi.com/files/015632b1-2303-46be-bf70-503a8c49f808",
+      "file": "https://phira.5wyxi.com/files/8ab1eb41-fe81-4cae-baca-469ad328d374",
+      "uploader": 4614205,
+      "tags": [
+        "DFC",
+        "乱",
+        "读谱",
+        "出张",
+        "爆发",
+        "切",
+        "plain"
+      ],
+      "rating": 0.8778362,
+      "ratingCount": 0,
+      "created": "2026-12-07T09:22:59.197787Z",
+      "updated": "2026-12-07T14:14:52.287069023Z",
+      "chartUpdated": "2026-12-07T09:22:59.197787Z",
+      "hidden": false
+    },
     {
       "id": 86285,
       "name": "❤︎#009",
@@ -21,7 +81,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9321122,
+      "rating": 0.93930227,
       "ratingCount": 0,
       "created": "2026-12-05T13:43:22.678229Z",
       "updated": "2026-12-05T16:11:09.873723317Z",
@@ -48,7 +108,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9258211,
+      "rating": 0.92641747,
       "ratingCount": 109,
       "created": "2024-02-15T01:19:41.719670Z",
       "updated": "2026-12-04T04:15:47.637103997Z",
@@ -77,7 +137,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.8659577,
+      "rating": 0.87241435,
       "ratingCount": 0,
       "created": "2026-11-16T14:04:57.743459Z",
       "updated": "2026-12-02T22:02:49.576681959Z",
@@ -104,7 +164,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.93527895,
+      "rating": 0.9371106,
       "ratingCount": 0,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717635Z",
@@ -132,7 +192,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9421505,
+      "rating": 0.9450385,
       "ratingCount": 0,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810869Z",
@@ -197,7 +257,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.888162,
+      "rating": 0.89315575,
       "ratingCount": 0,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443497Z",
@@ -225,7 +285,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.8793547,
+      "rating": 0.8906,
       "ratingCount": 0,
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969894Z",
@@ -252,7 +312,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9469833,
+      "rating": 0.9484537,
       "ratingCount": 0,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851007Z",
@@ -280,7 +340,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.8946018,
+      "rating": 0.8960372,
       "ratingCount": 0,
       "created": "2026-11-23T13:15:47.504419Z",
       "updated": "2026-11-26T13:26:12.293636556Z",
@@ -419,7 +479,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9433109,
+      "rating": 0.9440606,
       "ratingCount": 0,
       "created": "2026-02-12T07:08:37.582787Z",
       "updated": "2026-11-23T12:27:35.224530355Z",
@@ -568,7 +628,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.90085524,
+      "rating": 0.9015534,
       "ratingCount": 0,
       "created": "2026-11-20T06:24:12.060125Z",
       "updated": "2026-11-20T11:34:47.217904994Z",
@@ -688,7 +748,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9354701,
+      "rating": 0.93618244,
       "ratingCount": 0,
       "created": "2026-11-13T14:34:29.078083Z",
       "updated": "2026-11-19T15:00:07.517120527Z",
@@ -715,7 +775,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9006525,
+      "rating": 0.9004331,
       "ratingCount": 14,
       "created": "2026-11-17T13:20:00.732063Z",
       "updated": "2026-11-19T09:59:48.253268Z",
@@ -742,7 +802,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.95742834,
+      "rating": 0.9588771,
       "ratingCount": 19,
       "created": "2025-11-19T12:30:34.185621Z",
       "updated": "2026-11-19T01:41:57.790402Z",
@@ -769,7 +829,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8655566,
+      "rating": 0.86950296,
       "ratingCount": 0,
       "created": "2025-11-18T17:12:36.593929Z",
       "updated": "2026-11-19T01:41:47.350418289Z",
@@ -801,70 +861,11 @@
         "乱",
         "plain"
       ],
-      "rating": 0.94715875,
+      "rating": 0.9474522,
       "ratingCount": 159,
       "created": "2025-10-06T15:07:53.234125Z",
       "updated": "2026-11-19T01:40:30.874143252Z",
       "chartUpdated": "2025-10-06T15:07:53.234125Z",
-      "hidden": false
-    },
-    {
-      "id": 42757,
-      "name": "丁真新曲《理塘宽带》锐克通信15G时代来临",
-      "level": "LiTang Lv.25",
-      "difficulty": 20.0,
-      "charter": "YanLuo",
-      "composer": "风筝TheKite",
-      "illustrator": "",
-      "description": "原曲:IndiHome Paket Phoenix\n改编填词 by 风筝TheKite\n-----------------------------------------\n本人上传\nBili:Yn1u0\n后期@An1u0#830702（协助测码）",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/c327cca0-6fd6-4a64-a288-4552d54f26fc",
-      "preview": "https://phira.5wyxi.com/files/b134aa4c-e47d-4640-bfc2-18e7d1eacd38",
-      "file": "https://phira.5wyxi.com/files/0095e40a-81ea-495f-826e-c3ed5c64b4fa",
-      "uploader": 14440,
-      "tags": [
-        "丁真",
-        "鬼畜",
-        "电信宽带",
-        "plain"
-      ],
-      "rating": 0.9214128,
-      "ratingCount": 104,
-      "created": "2025-07-26T06:47:31.574183Z",
-      "updated": "2026-11-19T01:38:36.940955533Z",
-      "chartUpdated": "2025-07-26T06:47:31.574183Z",
-      "hidden": false
-    },
-    {
-      "id": 41811,
-      "name": "第57次取消发送",
-      "level": "AT  Lv.13",
-      "difficulty": 13.0,
-      "charter": "furryDuo",
-      "composer": "IN-K",
-      "illustrator": "",
-      "description": "b多多Xwx",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/ad97149a-f419-4717-a680-af7ef3d1486c",
-      "preview": "https://phira.5wyxi.com/files/468df09e-732a-4fa7-afe7-e7ddc8307cc2",
-      "file": "https://phira.5wyxi.com/files/6fae21e6-65b7-48ec-a179-425df57b12dd",
-      "uploader": 18263,
-      "tags": [
-        "furry",
-        "emo",
-        "plain"
-      ],
-      "rating": 0.941311,
-      "ratingCount": 729,
-      "created": "2025-07-16T04:40:55.550182Z",
-      "updated": "2026-11-19T01:37:33.392591433Z",
-      "chartUpdated": "2025-07-16T04:40:55.550182Z",
       "hidden": false
     }
   ]
