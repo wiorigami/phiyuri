@@ -1,6 +1,91 @@
 {
-  "count": 9807,
+  "count": 9810,
   "results": [
+    {
+      "id": 81539,
+      "name": "ハイドレンジア",
+      "level": "AT Lv.16",
+      "difficulty": 16.800001,
+      "charter": "FatPigeonOwO",
+      "composer": "LonePi (feat. 25時、ナイトコードで。× 巡音ルカ)",
+      "illustrator": "[From Project Sekai]",
+      "description": null,
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/fa3a4552-d3a4-4730-a854-ffcc3ee55a11",
+      "preview": "https://phira.5wyxi.com/files/c6fcab2a-c2fd-4590-a2d9-55de2c76e761",
+      "file": "https://phira.5wyxi.com/files/87743371-6d87-4706-ac4c-a1d2beed69a8",
+      "uploader": 1118918,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.8259329,
+      "ratingCount": 0,
+      "created": "2026-10-18T11:02:53.945068Z",
+      "updated": "2026-12-08T18:34:51.693223515Z",
+      "chartUpdated": "2026-10-18T11:02:53.945068Z",
+      "hidden": false
+    },
+    {
+      "id": 81798,
+      "name": "せかいから____がきえるとき",
+      "level": "IN Lv.15",
+      "difficulty": 15.600002,
+      "charter": "KYUR diSappea(U)REd",
+      "composer": "DJ RAISEI",
+      "illustrator": "",
+      "description": "本人上传，哔站链接BV1Jq38zfEG2",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/e332c7b3-97c1-479b-8981-048b0c13416b",
+      "preview": "https://phira.5wyxi.com/files/1a5a3664-faf4-4e60-9eb2-a60776443e68",
+      "file": "https://phira.5wyxi.com/files/4ed40cb2-c2a0-42e7-949b-b747e6c886b2",
+      "uploader": 1474313,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.90254873,
+      "ratingCount": 0,
+      "created": "2026-10-23T07:06:02.868716Z",
+      "updated": "2026-12-08T18:29:12.356883090Z",
+      "chartUpdated": "2026-10-23T07:06:02.868716Z",
+      "hidden": false
+    },
+    {
+      "id": 81179,
+      "name": "Innocent white",
+      "level": "IN Lv.16",
+      "difficulty": 16.0,
+      "charter": "awaawa",
+      "composer": "影虎。",
+      "illustrator": "Ether-0",
+      "description": "您好！！！！！！\n我是awaawa\n你现在看到的这张是我的初谱\n如果有关于这张谱的建议请联系qq3905714451\n对了我的账号邮箱跟我现在使用的QQ有出入请以这里为准",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/901c4a10-bf27-432a-9f7e-db0d59638f42",
+      "preview": "https://phira.5wyxi.com/files/73634257-5e5a-4b27-8537-ef94402b12c7",
+      "file": "https://phira.5wyxi.com/files/04e8c283-c8fc-450a-bb08-f09b1f49d8d3",
+      "uploader": 1207843,
+      "tags": [
+        "milthm",
+        "notanote",
+        "手序",
+        "垂直判定",
+        "regular"
+      ],
+      "rating": 0.92030567,
+      "ratingCount": 0,
+      "created": "2026-10-16T13:50:29.241760Z",
+      "updated": "2026-12-08T13:25:02.329539929Z",
+      "chartUpdated": "2026-10-16T13:50:29.241760Z",
+      "hidden": false
+    },
     {
       "id": 85372,
       "name": "pure",
@@ -21,7 +106,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9212171,
+      "rating": 0.9249454,
       "ratingCount": 139,
       "created": "2026-11-28T02:36:04.273927Z",
       "updated": "2026-12-07T01:52:52.273463479Z",
@@ -48,7 +133,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90516216,
+      "rating": 0.9109179,
       "ratingCount": 0,
       "created": "2026-10-07T03:46:49.925003Z",
       "updated": "2026-12-06T10:32:54.757368385Z",
@@ -75,7 +160,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91944677,
+      "rating": 0.91956615,
       "ratingCount": 501,
       "created": "2026-09-24T16:19:55.109529Z",
       "updated": "2026-12-06T08:32:30.595062394Z",
@@ -102,7 +187,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.949704,
+      "rating": 0.9486714,
       "ratingCount": 0,
       "created": "2026-10-24T06:11:12.919458Z",
       "updated": "2026-12-06T07:24:14.182069739Z",
@@ -129,7 +214,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94106877,
+      "rating": 0.9422234,
       "ratingCount": 0,
       "created": "2026-12-06T04:54:13.003213Z",
       "updated": "2026-12-06T05:06:49.957611827Z",
@@ -156,7 +241,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.72279316,
+      "rating": 0.7267302,
       "ratingCount": 0,
       "created": "2026-11-29T08:51:56.309932Z",
       "updated": "2026-12-05T22:34:53.688554834Z",
@@ -183,7 +268,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9446555,
+      "rating": 0.93881965,
       "ratingCount": 287,
       "created": "2026-10-07T16:25:17.707194Z",
       "updated": "2026-12-05T15:12:06.535824Z",
@@ -210,7 +295,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91458637,
+      "rating": 0.9136181,
       "ratingCount": 100,
       "created": "2026-10-05T15:09:51.992919Z",
       "updated": "2026-12-05T14:59:28.236410Z",
@@ -237,7 +322,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9233804,
+      "rating": 0.9241746,
       "ratingCount": 491,
       "created": "2026-09-12T11:08:20.290593Z",
       "updated": "2026-12-05T14:54:47.854466960Z",
@@ -264,7 +349,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9350477,
+      "rating": 0.93159336,
       "ratingCount": 0,
       "created": "2026-12-05T11:52:36.514478Z",
       "updated": "2026-12-05T14:53:10.784938Z",
@@ -291,7 +376,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9131056,
+      "rating": 0.91111237,
       "ratingCount": 0,
       "created": "2026-12-04T15:29:37.453441Z",
       "updated": "2026-12-05T06:50:26.965214426Z",
@@ -318,7 +403,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9007972,
+      "rating": 0.9050599,
       "ratingCount": 0,
       "created": "2026-12-01T14:23:57.904947Z",
       "updated": "2026-12-05T06:49:36.851181593Z",
@@ -335,9 +420,9 @@
       "illustrator": "STEAKA",
       "description": "修改了无法AP的bug",
       "ranked": false,
-      "reviewed": true,
+      "reviewed": false,
       "stable": false,
-      "stableRequest": false,
+      "stableRequest": true,
       "illustration": "https://phira.5wyxi.com/files/628f2e5b-7f27-455d-89df-514061820010",
       "preview": "https://phira.5wyxi.com/files/9cf1a687-20b4-41b4-ae54-5a3dc09d45d2",
       "file": "https://phira.5wyxi.com/files/330a20f0-213a-4cf5-8824-28bf8c6a97e1",
@@ -345,10 +430,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.86616385,
-      "ratingCount": 0,
+      "rating": 0.86494964,
+      "ratingCount": 173,
       "created": "2026-12-05T04:03:37.517062Z",
-      "updated": "2026-12-05T06:41:35.886890173Z",
+      "updated": "2026-12-05T06:41:35.886890Z",
       "chartUpdated": "2026-12-05T04:03:37.517062Z",
       "hidden": false
     },
@@ -372,7 +457,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93569237,
+      "rating": 0.9359641,
       "ratingCount": 0,
       "created": "2026-12-05T04:12:36.945848Z",
       "updated": "2026-12-05T05:42:46.626673398Z",
@@ -399,7 +484,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9382243,
+      "rating": 0.9402961,
       "ratingCount": 0,
       "created": "2026-11-18T14:11:56.261080Z",
       "updated": "2026-12-05T03:30:50.686658670Z",
@@ -426,7 +511,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90575063,
+      "rating": 0.9025429,
       "ratingCount": 0,
       "created": "2026-12-04T16:22:30.883788Z",
       "updated": "2026-12-04T16:24:07.580885932Z",
@@ -453,7 +538,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9499573,
+      "rating": 0.94507045,
       "ratingCount": 0,
       "created": "2026-12-04T16:20:37.247921Z",
       "updated": "2026-12-04T16:23:47.992679572Z",
@@ -480,7 +565,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9403919,
+      "rating": 0.9406906,
       "ratingCount": 0,
       "created": "2026-12-04T13:10:00.620508Z",
       "updated": "2026-12-04T13:32:29.196665043Z",
@@ -507,7 +592,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8907192,
+      "rating": 0.8913015,
       "ratingCount": 0,
       "created": "2026-12-04T02:26:55.312200Z",
       "updated": "2026-12-04T08:53:52.696509642Z",
@@ -534,7 +619,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9235282,
+      "rating": 0.92511046,
       "ratingCount": 474,
       "created": "2026-11-28T12:12:36.183711Z",
       "updated": "2026-12-03T14:49:35.643351Z",
@@ -561,7 +646,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92950416,
+      "rating": 0.93044454,
       "ratingCount": 0,
       "created": "2026-12-01T05:58:35.912014Z",
       "updated": "2026-12-02T15:18:55.153989309Z",
@@ -588,7 +673,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94493794,
+      "rating": 0.94457036,
       "ratingCount": 0,
       "created": "2026-12-02T14:45:23.407942Z",
       "updated": "2026-12-02T14:50:08.644847442Z",
@@ -615,7 +700,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9115833,
+      "rating": 0.91342866,
       "ratingCount": 0,
       "created": "2026-12-01T05:10:46.848837Z",
       "updated": "2026-12-01T13:28:10.844272529Z",
@@ -642,7 +727,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91683286,
+      "rating": 0.9151374,
       "ratingCount": 56,
       "created": "2026-11-27T16:28:51.625340Z",
       "updated": "2026-12-01T02:46:51.075807Z",
@@ -669,7 +754,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9597414,
+      "rating": 0.9595959,
       "ratingCount": 0,
       "created": "2026-11-30T10:09:17.496119Z",
       "updated": "2026-11-30T15:45:07.614635227Z",
@@ -699,7 +784,7 @@
         "看到这个的是给",
         "regular"
       ],
-      "rating": 0.8796291,
+      "rating": 0.87594116,
       "ratingCount": 0,
       "created": "2026-11-30T05:51:05.275607Z",
       "updated": "2026-11-30T12:44:53.588921642Z",
@@ -731,87 +816,6 @@
       "created": "2026-11-29T12:10:22.609678Z",
       "updated": "2026-11-29T13:52:32.545221503Z",
       "chartUpdated": "2026-11-29T12:10:22.609678Z",
-      "hidden": false
-    },
-    {
-      "id": 85709,
-      "name": "Narwhal-Forsaken Nightmare",
-      "level": "IN  Lv.15",
-      "difficulty": 15.500002,
-      "charter": "LUCA `Out of the Nightmare`",
-      "composer": "Vanguard Sound/战双帕弥什",
-      "illustrator": "战双帕弥什",
-      "description": "- 梦游回忆的囚笼，赎还旧日的罪恶\n- 莺歌会取代鲸鸣，未来可消解噩梦\n- 睁开眼睛，去迎接那披戴雪花的第一缕晨曦\n\n本人上传，b站：BV1PH1JzfEuc，希望大家多多支持。\n\n很喜欢这个曲子啊，我也根据这个曲子的背景故事做了一些表演的意象（感觉这是我今年写表演最多的一张），希望能够给大家带来共鸣。当然，玩法配置我也设计了一些东西，也希望游玩方面不那么无聊。",
-      "ranked": false,
-      "reviewed": false,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/bbfdc2f3-46c7-497f-909b-1a643ad7c5be",
-      "preview": "https://phira.5wyxi.com/files/094eca8f-f9c8-4186-aaa0-9686396670d5",
-      "file": "https://phira.5wyxi.com/files/6c18d95d-8d6f-41f1-9c84-e46624689e21",
-      "uploader": 33817,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.88784,
-      "ratingCount": 6,
-      "created": "2026-11-29T12:54:20.375505Z",
-      "updated": "2026-11-29T13:52:23.755977Z",
-      "chartUpdated": "2026-11-29T12:54:20.375505Z",
-      "hidden": false
-    },
-    {
-      "id": 85696,
-      "name": "ヒュブリスの頂に聳えるのは",
-      "level": "IN Lv.15",
-      "difficulty": 15.0,
-      "charter": "qsn.",
-      "composer": "qfeileadh feat.のあ",
-      "illustrator": "linglvz",
-      "description": "本人上传\n演示：BV1S2sh6BEQ4",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/d400104b-520d-4a60-9a0f-57d47f4cc017",
-      "preview": "https://phira.5wyxi.com/files/35fe520b-9c36-49ba-9972-dcb4dd27babe",
-      "file": "https://phira.5wyxi.com/files/b26c3e22-8f43-44e2-bacd-022ce1c8b88e",
-      "uploader": 1940576,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8565769,
-      "ratingCount": 0,
-      "created": "2026-11-29T11:50:04.332031Z",
-      "updated": "2026-11-29T12:41:55.095819233Z",
-      "chartUpdated": "2026-11-29T11:50:04.332031Z",
-      "hidden": false
-    },
-    {
-      "id": 81722,
-      "name": "Neurotoxin",
-      "level": "IN Lv.14",
-      "difficulty": 14.800003,
-      "charter": "qsn273",
-      "composer": "削除",
-      "illustrator": "",
-      "description": "真的是谱师本人上传\n第13次制谱\n完成于26/10/10\nb站 用户名：bili_38853224849",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/23a1f811-014b-4032-bda6-914d481105d9",
-      "preview": "https://phira.5wyxi.com/files/b4483a12-dc66-42af-8779-46d15004fb1e",
-      "file": "https://phira.5wyxi.com/files/5923056e-9ea8-45a1-aecd-6b97122b52f7",
-      "uploader": 1940576,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8887135,
-      "ratingCount": 0,
-      "created": "2026-10-21T14:45:11.097489Z",
-      "updated": "2026-11-29T12:41:40.991614110Z",
-      "chartUpdated": "2026-10-21T14:45:11.097489Z",
       "hidden": false
     }
   ]

@@ -14,11 +14,11 @@
   "name": "SAN値直葬",
   "preview": "https://phira.5wyxi.com/files/9cf1a687-20b4-41b4-ae54-5a3dc09d45d2",
   "ranked": false,
-  "rating": 0.86616385,
-  "ratingCount": 173,
-  "reviewed": true,
+  "rating": 0.86494964,
+  "ratingCount": 181,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
