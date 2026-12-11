@@ -1,6 +1,63 @@
 {
-  "count": 3429,
+  "count": 3430,
   "results": [
+    {
+      "id": 85408,
+      "name": "strong280",
+      "level": "Muscle Lv.14",
+      "difficulty": 15.400001,
+      "charter": "drunken",
+      "composer": "かたぎり",
+      "illustrator": "",
+      "description": "strong280自制双指谱，耗时没统计，预估十几个小时，有时间就写一写，半练习图，本人的第四张谱，已上传B站",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/551b15c9-0bea-42c8-a7fd-0489265a1cff",
+      "preview": "https://phira.5wyxi.com/files/db2b72a2-1f4c-43f7-8bed-e311f8df7a14",
+      "file": "https://phira.5wyxi.com/files/6fa5eabf-f43f-48e9-9418-e707100b308d",
+      "uploader": 641760,
+      "tags": [
+        "双指",
+        "DFC",
+        "高难",
+        "plain"
+      ],
+      "rating": 0.7803841,
+      "ratingCount": 0,
+      "created": "2026-11-28T06:06:38.538803Z",
+      "updated": "2026-12-10T15:54:18.089256Z",
+      "chartUpdated": "2026-11-28T06:06:38.538803Z",
+      "hidden": false
+    },
+    {
+      "id": 84775,
+      "name": "Ultimate Force",
+      "level": "AT Lv.19",
+      "difficulty": 19.0,
+      "charter": "集美＋帅哥＋阿珂＋美女",
+      "composer": "Sakuzyo",
+      "illustrator": "miya*ki",
+      "description": "这是一张绝美的铺面",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/bf20c7a9-c64c-411a-a684-841f5512f374",
+      "preview": "https://phira.5wyxi.com/files/a4eea99f-9597-4ff6-a1fc-3fe120c34f8a",
+      "file": "https://phira.5wyxi.com/files/f76ea606-33f2-413e-a538-6f6d67fdec84",
+      "uploader": 289906,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.7702763,
+      "ratingCount": 0,
+      "created": "2026-11-21T19:31:14.926529Z",
+      "updated": "2026-12-10T15:13:41.980902Z",
+      "chartUpdated": "2026-11-21T19:31:14.926529Z",
+      "hidden": false
+    },
     {
       "id": 77749,
       "name": "vs.VIGVANGS",
@@ -21,10 +78,10 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8347695,
-      "ratingCount": 0,
+      "rating": 0.8451105,
+      "ratingCount": 10,
       "created": "2026-09-11T13:39:42.884774Z",
-      "updated": "2026-12-07T16:13:33.149472316Z",
+      "updated": "2026-12-07T16:13:33.149472Z",
       "chartUpdated": "2026-09-11T13:39:42.884774Z",
       "hidden": false
     },
@@ -54,10 +111,10 @@
         "切",
         "plain"
       ],
-      "rating": 0.91685134,
-      "ratingCount": 0,
+      "rating": 0.89153403,
+      "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
-      "updated": "2026-12-07T14:14:52.287069023Z",
+      "updated": "2026-12-07T14:14:52.287069Z",
       "chartUpdated": "2026-12-07T09:22:59.197787Z",
       "hidden": false
     },
@@ -81,10 +138,10 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.93070763,
-      "ratingCount": 0,
+      "rating": 0.9270364,
+      "ratingCount": 55,
       "created": "2026-12-05T13:43:22.678229Z",
-      "updated": "2026-12-05T16:11:09.873723317Z",
+      "updated": "2026-12-05T16:11:09.873723Z",
       "chartUpdated": "2026-12-05T13:43:22.678229Z",
       "hidden": false
     },
@@ -108,10 +165,10 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9240566,
-      "ratingCount": 109,
+      "rating": 0.92201895,
+      "ratingCount": 128,
       "created": "2024-02-15T01:19:41.719670Z",
-      "updated": "2026-12-04T04:15:47.637103997Z",
+      "updated": "2026-12-04T04:15:47.637103Z",
       "chartUpdated": "2024-02-15T01:19:41.719670Z",
       "hidden": false
     },
@@ -138,9 +195,9 @@
         "plain"
       ],
       "rating": 0.8770755,
-      "ratingCount": 0,
+      "ratingCount": 23,
       "created": "2026-11-16T14:04:57.743459Z",
-      "updated": "2026-12-02T22:02:49.576681959Z",
+      "updated": "2026-12-02T22:02:49.576681Z",
       "chartUpdated": "2026-11-16T14:04:57.743459Z",
       "hidden": false
     },
@@ -164,10 +221,10 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9241028,
-      "ratingCount": 0,
+      "rating": 0.9248107,
+      "ratingCount": 128,
       "created": "2026-12-02T13:39:02.138844Z",
-      "updated": "2026-12-02T15:18:44.202717635Z",
+      "updated": "2026-12-02T15:18:44.202717Z",
       "chartUpdated": "2026-12-02T13:39:02.138844Z",
       "hidden": false
     },
@@ -192,10 +249,10 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9314127,
-      "ratingCount": 0,
+      "rating": 0.9287414,
+      "ratingCount": 154,
       "created": "2026-11-30T15:58:58.543792Z",
-      "updated": "2026-12-02T13:20:14.479810869Z",
+      "updated": "2026-12-02T13:20:14.479810Z",
       "chartUpdated": "2026-11-30T15:58:58.543792Z",
       "hidden": false
     },
@@ -225,9 +282,9 @@
         "plain"
       ],
       "rating": 0.8896414,
-      "ratingCount": 0,
+      "ratingCount": 29,
       "created": "2026-12-01T14:46:35.526935Z",
-      "updated": "2026-12-02T00:16:01.151658797Z",
+      "updated": "2026-12-02T00:16:01.151658Z",
       "chartUpdated": "2026-12-01T14:46:35.526935Z",
       "hidden": false
     },
@@ -258,9 +315,9 @@
         "plain"
       ],
       "rating": 0.8998658,
-      "ratingCount": 0,
+      "ratingCount": 44,
       "created": "2026-11-30T23:47:42.259717Z",
-      "updated": "2026-12-01T12:08:00.258443497Z",
+      "updated": "2026-12-01T12:08:00.258443Z",
       "chartUpdated": "2026-11-30T23:47:42.259717Z",
       "hidden": false
     },
@@ -285,10 +342,10 @@
         "切",
         "plain"
       ],
-      "rating": 0.89639693,
-      "ratingCount": 0,
+      "rating": 0.90161437,
+      "ratingCount": 55,
       "created": "2026-11-30T05:53:04.843345Z",
-      "updated": "2026-11-30T15:53:29.352969894Z",
+      "updated": "2026-11-30T15:53:29.352969Z",
       "chartUpdated": "2026-11-30T05:53:04.843345Z",
       "hidden": false
     },
@@ -312,10 +369,10 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94637275,
-      "ratingCount": 0,
+      "rating": 0.9444984,
+      "ratingCount": 205,
       "created": "2026-11-16T05:49:39.185274Z",
-      "updated": "2026-11-27T09:44:54.980851007Z",
+      "updated": "2026-11-27T09:44:54.980851Z",
       "chartUpdated": "2026-11-16T05:49:39.185274Z",
       "hidden": false
     },
@@ -340,10 +397,10 @@
         "叠",
         "plain"
       ],
-      "rating": 0.8994664,
-      "ratingCount": 0,
+      "rating": 0.90140164,
+      "ratingCount": 153,
       "created": "2026-11-23T13:15:47.504419Z",
-      "updated": "2026-11-26T13:26:12.293636556Z",
+      "updated": "2026-11-26T13:26:12.293636Z",
       "chartUpdated": "2026-11-23T13:15:47.504419Z",
       "hidden": false
     },
@@ -370,9 +427,9 @@
         "plain"
       ],
       "rating": 0.9024864,
-      "ratingCount": 0,
+      "ratingCount": 30,
       "created": "2026-11-24T17:29:23.323013Z",
-      "updated": "2026-11-25T14:07:54.681838041Z",
+      "updated": "2026-11-25T14:07:54.681838Z",
       "chartUpdated": "2026-11-24T17:29:23.323013Z",
       "hidden": false
     },
@@ -399,9 +456,9 @@
         "plain"
       ],
       "rating": 0.8033695,
-      "ratingCount": 0,
+      "ratingCount": 14,
       "created": "2026-07-19T09:17:58.376002Z",
-      "updated": "2026-11-23T16:09:26.615059823Z",
+      "updated": "2026-11-23T16:09:26.615059Z",
       "chartUpdated": "2026-07-19T09:17:58.376002Z",
       "hidden": false
     },
@@ -426,9 +483,9 @@
         "plain"
       ],
       "rating": 0.79426795,
-      "ratingCount": 0,
+      "ratingCount": 3,
       "created": "2026-11-22T08:16:30.328482Z",
-      "updated": "2026-11-23T15:43:57.911420421Z",
+      "updated": "2026-11-23T15:43:57.911420Z",
       "chartUpdated": "2026-11-22T08:16:30.328482Z",
       "hidden": false
     },
@@ -453,9 +510,9 @@
         "plain"
       ],
       "rating": 0.8831517,
-      "ratingCount": 0,
+      "ratingCount": 30,
       "created": "2026-08-24T14:26:11.996530Z",
-      "updated": "2026-11-23T12:37:42.972445525Z",
+      "updated": "2026-11-23T12:37:42.972445Z",
       "chartUpdated": "2026-08-24T14:26:11.996530Z",
       "hidden": false
     },
@@ -479,10 +536,10 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94619566,
-      "ratingCount": 0,
+      "rating": 0.9430738,
+      "ratingCount": 77,
       "created": "2026-02-12T07:08:37.582787Z",
-      "updated": "2026-11-23T12:27:35.224530355Z",
+      "updated": "2026-11-23T12:27:35.224530Z",
       "chartUpdated": "2026-02-12T07:08:37.582787Z",
       "hidden": false
     },
@@ -507,10 +564,10 @@
         "四指",
         "plain"
       ],
-      "rating": 0.85552377,
-      "ratingCount": 65,
+      "rating": 0.85561556,
+      "ratingCount": 74,
       "created": "2024-02-12T08:06:11.923864Z",
-      "updated": "2026-11-22T18:53:12.684087720Z",
+      "updated": "2026-11-22T18:53:12.684087Z",
       "chartUpdated": "2024-02-12T08:06:11.923864Z",
       "hidden": false
     },
@@ -540,9 +597,9 @@
         "plain"
       ],
       "rating": 0.81795555,
-      "ratingCount": 0,
+      "ratingCount": 7,
       "created": "2026-11-21T23:00:10.564546Z",
-      "updated": "2026-11-22T09:38:05.646169881Z",
+      "updated": "2026-11-22T09:38:05.646169Z",
       "chartUpdated": "2026-11-21T23:00:10.564546Z",
       "hidden": false
     },
@@ -569,9 +626,9 @@
         "plain"
       ],
       "rating": 0.776165,
-      "ratingCount": 0,
+      "ratingCount": 115,
       "created": "2026-11-20T10:51:42.861057Z",
-      "updated": "2026-11-21T12:20:17.538679555Z",
+      "updated": "2026-11-21T12:20:17.538679Z",
       "chartUpdated": "2026-11-20T10:51:42.861057Z",
       "hidden": false
     },
@@ -601,10 +658,10 @@
         "Tea",
         "plain"
       ],
-      "rating": 0.9067097,
-      "ratingCount": 0,
+      "rating": 0.9116919,
+      "ratingCount": 14,
       "created": "2026-11-20T14:25:28.653901Z",
-      "updated": "2026-11-20T14:38:42.488253334Z",
+      "updated": "2026-11-20T14:38:42.488253Z",
       "chartUpdated": "2026-11-20T14:25:28.653901Z",
       "hidden": false
     },
@@ -629,9 +686,9 @@
         "plain"
       ],
       "rating": 0.9022576,
-      "ratingCount": 0,
+      "ratingCount": 143,
       "created": "2026-11-20T06:24:12.060125Z",
-      "updated": "2026-11-20T11:34:47.217904994Z",
+      "updated": "2026-11-20T11:34:47.217904Z",
       "chartUpdated": "2026-11-20T06:24:12.060125Z",
       "hidden": false
     },
@@ -658,9 +715,9 @@
         "plain"
       ],
       "rating": 0.813842,
-      "ratingCount": 0,
+      "ratingCount": 15,
       "created": "2026-11-11T09:27:32.704857Z",
-      "updated": "2026-11-20T10:11:07.494664018Z",
+      "updated": "2026-11-20T10:11:07.494664Z",
       "chartUpdated": "2026-11-11T09:27:32.704857Z",
       "hidden": false
     },
@@ -691,7 +748,7 @@
         "plain"
       ],
       "rating": 0.88649786,
-      "ratingCount": 0,
+      "ratingCount": 9,
       "created": "2026-10-30T17:05:14.718122Z",
       "updated": "2026-11-19T18:58:25.176536Z",
       "chartUpdated": "2026-10-30T17:05:14.718122Z",
@@ -720,10 +777,10 @@
         "Stamina",
         "plain"
       ],
-      "rating": 0.88808924,
-      "ratingCount": 0,
+      "rating": 0.8856737,
+      "ratingCount": 25,
       "created": "2026-11-19T07:15:26.267165Z",
-      "updated": "2026-11-19T15:35:39.686920046Z",
+      "updated": "2026-11-19T15:35:39.686920Z",
       "chartUpdated": "2026-11-19T07:15:26.267165Z",
       "hidden": false
     },
@@ -748,10 +805,10 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9361598,
-      "ratingCount": 0,
+      "rating": 0.93716735,
+      "ratingCount": 187,
       "created": "2026-11-13T14:34:29.078083Z",
-      "updated": "2026-11-19T15:00:07.517120527Z",
+      "updated": "2026-11-19T15:00:07.517120Z",
       "chartUpdated": "2026-11-13T14:34:29.078083Z",
       "hidden": false
     },
@@ -775,8 +832,8 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9004313,
-      "ratingCount": 14,
+      "rating": 0.90171695,
+      "ratingCount": 231,
       "created": "2026-11-17T13:20:00.732063Z",
       "updated": "2026-11-19T09:59:48.253268Z",
       "chartUpdated": "2026-11-17T13:20:00.732063Z",
@@ -802,70 +859,11 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.95353264,
-      "ratingCount": 19,
+      "rating": 0.954273,
+      "ratingCount": 58,
       "created": "2025-11-19T12:30:34.185621Z",
       "updated": "2026-11-19T01:41:57.790402Z",
       "chartUpdated": "2025-11-19T12:30:34.185621Z",
-      "hidden": false
-    },
-    {
-      "id": 49273,
-      "name": "Moon Gate",
-      "level": "6K.Lv28[16]",
-      "difficulty": 10.0,
-      "charter": "jiachengli9527",
-      "composer": "shiraishi",
-      "illustrator": "",
-      "description": "历时3小时的大作，修改了初谱的部分逆天排键。本人上传",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/f562d86d-05b2-4560-9dba-bea2d7ed9a8b",
-      "preview": "https://phira.5wyxi.com/files/d4cee658-d959-4483-a572-69609869f30c",
-      "file": "https://phira.5wyxi.com/files/79795545-ade0-45ea-9566-be25bf575d82",
-      "uploader": 1601910,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.8732258,
-      "ratingCount": 0,
-      "created": "2025-11-18T17:12:36.593929Z",
-      "updated": "2026-11-19T01:41:47.350418289Z",
-      "chartUpdated": "2025-11-18T17:12:36.593929Z",
-      "hidden": false
-    },
-    {
-      "id": 47784,
-      "name": "Eureka",
-      "level": "Awaken Lv.7",
-      "difficulty": 7.200001,
-      "charter": "Moonlight",
-      "composer": "sasakure.UK & ArmyTom",
-      "illustrator": "sasakure.UK",
-      "description": "代传已同意，谱师:月_光\n92/1190，97.21%\n\n「透析生命之人与参见艺术之人所见证之刻。」\n双指低难谱面",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/d310bdb1-7283-4b5c-8280-470dbadd4566",
-      "preview": "https://phira.5wyxi.com/files/acd99428-3270-4b25-8fed-331189c38f16",
-      "file": "https://phira.5wyxi.com/files/27c47f30-bbcf-45e1-b3b3-cbf6f80556f1",
-      "uploader": 1891694,
-      "tags": [
-        "DFC",
-        "双指",
-        "常规",
-        "爆发",
-        "乱",
-        "plain"
-      ],
-      "rating": 0.9477424,
-      "ratingCount": 159,
-      "created": "2025-10-06T15:07:53.234125Z",
-      "updated": "2026-11-19T01:40:30.874143252Z",
-      "chartUpdated": "2025-10-06T15:07:53.234125Z",
       "hidden": false
     }
   ]
