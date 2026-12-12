@@ -14,11 +14,11 @@
   "name": "Railway (feat.つずな)",
   "preview": "https://phira.5wyxi.com/files/04d40174-e433-4c43-b5bb-bdf6ac2cd7c4",
   "ranked": false,
-  "rating": 0.94955784,
-  "ratingCount": 428,
-  "reviewed": true,
+  "rating": 0.950138,
+  "ratingCount": 465,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
