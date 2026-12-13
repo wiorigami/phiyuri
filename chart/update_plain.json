@@ -1,6 +1,125 @@
 {
-  "count": 3430,
+  "count": 3434,
   "results": [
+    {
+      "id": 85978,
+      "name": "Lost Requiem",
+      "level": "Tower",
+      "difficulty": 19.4,
+      "charter": "Taloid",
+      "composer": "Ludicin",
+      "illustrator": "KM & Zeth_傑",
+      "description": "我不行了，我不做了，这回真没劲儿了\n做成食就做成食吧\n等以后在改。",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/d427b0cd-34fe-4bba-90b4-b18d2b9323d5",
+      "preview": "https://phira.5wyxi.com/files/05ac9d19-3b7d-4301-b9c3-45aab1418c23",
+      "file": "https://phira.5wyxi.com/files/a7b111b2-d2c9-4b2b-8de8-45edd7ef7c94",
+      "uploader": 7436,
+      "tags": [
+        "",
+        "plain"
+      ],
+      "rating": 0.7482895,
+      "ratingCount": 0,
+      "created": "2026-12-03T03:48:16.114259Z",
+      "updated": "2026-12-13T09:35:39.232374782Z",
+      "chartUpdated": "2026-12-03T03:48:16.114259Z",
+      "hidden": false
+    },
+    {
+      "id": 87019,
+      "name": "Gray Heaven",
+      "level": "Ashes Lv.15",
+      "difficulty": 16.100004,
+      "charter": "No Name",
+      "composer": "かめりあ",
+      "illustrator": "UK",
+      "description": "Source Of Sound DFC精英考核谱\n\n此欧为Source Of Sound战队DFC精英考核谱\n常规过段标准为：98%\nsos精英标准为：98.2%\n审h Q群为：1076662686\n欢迎各位加入Source Of Sound战队\n",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/91fdee65-8f90-4551-a312-01c150546663",
+      "preview": "https://phira.5wyxi.com/files/810d2018-c851-4172-832d-f712d5981e48",
+      "file": "https://phira.5wyxi.com/files/b24aa0d9-a6da-4b65-83a2-870e591014ef",
+      "uploader": 400827,
+      "tags": [
+        "DFC",
+        "sos",
+        "SOS",
+        "双指",
+        "高难",
+        "plain"
+      ],
+      "rating": 0.80552316,
+      "ratingCount": 0,
+      "created": "2026-12-12T17:55:40.344084Z",
+      "updated": "2026-12-13T04:04:49.082251582Z",
+      "chartUpdated": "2026-12-12T17:55:40.344084Z",
+      "hidden": false
+    },
+    {
+      "id": 85678,
+      "name": "莲 Distance （DJ Remix）",
+      "level": "4K 东雪莲 Lv.36 ",
+      "difficulty": 10.0,
+      "charter": "hetao-V",
+      "composer": "AI 东雪莲",
+      "illustrator": "UK",
+      "description": "萌新第一次写叠，请多关照喵！\n歌曲信息: \n时长1分50秒\nBPM 140\n物量数: 1835\n\n常规140大叠图，难度为较难立华奏，需要有一定的4k基础游玩喵",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/abf02930-ce06-425f-ba51-9d400a601842",
+      "preview": "https://phira.5wyxi.com/files/f2c3dbc8-ef08-4074-a21b-4b4be071c095",
+      "file": "https://phira.5wyxi.com/files/e770b5e1-4a8c-4a33-8694-ee59297e51fe",
+      "uploader": 225756,
+      "tags": [
+        "4k",
+        "叠",
+        "Jack",
+        "东雪莲",
+        "plain"
+      ],
+      "rating": 0.6993611,
+      "ratingCount": 0,
+      "created": "2026-11-29T10:08:47.968965Z",
+      "updated": "2026-12-12T14:41:55.982373735Z",
+      "chartUpdated": "2026-11-29T10:08:47.968965Z",
+      "hidden": false
+    },
+    {
+      "id": 86729,
+      "name": "Hope and Dream",
+      "level": "LOVE Lv.20",
+      "difficulty": 10.0,
+      "charter": "冷影   临颜",
+      "composer": "Toby Fox",
+      "illustrator": "",
+      "description": "比较简单的练习谱，新手过渡谱，感谢@临颜.研墨#2293172\n难度大概2dan，支持一下谢谢喵",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/35f1cc8c-96de-4cfb-9034-8436e61b11b7",
+      "preview": "https://phira.5wyxi.com/files/f7342190-2682-4db2-bc00-e41c0a7ecf8c",
+      "file": "https://phira.5wyxi.com/files/43394054-0a20-4c78-aa93-6bdcc7c41713",
+      "uploader": 4623920,
+      "tags": [
+        "4k",
+        "plain"
+      ],
+      "rating": 0.89001995,
+      "ratingCount": 0,
+      "created": "2026-12-10T06:27:42.980113Z",
+      "updated": "2026-12-12T13:54:27.887070793Z",
+      "chartUpdated": "2026-12-10T06:27:42.980113Z",
+      "hidden": false
+    },
     {
       "id": 63105,
       "name": "Primordial Complex",
@@ -25,7 +144,7 @@
         "合作谱",
         "plain"
       ],
-      "rating": 0.7482895,
+      "rating": 0.7803841,
       "ratingCount": 0,
       "created": "2026-06-29T09:26:58.215158Z",
       "updated": "2026-12-12T09:20:15.382259851Z",
@@ -52,7 +171,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8927294,
+      "rating": 0.9122482,
       "ratingCount": 0,
       "created": "2026-11-01T08:01:02.226796Z",
       "updated": "2026-12-11T16:46:26.395040010Z",
@@ -109,7 +228,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.8257282,
+      "rating": 0.8423025,
       "ratingCount": 0,
       "created": "2026-11-28T06:06:38.538803Z",
       "updated": "2026-12-10T15:54:18.089256Z",
@@ -136,7 +255,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8504025,
+      "rating": 0.8690693,
       "ratingCount": 0,
       "created": "2026-11-21T19:31:14.926529Z",
       "updated": "2026-12-10T15:13:41.980902Z",
@@ -196,7 +315,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.8853378,
+      "rating": 0.87894243,
       "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
       "updated": "2026-12-07T14:14:52.287069Z",
@@ -223,7 +342,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.90371543,
+      "rating": 0.90021634,
       "ratingCount": 55,
       "created": "2026-12-05T13:43:22.678229Z",
       "updated": "2026-12-05T16:11:09.873723Z",
@@ -250,7 +369,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.92415714,
+      "rating": 0.9233254,
       "ratingCount": 128,
       "created": "2024-02-15T01:19:41.719670Z",
       "updated": "2026-12-04T04:15:47.637103Z",
@@ -306,7 +425,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9248875,
+      "rating": 0.92587924,
       "ratingCount": 128,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717Z",
@@ -334,7 +453,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.93080074,
+      "rating": 0.93069273,
       "ratingCount": 154,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810Z",
@@ -366,7 +485,7 @@
         "研究",
         "plain"
       ],
-      "rating": 0.8896414,
+      "rating": 0.8850552,
       "ratingCount": 29,
       "created": "2026-12-01T14:46:35.526935Z",
       "updated": "2026-12-02T00:16:01.151658Z",
@@ -399,7 +518,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.8971227,
+      "rating": 0.8938877,
       "ratingCount": 44,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443Z",
@@ -454,7 +573,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.944859,
+      "rating": 0.9458534,
       "ratingCount": 205,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851Z",
@@ -482,7 +601,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.90326375,
+      "rating": 0.9050568,
       "ratingCount": 153,
       "created": "2026-11-23T13:15:47.504419Z",
       "updated": "2026-11-26T13:26:12.293636Z",
@@ -594,7 +713,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8896479,
+      "rating": 0.89311814,
       "ratingCount": 30,
       "created": "2026-08-24T14:26:11.996530Z",
       "updated": "2026-11-23T12:37:42.972445Z",
@@ -621,7 +740,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.94071805,
+      "rating": 0.9427075,
       "ratingCount": 77,
       "created": "2026-02-12T07:08:37.582787Z",
       "updated": "2026-11-23T12:27:35.224530Z",
@@ -710,7 +829,7 @@
         "叠",
         "plain"
       ],
-      "rating": 0.776165,
+      "rating": 0.7755633,
       "ratingCount": 115,
       "created": "2026-11-20T10:51:42.861057Z",
       "updated": "2026-11-21T12:20:17.538679Z",
@@ -743,130 +862,11 @@
         "Tea",
         "plain"
       ],
-      "rating": 0.9116919,
+      "rating": 0.9202561,
       "ratingCount": 14,
       "created": "2026-11-20T14:25:28.653901Z",
       "updated": "2026-11-20T14:38:42.488253Z",
       "chartUpdated": "2026-11-20T14:25:28.653901Z",
-      "hidden": false
-    },
-    {
-      "id": 84497,
-      "name": "Memoria Plūviæ",
-      "level": "4k Lv.31",
-      "difficulty": 30.0,
-      "charter": "尘晰 起 食欲",
-      "composer": "YistZx",
-      "illustrator": "铃暮Moor（ai二改）",
-      "description": "合作谱，个人感觉写的挺满意的，负责了大部分配置，@ZENITH_食欲でちゅん#42791 负责了高潮乱的配置。@qi_-#2340 负责了休息段以及采音修改\n大家玩得开心",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/9070d788-3e95-44a8-9caa-6823834bb9f6",
-      "preview": "https://phira.5wyxi.com/files/05c2c620-ffbe-438d-b465-1177be948bae",
-      "file": "https://phira.5wyxi.com/files/667b0715-de3e-48ea-9dc7-bb94b62d5285",
-      "uploader": 4379248,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.9029335,
-      "ratingCount": 143,
-      "created": "2026-11-20T06:24:12.060125Z",
-      "updated": "2026-11-20T11:34:47.217904Z",
-      "chartUpdated": "2026-11-20T06:24:12.060125Z",
-      "hidden": false
-    },
-    {
-      "id": 83600,
-      "name": "Burn (haocore mix）",
-      "level": "Lv.32",
-      "difficulty": 32.0,
-      "charter": "LingLi",
-      "composer": "Haose Music！",
-      "illustrator": "Convert by MVP",
-      "description": "这个是我写的第一个谱子，也是我要上传的第一个，写的不好的话也可以理解毕竟这个是我当时随手写的",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/1c18e68a-7aee-4a9b-8819-8660bf92d065",
-      "preview": "https://phira.5wyxi.com/files/e621d0e1-5e63-4245-ab2b-0423c8de4b88",
-      "file": "https://phira.5wyxi.com/files/3883d189-0c39-40ff-847d-eecaa9b263f6",
-      "uploader": 1009131,
-      "tags": [
-        "4k",
-        "叠",
-        "plain"
-      ],
-      "rating": 0.813842,
-      "ratingCount": 15,
-      "created": "2026-11-11T09:27:32.704857Z",
-      "updated": "2026-11-20T10:11:07.494664Z",
-      "chartUpdated": "2026-11-11T09:27:32.704857Z",
-      "hidden": false
-    },
-    {
-      "id": 82568,
-      "name": "Der Wald（Kors k remix）",
-      "level": "Speed Lv.17",
-      "difficulty": 17.700006,
-      "charter": "DFC_TEAM",
-      "composer": "Kros K",
-      "illustrator": "UK",
-      "description": "谱师本人上传\n本次更新：修改谱面流速、修改难度合理性",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/5443319b-8bbe-45a1-8f6e-379240b780d5",
-      "preview": "https://phira.5wyxi.com/files/b0026864-ff9c-489c-8c22-39df22bbbcdd",
-      "file": "https://phira.5wyxi.com/files/b43c7bb9-00be-432a-97fb-36aabb722615",
-      "uploader": 737822,
-      "tags": [
-        "DFC",
-        "双指",
-        "高难",
-        "乱",
-        "Zeta",
-        "Tea",
-        "plain"
-      ],
-      "rating": 0.88649786,
-      "ratingCount": 9,
-      "created": "2026-10-30T17:05:14.718122Z",
-      "updated": "2026-11-19T18:58:25.176536Z",
-      "chartUpdated": "2026-10-30T17:05:14.718122Z",
-      "hidden": false
-    },
-    {
-      "id": 84423,
-      "name": "Intersect Thunderbolt-Remix",
-      "level": "Stamina Lv.18",
-      "difficulty": 17.900003,
-      "charter": "GUEST",
-      "composer": "S.S.H.",
-      "illustrator": "Convert by MVP",
-      "description": "The greatness of humanity is the greatness of courage.",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/8a78d182-4263-4a68-933f-0bd5b31cfb74",
-      "preview": "https://phira.5wyxi.com/files/870ff8e5-fc07-420d-b280-6d23fdda07bc",
-      "file": "https://phira.5wyxi.com/files/539d62a7-d164-4ef6-97c6-59f335b56a19",
-      "uploader": 4495060,
-      "tags": [
-        "4K",
-        "eXceed",
-        "Stamina",
-        "plain"
-      ],
-      "rating": 0.8856737,
-      "ratingCount": 25,
-      "created": "2026-11-19T07:15:26.267165Z",
-      "updated": "2026-11-19T15:35:39.686920Z",
-      "chartUpdated": "2026-11-19T07:15:26.267165Z",
       "hidden": false
     }
   ]
