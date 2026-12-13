@@ -14,11 +14,11 @@
   "name": "FOXGLOVE",
   "preview": "https://phira.5wyxi.com/files/b1f65d70-b2fa-4138-a012-44ea46a5f8fd",
   "ranked": false,
-  "rating": 0.7803841,
-  "ratingCount": 2,
-  "reviewed": true,
+  "rating": 0.8745744,
+  "ratingCount": 46,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
