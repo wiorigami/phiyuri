@@ -14,11 +14,11 @@
   "name": "Pierrot Fixer",
   "preview": "https://phira.5wyxi.com/files/170dd933-2fb8-4f13-a259-8573a55cd074",
   "ranked": false,
-  "rating": 0.80244935,
-  "ratingCount": 46,
-  "reviewed": true,
+  "rating": 0.83098197,
+  "ratingCount": 65,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],
