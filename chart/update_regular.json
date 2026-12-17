@@ -1,6 +1,60 @@
 {
-  "count": 9831,
+  "count": 9833,
   "results": [
+    {
+      "id": 79390,
+      "name": "刀子",
+      "level": "IN Lv.15",
+      "difficulty": 15.5,
+      "charter": "Evil在线教你写份谱",
+      "composer": "卦者灵风",
+      "illustrator": "银色の猫先生",
+      "description": "新人三谱,难免有写的不好的地方,求轻喷qwq",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/ee01214e-d13b-4a0f-994a-ecaa4591c52b",
+      "preview": "https://phira.5wyxi.com/files/9c1135aa-c696-43e8-b0b0-97882f804472",
+      "file": "https://phira.5wyxi.com/files/13d5f400-c7b7-4083-8ca6-5986bad0dd64",
+      "uploader": 1689432,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.91906476,
+      "ratingCount": 0,
+      "created": "2026-09-29T02:46:08.293353Z",
+      "updated": "2026-12-16T11:20:24.832244400Z",
+      "chartUpdated": "2026-09-29T02:46:08.293353Z",
+      "hidden": false
+    },
+    {
+      "id": 85974,
+      "name": "What's up? Pop!",
+      "level": "IN Lv.16",
+      "difficulty": 16.4,
+      "charter": "手残的KID",
+      "composer": "Capchii feat. 初音ミク",
+      "illustrator": "みたう",
+      "description": null,
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/f7e9d953-2232-43b2-b380-826344d95e7a",
+      "preview": "https://phira.5wyxi.com/files/52456046-6d85-416c-b976-e53751df899b",
+      "file": "https://phira.5wyxi.com/files/39ad365a-f91c-4051-a98d-9fb16b916e99",
+      "uploader": 278185,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9267385,
+      "ratingCount": 28,
+      "created": "2026-12-03T00:22:04.288608Z",
+      "updated": "2026-12-16T11:18:52.693200Z",
+      "chartUpdated": "2026-12-03T00:22:04.288608Z",
+      "hidden": false
+    },
     {
       "id": 87334,
       "name": "限りなく灰色へ、",
@@ -21,7 +75,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9113136,
+      "rating": 0.94837505,
       "ratingCount": 16,
       "created": "2026-12-16T08:21:59.610145Z",
       "updated": "2026-12-16T11:00:11.922707100Z",
@@ -48,7 +102,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.80549586,
+      "rating": 0.84231174,
       "ratingCount": 0,
       "created": "2026-12-12T04:30:40.091507Z",
       "updated": "2026-12-16T02:05:42.411252693Z",
@@ -75,7 +129,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8769195,
+      "rating": 0.9099855,
       "ratingCount": 0,
       "created": "2026-12-15T03:25:48.116294Z",
       "updated": "2026-12-16T01:57:39.217470914Z",
@@ -102,7 +156,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8463743,
+      "rating": 0.84034663,
       "ratingCount": 0,
       "created": "2026-11-19T03:14:23.315248Z",
       "updated": "2026-12-16T00:57:15.054770662Z",
@@ -132,7 +186,7 @@
         "AT18",
         "regular"
       ],
-      "rating": 0.8126162,
+      "rating": 0.814211,
       "ratingCount": 0,
       "created": "2026-11-28T10:58:53.160623Z",
       "updated": "2026-12-15T15:41:18.060545454Z",
@@ -159,7 +213,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9336536,
+      "rating": 0.9403087,
       "ratingCount": 82,
       "created": "2026-12-12T15:19:26.098341Z",
       "updated": "2026-12-15T12:17:45.445715090Z",
@@ -186,7 +240,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.85733736,
+      "rating": 0.8859097,
       "ratingCount": 0,
       "created": "2026-12-15T10:14:15.851540Z",
       "updated": "2026-12-15T11:57:35.585045118Z",
@@ -216,7 +270,7 @@
         "Go",
         "regular"
       ],
-      "rating": 0.90967184,
+      "rating": 0.9110068,
       "ratingCount": 0,
       "created": "2026-12-13T15:57:50.068079Z",
       "updated": "2026-12-15T11:57:16.289639668Z",
@@ -243,7 +297,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8901068,
+      "rating": 0.9007576,
       "ratingCount": 40,
       "created": "2026-12-13T21:04:39.933162Z",
       "updated": "2026-12-15T11:57:05.055499Z",
@@ -270,7 +324,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91913456,
+      "rating": 0.93447447,
       "ratingCount": 0,
       "created": "2026-12-14T06:53:11.277240Z",
       "updated": "2026-12-15T11:56:55.350942622Z",
@@ -297,7 +351,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9120655,
+      "rating": 0.9240985,
       "ratingCount": 7,
       "created": "2026-12-13T15:32:40.806346Z",
       "updated": "2026-12-15T11:56:38.958361Z",
@@ -324,7 +378,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9502187,
+      "rating": 0.950237,
       "ratingCount": 0,
       "created": "2026-12-06T04:39:54.181012Z",
       "updated": "2026-12-15T03:09:47.331342914Z",
@@ -351,7 +405,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.911316,
+      "rating": 0.9223666,
       "ratingCount": 0,
       "created": "2026-12-06T04:35:14.704614Z",
       "updated": "2026-12-15T03:07:54.899234976Z",
@@ -378,7 +432,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7646039,
+      "rating": 0.77966046,
       "ratingCount": 0,
       "created": "2026-09-16T22:28:46.935945Z",
       "updated": "2026-12-15T02:49:06.165295907Z",
@@ -405,7 +459,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9491129,
+      "rating": 0.9496558,
       "ratingCount": 153,
       "created": "2026-11-24T16:05:32.393428Z",
       "updated": "2026-12-14T16:15:51.095446191Z",
@@ -432,7 +486,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89649254,
+      "rating": 0.90090984,
       "ratingCount": 33,
       "created": "2026-12-14T13:32:07.135827Z",
       "updated": "2026-12-14T14:14:45.444396Z",
@@ -459,7 +513,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9338998,
+      "rating": 0.93644667,
       "ratingCount": 2,
       "created": "2026-08-13T05:47:23.821323Z",
       "updated": "2026-12-13T15:21:54.088574Z",
@@ -486,7 +540,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93936265,
+      "rating": 0.9385409,
       "ratingCount": 1,
       "created": "2026-10-11T07:37:52.159965Z",
       "updated": "2026-12-13T15:10:33.970629815Z",
@@ -540,7 +594,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91364264,
+      "rating": 0.913434,
       "ratingCount": 989,
       "created": "2026-07-11T14:40:16.226071Z",
       "updated": "2026-12-13T13:36:34.556371335Z",
@@ -567,7 +621,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.872608,
+      "rating": 0.89108145,
       "ratingCount": 17,
       "created": "2026-10-10T13:32:15.988619Z",
       "updated": "2026-12-13T13:35:22.833096Z",
@@ -596,7 +650,7 @@
         "Ruv",
         "regular"
       ],
-      "rating": 0.91891867,
+      "rating": 0.9207915,
       "ratingCount": 0,
       "created": "2026-11-18T15:33:31.275017Z",
       "updated": "2026-12-13T13:34:53.055016096Z",
@@ -623,7 +677,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.83674276,
+      "rating": 0.8417788,
       "ratingCount": 59,
       "created": "2026-12-12T12:07:57.167991Z",
       "updated": "2026-12-13T08:53:40.206717Z",
@@ -677,7 +731,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.939392,
+      "rating": 0.9394062,
       "ratingCount": 0,
       "created": "2026-12-12T13:00:46.021763Z",
       "updated": "2026-12-13T06:52:34.339441881Z",
@@ -704,7 +758,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93327147,
+      "rating": 0.93228877,
       "ratingCount": 0,
       "created": "2026-12-12T22:31:01.573035Z",
       "updated": "2026-12-13T01:58:19.889466081Z",
@@ -731,7 +785,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.95451283,
+      "rating": 0.95340145,
       "ratingCount": 0,
       "created": "2026-12-12T17:16:32.563192Z",
       "updated": "2026-12-12T17:55:19.230112Z",
@@ -758,65 +812,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8780653,
+      "rating": 0.87883914,
       "ratingCount": 4,
       "created": "2026-12-12T11:16:32.127735Z",
       "updated": "2026-12-12T12:53:30.416531Z",
       "chartUpdated": "2026-12-12T11:16:32.127735Z",
-      "hidden": false
-    },
-    {
-      "id": 86751,
-      "name": "DEMON'S SHOT",
-      "level": "IN Lv.14",
-      "difficulty": 14.8,
-      "charter": "AutinoBQ",
-      "composer": "ΑΙoЬαhп +8 I",
-      "illustrator": "Uпkпоwп",
-      "description": null,
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/37c4b402-8190-4f14-905a-0565164a5c59",
-      "preview": "https://phira.5wyxi.com/files/3bda2f72-ca37-4949-8045-1c6fa391b34c",
-      "file": "https://phira.5wyxi.com/files/7f199812-02a1-49ec-a3b8-632655cca1e6",
-      "uploader": 825,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9494867,
-      "ratingCount": 2660,
-      "created": "2026-12-10T11:32:04.890469Z",
-      "updated": "2026-12-12T11:55:08.384195329Z",
-      "chartUpdated": "2026-12-10T11:32:04.890469Z",
-      "hidden": false
-    },
-    {
-      "id": 86915,
-      "name": "Con::neC",
-      "level": "Δ",
-      "difficulty": 16.300001,
-      "charter": "Con::versE",
-      "composer": "Salty Salt",
-      "illustrator": "群青kurara feat. Jimwaz (Chloe modified)",
-      "description": "合作谱师：@ZuanFeng007#260744 @zzxl12138#51 @Swan-Shadow#527774\n定数：Δ（16.3）\n物量：1091\n总线数：300\n事件总数：3.2w\n净工时：50h+\n消耗时间：两周\n谱面预览：BV1bkCdzPETz\n\n谱师留言\n狐狸：写了差不多一半，比较有意思的是converse虽然是connect和universe拼起来的，但是刚好有着另一面的意思，所以就使用了这个名义\n钻风：负责了水群以及塞入十万速炸所有人rpe。\n鸿影：负责进行爆肝让谱面变得更创以及在大群里演戏让大家以为我们写的不是同一张谱喵\n还是鸿影：比较新奇的一次合作！写rizline的曲子就是得像曲名ConneC一样将大家联系在一起才对呀\nzzxl：负责摸鱼，制造bug和炸所有人rpe",
-      "ranked": false,
-      "reviewed": false,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/f70582aa-2f51-4154-b39e-b467b60054c4",
-      "preview": "https://phira.5wyxi.com/files/6a9f0cb1-45b8-4428-9bd5-28fe18138e61",
-      "file": "https://phira.5wyxi.com/files/e2e08704-25cf-44e8-92da-6964ee6ed6df",
-      "uploader": 86995,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.94309306,
-      "ratingCount": 8,
-      "created": "2026-12-12T07:08:36.872490Z",
-      "updated": "2026-12-12T08:08:05.187799Z",
-      "chartUpdated": "2026-12-12T07:08:36.872490Z",
       "hidden": false
     }
   ]
