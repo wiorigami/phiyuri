@@ -1,6 +1,114 @@
 {
-  "count": 9833,
+  "count": 9831,
   "results": [
+    {
+      "id": 87537,
+      "name": "伊天珀凌",
+      "level": "IN  Lv.16",
+      "difficulty": 16.0,
+      "charter": "Skyward Ech0 0f 7",
+      "composer": "南愁Nanchou",
+      "illustrator": "Issen(Designed By 007)",
+      "description": "B站@钻风想睡觉\n配置改版",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/c57984c7-85ca-4c2a-8e54-781246a71e2c",
+      "preview": "https://phira.5wyxi.com/files/7f1ff7cb-c569-47c1-846e-8e2f71396c70",
+      "file": "https://phira.5wyxi.com/files/395d5df3-a173-40c8-b1c4-5ba982082bfb",
+      "uploader": 260744,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.84626126,
+      "ratingCount": 0,
+      "created": "2026-12-18T17:55:38.319742Z",
+      "updated": "2026-12-18T23:48:43.597815939Z",
+      "chartUpdated": "2026-12-18T17:55:38.319742Z",
+      "hidden": false
+    },
+    {
+      "id": 87471,
+      "name": "Eschatology",
+      "level": "AT Lv.17",
+      "difficulty": 17.0,
+      "charter": "む_Akira a.k.a \"terminate\"",
+      "composer": "Ludicin",
+      "illustrator": "Sherii/Akumerii & Azura Roberts",
+      "description": "B站む_Akira本人上传",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/07fc9b98-a53c-4b1f-8851-2d16d2a66c75",
+      "preview": "https://phira.5wyxi.com/files/1ad2fc4a-84b2-4774-8ef7-ac19d622027b",
+      "file": "https://phira.5wyxi.com/files/eed9bc46-d090-41f5-93e5-829f59f611a6",
+      "uploader": 92993,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9175536,
+      "ratingCount": 11,
+      "created": "2026-12-18T10:56:42.248578Z",
+      "updated": "2026-12-18T16:48:57.218091Z",
+      "chartUpdated": "2026-12-18T16:48:57.218091Z",
+      "hidden": false
+    },
+    {
+      "id": 87016,
+      "name": "降る星のアスター",
+      "level": "IN Lv.14",
+      "difficulty": 14.699999,
+      "charter": "16yo cute JPOP Chino from Rabbithouse vs. the Kipfel",
+      "composer": "Nemurimachi",
+      "illustrator": "5byte",
+      "description": "@Ex1stenS#1503\n推荐使用3:2比例、1.0-1.1键宽游玩",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": true,
+      "illustration": "https://phira.5wyxi.com/files/a3fd2c7b-8228-4d87-b810-539049664321",
+      "preview": "https://phira.5wyxi.com/files/9fa40ecf-ef50-4f20-baa2-f06e1f942bff",
+      "file": "https://phira.5wyxi.com/files/04f8ed5f-3551-4844-8fb6-8e79caca14b6",
+      "uploader": 4535428,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.95045006,
+      "ratingCount": 304,
+      "created": "2026-12-12T17:16:32.563192Z",
+      "updated": "2026-12-18T11:31:15.994846953Z",
+      "chartUpdated": "2026-12-12T17:16:32.563192Z",
+      "hidden": false
+    },
+    {
+      "id": 84907,
+      "name": "Titania",
+      "level": "IN Lv.16",
+      "difficulty": 16.0,
+      "charter": "Pancake",
+      "composer": "xi",
+      "illustrator": "",
+      "description": "江江比耶\nBV1ggyez6EF9\n本人上传",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": true,
+      "illustration": "https://phira.5wyxi.com/files/ac9e82a4-35a9-4114-9ab8-ac1be5c9c4f9",
+      "preview": "https://phira.5wyxi.com/files/4df954f1-7996-4e60-8b7e-5c3e756fad89",
+      "file": "https://phira.5wyxi.com/files/2655fd10-5b44-4b2e-af4c-dc9981542592",
+      "uploader": 251121,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.93012893,
+      "ratingCount": 412,
+      "created": "2026-11-22T12:57:10.690017Z",
+      "updated": "2026-12-18T07:43:07.003070846Z",
+      "chartUpdated": "2026-12-18T07:43:07.003070846Z",
+      "hidden": false
+    },
     {
       "id": 84495,
       "name": "Experienced Not Slackers(骨镌霜痕,心火长明)",
@@ -21,7 +129,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9030454,
+      "rating": 0.9367001,
       "ratingCount": 0,
       "created": "2026-11-20T05:47:12.622752Z",
       "updated": "2026-12-17T16:16:55.231012789Z",
@@ -48,7 +156,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9183975,
+      "rating": 0.9262939,
       "ratingCount": 0,
       "created": "2026-09-29T02:46:08.293353Z",
       "updated": "2026-12-16T11:20:24.832244400Z",
@@ -75,7 +183,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92839384,
+      "rating": 0.9289086,
       "ratingCount": 28,
       "created": "2026-12-03T00:22:04.288608Z",
       "updated": "2026-12-16T11:18:52.693200Z",
@@ -102,7 +210,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9296137,
+      "rating": 0.9302558,
       "ratingCount": 16,
       "created": "2026-12-16T08:21:59.610145Z",
       "updated": "2026-12-16T11:00:11.922707100Z",
@@ -129,7 +237,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.81888354,
+      "rating": 0.8431448,
       "ratingCount": 0,
       "created": "2026-12-12T04:30:40.091507Z",
       "updated": "2026-12-16T02:05:42.411252693Z",
@@ -156,7 +264,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92943186,
+      "rating": 0.93639964,
       "ratingCount": 0,
       "created": "2026-12-15T03:25:48.116294Z",
       "updated": "2026-12-16T01:57:39.217470914Z",
@@ -183,7 +291,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8613714,
+      "rating": 0.86972326,
       "ratingCount": 0,
       "created": "2026-11-19T03:14:23.315248Z",
       "updated": "2026-12-16T00:57:15.054770662Z",
@@ -213,7 +321,7 @@
         "AT18",
         "regular"
       ],
-      "rating": 0.7915666,
+      "rating": 0.83643895,
       "ratingCount": 0,
       "created": "2026-11-28T10:58:53.160623Z",
       "updated": "2026-12-15T15:41:18.060545454Z",
@@ -240,7 +348,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9302326,
+      "rating": 0.9299201,
       "ratingCount": 82,
       "created": "2026-12-12T15:19:26.098341Z",
       "updated": "2026-12-15T12:17:45.445715090Z",
@@ -267,7 +375,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8933444,
+      "rating": 0.89372146,
       "ratingCount": 0,
       "created": "2026-12-15T10:14:15.851540Z",
       "updated": "2026-12-15T11:57:35.585045118Z",
@@ -297,7 +405,7 @@
         "Go",
         "regular"
       ],
-      "rating": 0.90655965,
+      "rating": 0.9054311,
       "ratingCount": 0,
       "created": "2026-12-13T15:57:50.068079Z",
       "updated": "2026-12-15T11:57:16.289639668Z",
@@ -324,7 +432,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8973273,
+      "rating": 0.89756435,
       "ratingCount": 40,
       "created": "2026-12-13T21:04:39.933162Z",
       "updated": "2026-12-15T11:57:05.055499Z",
@@ -351,7 +459,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9318158,
+      "rating": 0.9357898,
       "ratingCount": 0,
       "created": "2026-12-14T06:53:11.277240Z",
       "updated": "2026-12-15T11:56:55.350942622Z",
@@ -378,7 +486,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.936114,
+      "rating": 0.92357105,
       "ratingCount": 7,
       "created": "2026-12-13T15:32:40.806346Z",
       "updated": "2026-12-15T11:56:38.958361Z",
@@ -405,7 +513,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.95362574,
+      "rating": 0.95372534,
       "ratingCount": 0,
       "created": "2026-12-06T04:39:54.181012Z",
       "updated": "2026-12-15T03:09:47.331342914Z",
@@ -432,7 +540,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92493814,
+      "rating": 0.92848116,
       "ratingCount": 0,
       "created": "2026-12-06T04:35:14.704614Z",
       "updated": "2026-12-15T03:07:54.899234976Z",
@@ -459,7 +567,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7687557,
+      "rating": 0.7455169,
       "ratingCount": 0,
       "created": "2026-09-16T22:28:46.935945Z",
       "updated": "2026-12-15T02:49:06.165295907Z",
@@ -486,7 +594,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9483076,
+      "rating": 0.94845015,
       "ratingCount": 153,
       "created": "2026-11-24T16:05:32.393428Z",
       "updated": "2026-12-14T16:15:51.095446191Z",
@@ -513,7 +621,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9036965,
+      "rating": 0.905594,
       "ratingCount": 33,
       "created": "2026-12-14T13:32:07.135827Z",
       "updated": "2026-12-14T14:14:45.444396Z",
@@ -540,7 +648,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9353518,
+      "rating": 0.9334766,
       "ratingCount": 2,
       "created": "2026-08-13T05:47:23.821323Z",
       "updated": "2026-12-13T15:21:54.088574Z",
@@ -567,7 +675,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9339029,
+      "rating": 0.93191594,
       "ratingCount": 1,
       "created": "2026-10-11T07:37:52.159965Z",
       "updated": "2026-12-13T15:10:33.970629815Z",
@@ -594,7 +702,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8598456,
+      "rating": 0.85469544,
       "ratingCount": 0,
       "created": "2026-11-29T04:44:10.805862Z",
       "updated": "2026-12-13T13:41:17.993968301Z",
@@ -621,7 +729,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91421473,
+      "rating": 0.914664,
       "ratingCount": 989,
       "created": "2026-07-11T14:40:16.226071Z",
       "updated": "2026-12-13T13:36:34.556371335Z",
@@ -648,7 +756,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8939219,
+      "rating": 0.88354665,
       "ratingCount": 17,
       "created": "2026-10-10T13:32:15.988619Z",
       "updated": "2026-12-13T13:35:22.833096Z",
@@ -677,7 +785,7 @@
         "Ruv",
         "regular"
       ],
-      "rating": 0.9182868,
+      "rating": 0.9160608,
       "ratingCount": 0,
       "created": "2026-11-18T15:33:31.275017Z",
       "updated": "2026-12-13T13:34:53.055016096Z",
@@ -704,119 +812,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.85501677,
+      "rating": 0.84940815,
       "ratingCount": 59,
       "created": "2026-12-12T12:07:57.167991Z",
       "updated": "2026-12-13T08:53:40.206717Z",
       "chartUpdated": "2026-12-12T12:07:57.167991Z",
-      "hidden": false
-    },
-    {
-      "id": 82374,
-      "name": "In My Heart -discovered-",
-      "level": "IN Lv.14",
-      "difficulty": 14.0,
-      "charter": "Daimeng",
-      "composer": "Silentroom/ゆうゆ",
-      "illustrator": "蟹江",
-      "description": null,
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/fefcace4-9f06-46d1-a1fc-afbbc2235649",
-      "preview": "https://phira.5wyxi.com/files/4d81b737-2c9a-41ee-95a3-677b04063ab9",
-      "file": "https://phira.5wyxi.com/files/20a987e5-9837-4fe9-9605-4397d4846733",
-      "uploader": 2777,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.78862685,
-      "ratingCount": 0,
-      "created": "2026-10-28T10:36:10.000031Z",
-      "updated": "2026-12-13T08:51:47.094340719Z",
-      "chartUpdated": "2026-10-28T10:36:10.000031Z",
-      "hidden": false
-    },
-    {
-      "id": 86986,
-      "name": "熄灭",
-      "level": "IN",
-      "difficulty": 12.50001,
-      "charter": "兮梦",
-      "composer": "TC",
-      "illustrator": "doubao",
-      "description": "演示视频:BV1G2ywzREqd\n由谱师本人上传，好美的谱子口牙",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/bfa7ed98-5955-44ab-87f1-8ad1030705d7",
-      "preview": "https://phira.5wyxi.com/files/1833ed0a-9bb0-4d8f-9a7e-152c834b21d9",
-      "file": "https://phira.5wyxi.com/files/e99eeaea-c72f-4c53-b94b-8e75316943ec",
-      "uploader": 402067,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9389177,
-      "ratingCount": 0,
-      "created": "2026-12-12T13:00:46.021763Z",
-      "updated": "2026-12-13T06:52:34.339441881Z",
-      "chartUpdated": "2026-12-12T13:00:46.021763Z",
-      "hidden": false
-    },
-    {
-      "id": 87024,
-      "name": "DEMON'S SHOT",
-      "level": "IN Lv.16",
-      "difficulty": 16.2,
-      "charter": "Yurina_Nasa",
-      "composer": "ΑΙoЬαhп +8 I/DEMONDICE",
-      "illustrator": "",
-      "description": "本人上传\n9h速写\n没啥可说的 神曲\n游戏也挺好玩 就是有个人一直抢我9喝",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/14c6693c-3fe3-417e-8d09-8cc3a9ee4332",
-      "preview": "https://phira.5wyxi.com/files/5557b062-b579-4f83-9805-0870dcb86e91",
-      "file": "https://phira.5wyxi.com/files/0a5ef4a0-6e02-4f83-b021-64707bc81467",
-      "uploader": 73294,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9349805,
-      "ratingCount": 0,
-      "created": "2026-12-12T22:31:01.573035Z",
-      "updated": "2026-12-13T01:58:19.889466081Z",
-      "chartUpdated": "2026-12-12T22:31:01.573035Z",
-      "hidden": false
-    },
-    {
-      "id": 87016,
-      "name": "降る星のアスター",
-      "level": "IN Lv.15",
-      "difficulty": 15.0,
-      "charter": "16yo cute JPOP Chino from Rabbithouse vs. the Kipfel",
-      "composer": "Nemurimachi",
-      "illustrator": "5byte",
-      "description": "@Ex1stenS#1503\n推荐使用3:2比例、1.0-1.1键宽游玩",
-      "ranked": false,
-      "reviewed": false,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/18cae0a3-31aa-4968-8986-e913c0c1e73c",
-      "preview": "https://phira.5wyxi.com/files/270179a6-e13d-4627-80e3-b3b8128fe9cb",
-      "file": "https://phira.5wyxi.com/files/059f61f1-6ee6-4201-86f0-714d361fcbc3",
-      "uploader": 4535428,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.95415163,
-      "ratingCount": 0,
-      "created": "2026-12-12T17:16:32.563192Z",
-      "updated": "2026-12-12T17:55:19.230112Z",
-      "chartUpdated": "2026-12-12T17:16:32.563192Z",
       "hidden": false
     }
   ]
