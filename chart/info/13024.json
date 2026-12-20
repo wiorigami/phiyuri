@@ -1,11 +1,12 @@
 {
-  "chartUpdated": "2026-07-28T00:39:09.997248Z",
+  "chartUpdated": "2026-12-19T12:50:08.283482Z",
   "charter": "ZMYisStar",
   "composer": "Ju_E",
   "created": "2023-12-31T03:38:13.322962Z",
   "description": null,
   "difficulty": 13.0,
   "file": "https://phira.5wyxi.com/files/9ab8c031-74a6-444f-b72f-e70d4dc07d0d",
+  "hidden": false,
   "id": 13024,
   "illustration": "https://phira.5wyxi.com/files/3442aa6f-5ab2-415c-97ed-553a03b0d53c",
   "illustrator": "",
@@ -13,14 +14,14 @@
   "name": "Twinkle Shower",
   "preview": "https://phira.5wyxi.com/files/0f23e492-f9ed-43cc-a9da-39bc16625adb",
   "ranked": false,
-  "rating": 0.94657284,
-  "ratingCount": 612,
-  "reviewed": false,
+  "rating": 0.93181777,
+  "ratingCount": 802,
+  "reviewed": true,
   "stable": false,
-  "stableRequest": true,
+  "stableRequest": false,
   "tags": [
     "regular"
   ],
-  "updated": "2026-07-28T00:39:09.997248Z",
+  "updated": "2026-12-19T12:50:08.283482Z",
   "uploader": 1292
 }
