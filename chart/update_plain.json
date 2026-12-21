@@ -1,6 +1,91 @@
 {
-  "count": 3430,
+  "count": 3432,
   "results": [
+    {
+      "id": 87467,
+      "name": "雨爱（remix）",
+      "level": "4k Lv.22",
+      "difficulty": 1.0,
+      "charter": "冷影",
+      "composer": "BLUE屿蓝",
+      "illustrator": "辞流序水",
+      "description": "作者本人上传，难度大概2dan，玩的开心。“也就是说，是五条悟赢了。”",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/5fa25306-532f-4438-be0a-10746c71f7cf",
+      "preview": "https://phira.5wyxi.com/files/a5871642-eb54-4b27-ace7-0fad8c532bdf",
+      "file": "https://phira.5wyxi.com/files/1e54eb67-9279-4a6d-8b0b-1e9e81f3ba97",
+      "uploader": 4623920,
+      "tags": [
+        "4k",
+        "plain"
+      ],
+      "rating": 0.85873795,
+      "ratingCount": 0,
+      "created": "2026-12-18T10:29:22.653029Z",
+      "updated": "2026-12-20T15:59:31.353475579Z",
+      "chartUpdated": "2026-12-18T10:29:22.653029Z",
+      "hidden": false
+    },
+    {
+      "id": 87751,
+      "name": "Entanglement",
+      "level": "LN Lv.7.47*",
+      "difficulty": 7.5000005,
+      "charter": "Re1y_",
+      "composer": "celtix",
+      "illustrator": "Various Artists",
+      "description": "celtix - Entanglement (by Re1y_)",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/b8c602e0-4794-4be9-afe5-88e25b0b29a2",
+      "preview": "https://phira.5wyxi.com/files/2b10befa-ccb1-4830-8a89-49784c9b0450",
+      "file": "https://phira.5wyxi.com/files/73e67b50-7a56-4e0b-9dce-e39359ecb235",
+      "uploader": 4500892,
+      "tags": [
+        "4K",
+        "LN",
+        "plain"
+      ],
+      "rating": 0.7482895,
+      "ratingCount": 0,
+      "created": "2026-12-20T03:46:12.709024Z",
+      "updated": "2026-12-20T07:05:12.269045172Z",
+      "chartUpdated": "2026-12-20T03:46:12.709024Z",
+      "hidden": false
+    },
+    {
+      "id": 87755,
+      "name": "Entanglement",
+      "level": "4K Lv.5.16*",
+      "difficulty": 5.2,
+      "charter": "Re1y_",
+      "composer": "celtix",
+      "illustrator": "Various Artists",
+      "description": "celtix - Entanglement (by Re1y_)",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/4fbfcdc7-de30-4806-811f-22a6428b9529",
+      "preview": "https://phira.5wyxi.com/files/d0575d69-f56a-46fa-9dd0-3a3caa778435",
+      "file": "https://phira.5wyxi.com/files/aac09a70-dcda-4ebb-bc53-617cae2e9111",
+      "uploader": 4500892,
+      "tags": [
+        "4K",
+        "plain"
+      ],
+      "rating": 0.7803841,
+      "ratingCount": 0,
+      "created": "2026-12-20T03:53:00.954538Z",
+      "updated": "2026-12-20T07:05:06.500991311Z",
+      "chartUpdated": "2026-12-20T03:53:00.954538Z",
+      "hidden": false
+    },
     {
       "id": 16082,
       "name": "Ops:Limone",
@@ -21,7 +106,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8720185,
+      "rating": 0.86964667,
       "ratingCount": 147,
       "created": "2024-02-18T23:44:01.332073Z",
       "updated": "2026-12-19T12:52:33.483788699Z",
@@ -48,7 +133,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89014757,
+      "rating": 0.9072596,
       "ratingCount": 0,
       "created": "2026-06-06T15:55:57.861368Z",
       "updated": "2026-12-19T07:36:28.551558178Z",
@@ -75,7 +160,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.91002357,
+      "rating": 0.92467546,
       "ratingCount": 0,
       "created": "2026-11-25T15:47:39.998802Z",
       "updated": "2026-12-17T16:16:36.038520358Z",
@@ -105,7 +190,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.91339445,
+      "rating": 0.9097498,
       "ratingCount": 0,
       "created": "2026-12-12T11:53:39.554828Z",
       "updated": "2026-12-17T16:16:18.543446960Z",
@@ -134,7 +219,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.8500702,
+      "rating": 0.8523646,
       "ratingCount": 0,
       "created": "2026-08-20T14:39:44.773898Z",
       "updated": "2026-12-17T13:50:03.843696444Z",
@@ -162,7 +247,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.89101285,
+      "rating": 0.8960454,
       "ratingCount": 0,
       "created": "2026-12-12T08:01:42.372065Z",
       "updated": "2026-12-17T05:30:27.898198048Z",
@@ -189,7 +274,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.6299219,
+      "rating": 0.6336,
       "ratingCount": 0,
       "created": "2026-11-13T05:20:32.093458Z",
       "updated": "2026-12-15T03:05:57.979634464Z",
@@ -280,7 +365,7 @@
         "东雪莲",
         "plain"
       ],
-      "rating": 0.7634921,
+      "rating": 0.7711379,
       "ratingCount": 0,
       "created": "2026-11-29T10:08:47.968965Z",
       "updated": "2026-12-12T14:41:55.982373735Z",
@@ -308,7 +393,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.91671115,
+      "rating": 0.9203696,
       "ratingCount": 0,
       "created": "2026-12-10T06:27:42.980113Z",
       "updated": "2026-12-12T13:54:27.887070793Z",
@@ -510,7 +595,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.8891901,
+      "rating": 0.88980216,
       "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
       "updated": "2026-12-07T14:14:52.287069Z",
@@ -537,7 +622,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.904772,
+      "rating": 0.89999914,
       "ratingCount": 55,
       "created": "2026-12-05T13:43:22.678229Z",
       "updated": "2026-12-05T16:11:09.873723Z",
@@ -620,7 +705,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9260576,
+      "rating": 0.9254517,
       "ratingCount": 128,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717Z",
@@ -648,7 +733,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.92490363,
+      "rating": 0.92630565,
       "ratingCount": 154,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810Z",
@@ -713,7 +798,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.89590675,
+      "rating": 0.89020246,
       "ratingCount": 44,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443Z",
@@ -741,7 +826,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.9172554,
+      "rating": 0.91832435,
       "ratingCount": 55,
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969Z",
@@ -768,97 +853,11 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9477033,
+      "rating": 0.9466966,
       "ratingCount": 205,
       "created": "2026-11-16T05:49:39.185274Z",
       "updated": "2026-11-27T09:44:54.980851Z",
       "chartUpdated": "2026-11-16T05:49:39.185274Z",
-      "hidden": false
-    },
-    {
-      "id": 85004,
-      "name": "One More (feat. Hannah Fortune & lowstattic)",
-      "level": "4K JACK Lv.30",
-      "difficulty": 10.0,
-      "charter": "十千秋子",
-      "composer": "S3RL/Atef/hannah fortune/lowstattic",
-      "illustrator": "UK",
-      "description": "v1.5版本\n修改了流速\n修改了一些排键\n增加了几处采音\n更改了封面",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/3924e987-38af-471c-b019-f5e0725630b9",
-      "preview": "https://phira.5wyxi.com/files/a13d89c5-2f44-4bde-8c51-7da9000249c6",
-      "file": "https://phira.5wyxi.com/files/c6246e04-1687-447a-86c9-dae5c3b8f91e",
-      "uploader": 58238,
-      "tags": [
-        "叠",
-        "plain"
-      ],
-      "rating": 0.9062292,
-      "ratingCount": 153,
-      "created": "2026-11-23T13:15:47.504419Z",
-      "updated": "2026-11-26T13:26:12.293636Z",
-      "chartUpdated": "2026-11-23T13:15:47.504419Z",
-      "hidden": false
-    },
-    {
-      "id": 85100,
-      "name": "shadows of cats 1.2x",
-      "level": "AT Lv.19",
-      "difficulty": 19.0,
-      "charter": "又鸟山风",
-      "composer": "Camellia",
-      "illustrator": "UK",
-      "description": "@于岚饮料#27683 中间段落\n@-666js-#49670 开头＋尾杀\n再次跟666js合作哟，对呀小伙伴们我们已经好久没有更新谱面了，两位谱神之合作，有没有吓到你们呢？",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/c2a19496-c165-47f5-b58d-9ff40533aa5f",
-      "preview": "https://phira.5wyxi.com/files/440450bd-4540-4f55-9130-8b0e7b06be19",
-      "file": "https://phira.5wyxi.com/files/b9037af2-3b24-4323-a8b1-ad5889a86dd0",
-      "uploader": 4518264,
-      "tags": [
-        "vibro",
-        "大键盘",
-        "plain"
-      ],
-      "rating": 0.8929748,
-      "ratingCount": 30,
-      "created": "2026-11-24T17:29:23.323013Z",
-      "updated": "2026-11-25T14:07:54.681838Z",
-      "chartUpdated": "2026-11-24T17:29:23.323013Z",
-      "hidden": false
-    },
-    {
-      "id": 67712,
-      "name": "Overclock（Be Your Light）",
-      "level": "Be Jack's Lover",
-      "difficulty": 10.0,
-      "charter": "wxy6669",
-      "composer": "DJ Noriken",
-      "illustrator": "",
-      "description": "malodyV制谱，无sv，本家s40511",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/6470b1a9-0e4d-4730-ba16-fc1fa3d74dba",
-      "preview": "https://phira.5wyxi.com/files/2201906e-9481-431b-9917-44a641a7ef38",
-      "file": "https://phira.5wyxi.com/files/66079348-76c5-4c01-8688-1e93b816d566",
-      "uploader": 1269426,
-      "tags": [
-        "jack",
-        "4k",
-        "plain"
-      ],
-      "rating": 0.8033695,
-      "ratingCount": 14,
-      "created": "2026-07-19T09:17:58.376002Z",
-      "updated": "2026-11-23T16:09:26.615059Z",
-      "chartUpdated": "2026-07-19T09:17:58.376002Z",
       "hidden": false
     }
   ]
