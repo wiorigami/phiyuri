@@ -1,6 +1,33 @@
 {
-  "count": 3432,
+  "count": 3431,
   "results": [
+    {
+      "id": 87920,
+      "name": "Never Say Goodbye",
+      "level": "4K Normal Lv.30",
+      "difficulty": 30.0,
+      "charter": "N_neo",
+      "composer": "黒魔",
+      "illustrator": "山山奇 feat.Jimwaz",
+      "description": "Hi，我是N_neo霓欧，寒假将举办4～6k烤鸭定轨杯，内置海量全新谱面，比赛报名进群：687925573\n\n奖池预设：1000r +烤鸭群专属小奖品\n\n从本谱面开始，以后新谱面将以不定期轮转的形式上架供限时游玩，所有谱面均在B站个人账号上传。\n\n制谱时长：1d\n制谱净时长：6h\n\n\n\n",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/4363207d-189b-4651-b14d-a32f5039280f",
+      "preview": "https://phira.5wyxi.com/files/f68830b3-6f2b-4c6c-aca6-6d054f93c1ad",
+      "file": "https://phira.5wyxi.com/files/c47fdbcb-4fd0-4c09-857b-2c9a9a9f90a3",
+      "uploader": 1142877,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.7803841,
+      "ratingCount": 0,
+      "created": "2026-12-22T01:46:04.256704Z",
+      "updated": "2026-12-22T01:52:03.506311147Z",
+      "chartUpdated": "2026-12-22T01:46:04.256704Z",
+      "hidden": false
+    },
     {
       "id": 87467,
       "name": "雨爱（remix）",
@@ -22,7 +49,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.85873795,
+      "rating": 0.8564296,
       "ratingCount": 0,
       "created": "2026-12-18T10:29:22.653029Z",
       "updated": "2026-12-20T15:59:31.353475579Z",
@@ -51,7 +78,7 @@
         "LN",
         "plain"
       ],
-      "rating": 0.7482895,
+      "rating": 0.70983166,
       "ratingCount": 0,
       "created": "2026-12-20T03:46:12.709024Z",
       "updated": "2026-12-20T07:05:12.269045172Z",
@@ -106,7 +133,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.86964667,
+      "rating": 0.86624473,
       "ratingCount": 147,
       "created": "2024-02-18T23:44:01.332073Z",
       "updated": "2026-12-19T12:52:33.483788699Z",
@@ -133,7 +160,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9072596,
+      "rating": 0.93245447,
       "ratingCount": 0,
       "created": "2026-06-06T15:55:57.861368Z",
       "updated": "2026-12-19T07:36:28.551558178Z",
@@ -160,7 +187,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.92467546,
+      "rating": 0.92815906,
       "ratingCount": 0,
       "created": "2026-11-25T15:47:39.998802Z",
       "updated": "2026-12-17T16:16:36.038520358Z",
@@ -190,7 +217,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9097498,
+      "rating": 0.91490805,
       "ratingCount": 0,
       "created": "2026-12-12T11:53:39.554828Z",
       "updated": "2026-12-17T16:16:18.543446960Z",
@@ -219,7 +246,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.8523646,
+      "rating": 0.8577861,
       "ratingCount": 0,
       "created": "2026-08-20T14:39:44.773898Z",
       "updated": "2026-12-17T13:50:03.843696444Z",
@@ -274,7 +301,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.6336,
+      "rating": 0.6160403,
       "ratingCount": 0,
       "created": "2026-11-13T05:20:32.093458Z",
       "updated": "2026-12-15T03:05:57.979634464Z",
@@ -302,7 +329,7 @@
         "",
         "plain"
       ],
-      "rating": 0.89014757,
+      "rating": 0.9068022,
       "ratingCount": 0,
       "created": "2026-12-03T03:48:16.114259Z",
       "updated": "2026-12-13T09:35:39.232374782Z",
@@ -365,7 +392,7 @@
         "东雪莲",
         "plain"
       ],
-      "rating": 0.7711379,
+      "rating": 0.7834373,
       "ratingCount": 0,
       "created": "2026-11-29T10:08:47.968965Z",
       "updated": "2026-12-12T14:41:55.982373735Z",
@@ -393,7 +420,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9203696,
+      "rating": 0.9201674,
       "ratingCount": 0,
       "created": "2026-12-10T06:27:42.980113Z",
       "updated": "2026-12-12T13:54:27.887070793Z",
@@ -535,7 +562,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.84704685,
+      "rating": 0.8541193,
       "ratingCount": 0,
       "created": "2026-11-21T19:31:14.926529Z",
       "updated": "2026-12-10T15:13:41.980902Z",
@@ -595,7 +622,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.88980216,
+      "rating": 0.8904075,
       "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
       "updated": "2026-12-07T14:14:52.287069Z",
@@ -649,7 +676,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9258504,
+      "rating": 0.9255637,
       "ratingCount": 128,
       "created": "2024-02-15T01:19:41.719670Z",
       "updated": "2026-12-04T04:15:47.637103Z",
@@ -733,7 +760,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.92630565,
+      "rating": 0.9249792,
       "ratingCount": 154,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810Z",
@@ -798,7 +825,7 @@
         "位移",
         "plain"
       ],
-      "rating": 0.89020246,
+      "rating": 0.88873965,
       "ratingCount": 44,
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443Z",
@@ -831,33 +858,6 @@
       "created": "2026-11-30T05:53:04.843345Z",
       "updated": "2026-11-30T15:53:29.352969Z",
       "chartUpdated": "2026-11-30T05:53:04.843345Z",
-      "hidden": false
-    },
-    {
-      "id": 84181,
-      "name": "リリィ",
-      "level": "4k Lv.21",
-      "difficulty": 10.0,
-      "charter": "冷影 & qi_-",
-      "composer": "上田麓奈",
-      "illustrator": "UK",
-      "description": "本人上传\n\n挺适合新手说是（\n玩得开心\n\n谢谢冷影妈妈\n@尘晰常间#4379248",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/9d2e417a-89d3-4e49-946b-2b50f3ff226d",
-      "preview": "https://phira.5wyxi.com/files/fa9a0ca2-f483-4921-afb6-82014b7a1269",
-      "file": "https://phira.5wyxi.com/files/f4895491-0dc2-46cb-a068-8e4855a79d00",
-      "uploader": 2340,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.9466966,
-      "ratingCount": 205,
-      "created": "2026-11-16T05:49:39.185274Z",
-      "updated": "2026-11-27T09:44:54.980851Z",
-      "chartUpdated": "2026-11-16T05:49:39.185274Z",
       "hidden": false
     }
   ]
