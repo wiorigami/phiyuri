@@ -1,6 +1,87 @@
 {
-  "count": 9843,
+  "count": 9841,
   "results": [
+    {
+      "id": 87858,
+      "name": "re_Entry_int0.the.atm0sphere_",
+      "level": "_in_Lv.15_",
+      "difficulty": 15.900001,
+      "charter": "_t0.ng_",
+      "composer": "Somanylynx",
+      "illustrator": "Cynax",
+      "description": "CYBERNETiX #2\r\n21岁生日作\r\n极难双指谱 重放1",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": true,
+      "illustration": "https://phira.5wyxi.com/files/e968eb84-77a3-490e-9721-3d5d8101d818",
+      "preview": "https://phira.5wyxi.com/files/f1ce378d-a7e4-4f06-9f5e-d0f80146567c",
+      "file": "https://phira.5wyxi.com/files/e6857c7a-0844-4b1e-b9bf-6bdfa3c1ead5",
+      "uploader": 226456,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.8330302,
+      "ratingCount": 18,
+      "created": "2026-12-21T04:41:06.919667Z",
+      "updated": "2026-12-22T14:53:36.059822383Z",
+      "chartUpdated": "2026-12-22T14:53:36.059822383Z",
+      "hidden": false
+    },
+    {
+      "id": 87953,
+      "name": "귀요미송",
+      "level": "IN Lv.11",
+      "difficulty": 11.0,
+      "charter": "2462835",
+      "composer": "Hari",
+      "illustrator": "Hari",
+      "description": "谱师本人上传\n尝试颜文字note表演，可能会有比例问题\n12/22 群友投票上传",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/3f43c24b-27aa-4dc7-8dfb-aa0d95d6e70b",
+      "preview": "https://phira.5wyxi.com/files/a5b70242-204b-4285-8b56-d9755cd2da96",
+      "file": "https://phira.5wyxi.com/files/bab45602-12a8-4330-af03-4301ffff6f6b",
+      "uploader": 1498506,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.95102274,
+      "ratingCount": 0,
+      "created": "2026-12-22T12:22:20.623286Z",
+      "updated": "2026-12-22T13:53:51.213850957Z",
+      "chartUpdated": "2026-12-22T12:22:20.623286Z",
+      "hidden": false
+    },
+    {
+      "id": 87952,
+      "name": "熄灭",
+      "level": "IN Lv.12",
+      "difficulty": 12.500006,
+      "charter": "2462835",
+      "composer": "TC",
+      "illustrator": "TC",
+      "description": "谱师本人上传\n12/22 群友投票重传",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/cc5bc17d-8476-4471-94a4-3e5b4167584d",
+      "preview": "https://phira.5wyxi.com/files/17731257-2733-4188-82fa-e55b3beb145c",
+      "file": "https://phira.5wyxi.com/files/01356e2c-81c9-424f-a59b-286b04ffe5a4",
+      "uploader": 1498506,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9457224,
+      "ratingCount": 0,
+      "created": "2026-12-22T12:21:13.505249Z",
+      "updated": "2026-12-22T13:53:29.342853074Z",
+      "chartUpdated": "2026-12-22T12:21:13.505249Z",
+      "hidden": false
+    },
     {
       "id": 87926,
       "name": "生日祝福歌 (K-Sz Bootleg)",
@@ -21,7 +102,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.79426795,
+      "rating": 0.90284055,
       "ratingCount": 0,
       "created": "2026-12-22T04:19:59.393443Z",
       "updated": "2026-12-22T04:31:29.539865597Z",
@@ -50,7 +131,7 @@
         "at18",
         "regular"
       ],
-      "rating": 0.7482895,
+      "rating": 0.8700697,
       "ratingCount": 0,
       "created": "2026-12-20T09:23:44.525452Z",
       "updated": "2026-12-22T04:30:56.473616020Z",
@@ -77,7 +158,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.83230233,
+      "rating": 0.91077584,
       "ratingCount": 0,
       "created": "2026-12-18T17:34:13.233079Z",
       "updated": "2026-12-22T04:04:49.563065496Z",
@@ -105,7 +186,7 @@
         "Opentaiko",
         "regular"
       ],
-      "rating": 0.8156982,
+      "rating": 0.860854,
       "ratingCount": 0,
       "created": "2026-12-21T15:54:58.780697Z",
       "updated": "2026-12-22T00:50:59.455737667Z",
@@ -132,7 +213,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8940752,
+      "rating": 0.9097816,
       "ratingCount": 0,
       "created": "2026-12-18T03:18:09.178984Z",
       "updated": "2026-12-21T19:24:21.363438925Z",
@@ -159,7 +240,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8757427,
+      "rating": 0.89644897,
       "ratingCount": 0,
       "created": "2026-12-13T14:35:31.272352Z",
       "updated": "2026-12-21T15:53:32.879285Z",
@@ -186,38 +267,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.78418136,
+      "rating": 0.7883303,
       "ratingCount": 0,
       "created": "2026-09-09T13:58:15.104254Z",
       "updated": "2026-12-21T13:36:13.169300012Z",
       "chartUpdated": "2026-09-09T13:58:15.104254Z",
-      "hidden": false
-    },
-    {
-      "id": 87858,
-      "name": "re_Entry_int0.the.atm0sphere_",
-      "level": "_in_Lv.15_",
-      "difficulty": 15.900001,
-      "charter": "_t0.ng_",
-      "composer": "Somanylynx",
-      "illustrator": "Cynax",
-      "description": "CYBERNETiX #2\r\n21岁生日作\r\n极难双指谱 重放1",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/f723c3a1-6d13-486f-87f7-f683a28a5642",
-      "preview": "https://phira.5wyxi.com/files/42f5c338-ab67-4793-9daf-6eb4e362bd2f",
-      "file": "https://phira.5wyxi.com/files/1ec96207-4db9-4e6a-a2c0-62e6e3c8133b",
-      "uploader": 226456,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8481962,
-      "ratingCount": 3,
-      "created": "2026-12-21T04:41:06.919667Z",
-      "updated": "2026-12-21T07:18:28.675286Z",
-      "chartUpdated": "2026-12-21T07:18:28.675286Z",
       "hidden": false
     },
     {
@@ -241,7 +295,7 @@
         "Rizline",
         "regular"
       ],
-      "rating": 0.921064,
+      "rating": 0.93186617,
       "ratingCount": 0,
       "created": "2026-12-20T17:11:05.984478Z",
       "updated": "2026-12-21T06:58:06.666463Z",
@@ -268,7 +322,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.875355,
+      "rating": 0.8870665,
       "ratingCount": 0,
       "created": "2026-12-20T13:44:37.530432Z",
       "updated": "2026-12-21T01:13:39.408958892Z",
@@ -295,7 +349,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88187057,
+      "rating": 0.8782742,
       "ratingCount": 1,
       "created": "2026-12-20T08:09:23.367710Z",
       "updated": "2026-12-20T12:34:13.940171Z",
@@ -322,7 +376,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9112656,
+      "rating": 0.9127251,
       "ratingCount": 0,
       "created": "2026-11-21T11:57:15.211222Z",
       "updated": "2026-12-20T09:39:23.277227403Z",
@@ -349,7 +403,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9426571,
+      "rating": 0.9430086,
       "ratingCount": 0,
       "created": "2026-12-20T03:21:41.877322Z",
       "updated": "2026-12-20T03:43:01.516803274Z",
@@ -376,7 +430,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88,
+      "rating": 0.88267714,
       "ratingCount": 33,
       "created": "2026-12-19T09:58:59.102740Z",
       "updated": "2026-12-20T02:44:20.235676534Z",
@@ -403,7 +457,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89185554,
+      "rating": 0.90201783,
       "ratingCount": 0,
       "created": "2026-12-19T14:41:56.338692Z",
       "updated": "2026-12-19T17:50:02.130545500Z",
@@ -430,7 +484,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94249463,
+      "rating": 0.9454034,
       "ratingCount": 0,
       "created": "2026-12-19T01:23:01.374311Z",
       "updated": "2026-12-19T14:47:23.114802770Z",
@@ -457,7 +511,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9297568,
+      "rating": 0.9291218,
       "ratingCount": 777,
       "created": "2023-12-31T03:38:13.322962Z",
       "updated": "2026-12-19T12:50:08.283482918Z",
@@ -484,7 +538,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9306627,
+      "rating": 0.9295122,
       "ratingCount": 469,
       "created": "2026-12-19T07:29:39.057023Z",
       "updated": "2026-12-19T07:53:21.516391Z",
@@ -511,7 +565,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8797242,
+      "rating": 0.885017,
       "ratingCount": 0,
       "created": "2026-12-19T02:45:21.088617Z",
       "updated": "2026-12-19T06:30:57.710900233Z",
@@ -538,7 +592,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93637854,
+      "rating": 0.935595,
       "ratingCount": 0,
       "created": "2026-12-18T17:55:38.319742Z",
       "updated": "2026-12-18T23:48:43.597815939Z",
@@ -565,7 +619,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93137497,
+      "rating": 0.9348669,
       "ratingCount": 11,
       "created": "2026-12-18T10:56:42.248578Z",
       "updated": "2026-12-18T16:48:57.218091Z",
@@ -592,7 +646,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94592685,
+      "rating": 0.94451797,
       "ratingCount": 304,
       "created": "2026-12-12T17:16:32.563192Z",
       "updated": "2026-12-18T11:31:15.994846953Z",
@@ -619,7 +673,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93155533,
+      "rating": 0.9303014,
       "ratingCount": 412,
       "created": "2026-11-22T12:57:10.690017Z",
       "updated": "2026-12-18T07:43:07.003070846Z",
@@ -646,7 +700,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94248897,
+      "rating": 0.94209766,
       "ratingCount": 0,
       "created": "2026-11-20T05:47:12.622752Z",
       "updated": "2026-12-17T16:16:55.231012789Z",
@@ -673,7 +727,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92352283,
+      "rating": 0.92431957,
       "ratingCount": 0,
       "created": "2026-09-29T02:46:08.293353Z",
       "updated": "2026-12-16T11:20:24.832244400Z",
@@ -700,7 +754,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.925708,
+      "rating": 0.9255959,
       "ratingCount": 28,
       "created": "2026-12-03T00:22:04.288608Z",
       "updated": "2026-12-16T11:18:52.693200Z",
@@ -727,7 +781,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9366027,
+      "rating": 0.9371028,
       "ratingCount": 16,
       "created": "2026-12-16T08:21:59.610145Z",
       "updated": "2026-12-16T11:00:11.922707100Z",
@@ -754,65 +808,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8643852,
+      "rating": 0.87245816,
       "ratingCount": 0,
       "created": "2026-12-12T04:30:40.091507Z",
       "updated": "2026-12-16T02:05:42.411252693Z",
       "chartUpdated": "2026-12-12T04:30:40.091507Z",
-      "hidden": false
-    },
-    {
-      "id": 87249,
-      "name": "PRAYING ANGEL",
-      "level": "IN Lv.15",
-      "difficulty": 15.0,
-      "charter": "TasCGeeK_N0.1",
-      "composer": "天乃おつげ & Capchii",
-      "illustrator": "Hisagi / ひさぎ",
-      "description": "新人初谱，是本人上传的",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/8982dc0a-3df5-46fa-91c1-5a2a4e41798b",
-      "preview": "https://phira.5wyxi.com/files/b414624c-3766-4cd2-9ea5-2b93709ecba6",
-      "file": "https://phira.5wyxi.com/files/b3188279-84da-4e0c-8b00-eac648bbbaea",
-      "uploader": 4624150,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9414983,
-      "ratingCount": 0,
-      "created": "2026-12-15T03:25:48.116294Z",
-      "updated": "2026-12-16T01:57:39.217470914Z",
-      "chartUpdated": "2026-12-15T03:25:48.116294Z",
-      "hidden": false
-    },
-    {
-      "id": 84410,
-      "name": "Inverted World",
-      "level": "AT  Lv.17",
-      "difficulty": 17.1,
-      "charter": "千代IMAS",
-      "composer": "ARForest",
-      "illustrator": "Mechari(青鸟modified)",
-      "description": "总事件：4308\nnote：875\ncombo：875\n用时：9小时21分钟\n实际：4天左右\n其实很早就想写，最近才找到时间。刚好卡上phi侧追加at的时间。\n主要是看看特效啥的能不能押上，配置......\n谁能教我写多指谱啊。。。。。。配置还是太随心了。\n\n感谢游玩",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/0fdd5251-970e-4b8d-adf4-ca2b03432167",
-      "preview": "https://phira.5wyxi.com/files/4965e801-d5f0-47aa-afa4-b54a0ba9dec8",
-      "file": "https://phira.5wyxi.com/files/3b9115bb-3237-4aa9-9780-17ae4016d4bd",
-      "uploader": 1318950,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8836041,
-      "ratingCount": 0,
-      "created": "2026-11-19T03:14:23.315248Z",
-      "updated": "2026-12-16T00:57:15.054770662Z",
-      "chartUpdated": "2026-11-19T03:14:23.315248Z",
       "hidden": false
     }
   ]
