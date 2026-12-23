@@ -1,6 +1,33 @@
 {
-  "count": 3431,
+  "count": 3432,
   "results": [
+    {
+      "id": 87947,
+      "name": "Forbidden Area",
+      "level": "IN Lv.16",
+      "difficulty": 16.0,
+      "charter": "Rakio",
+      "composer": "ADA",
+      "illustrator": "Orzmic",
+      "description": null,
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/53dd2c93-9e3b-4747-9463-eac160eeb8ce",
+      "preview": "https://phira.5wyxi.com/files/1b5e7203-2dba-47d1-96be-e6a187b14409",
+      "file": "https://phira.5wyxi.com/files/f85e9bb6-ef86-420b-84ac-2c2c81628ebc",
+      "uploader": 4571581,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.8673144,
+      "ratingCount": 0,
+      "created": "2026-12-22T11:31:42.582471Z",
+      "updated": "2026-12-22T15:14:40.190275802Z",
+      "chartUpdated": "2026-12-22T11:31:42.582471Z",
+      "hidden": false
+    },
     {
       "id": 87920,
       "name": "Never Say Goodbye",
@@ -21,7 +48,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.7803841,
+      "rating": 0.8882691,
       "ratingCount": 0,
       "created": "2026-12-22T01:46:04.256704Z",
       "updated": "2026-12-22T01:52:03.506311147Z",
@@ -49,7 +76,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.8564296,
+      "rating": 0.8553099,
       "ratingCount": 0,
       "created": "2026-12-18T10:29:22.653029Z",
       "updated": "2026-12-20T15:59:31.353475579Z",
@@ -133,7 +160,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.86624473,
+      "rating": 0.8634487,
       "ratingCount": 147,
       "created": "2024-02-18T23:44:01.332073Z",
       "updated": "2026-12-19T12:52:33.483788699Z",
@@ -160,7 +187,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.93245447,
+      "rating": 0.9367804,
       "ratingCount": 0,
       "created": "2026-06-06T15:55:57.861368Z",
       "updated": "2026-12-19T07:36:28.551558178Z",
@@ -187,7 +214,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.92815906,
+      "rating": 0.9228069,
       "ratingCount": 0,
       "created": "2026-11-25T15:47:39.998802Z",
       "updated": "2026-12-17T16:16:36.038520358Z",
@@ -217,7 +244,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.91490805,
+      "rating": 0.9129709,
       "ratingCount": 0,
       "created": "2026-12-12T11:53:39.554828Z",
       "updated": "2026-12-17T16:16:18.543446960Z",
@@ -246,7 +273,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.8577861,
+      "rating": 0.86568344,
       "ratingCount": 0,
       "created": "2026-08-20T14:39:44.773898Z",
       "updated": "2026-12-17T13:50:03.843696444Z",
@@ -301,7 +328,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.6160403,
+      "rating": 0.5995193,
       "ratingCount": 0,
       "created": "2026-11-13T05:20:32.093458Z",
       "updated": "2026-12-15T03:05:57.979634464Z",
@@ -329,7 +356,7 @@
         "",
         "plain"
       ],
-      "rating": 0.9068022,
+      "rating": 0.9113136,
       "ratingCount": 0,
       "created": "2026-12-03T03:48:16.114259Z",
       "updated": "2026-12-13T09:35:39.232374782Z",
@@ -392,7 +419,7 @@
         "东雪莲",
         "plain"
       ],
-      "rating": 0.7834373,
+      "rating": 0.804497,
       "ratingCount": 0,
       "created": "2026-11-29T10:08:47.968965Z",
       "updated": "2026-12-12T14:41:55.982373735Z",
@@ -420,7 +447,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9201674,
+      "rating": 0.9210255,
       "ratingCount": 0,
       "created": "2026-12-10T06:27:42.980113Z",
       "updated": "2026-12-12T13:54:27.887070793Z",
@@ -478,7 +505,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.92242426,
+      "rating": 0.9245696,
       "ratingCount": 0,
       "created": "2026-11-01T08:01:02.226796Z",
       "updated": "2026-12-11T16:46:26.395040010Z",
@@ -505,7 +532,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8533043,
+      "rating": 0.86439836,
       "ratingCount": 0,
       "created": "2026-12-09T09:19:02.358060Z",
       "updated": "2026-12-11T15:41:02.464144762Z",
@@ -589,7 +616,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8564589,
+      "rating": 0.86232734,
       "ratingCount": 10,
       "created": "2026-09-11T13:39:42.884774Z",
       "updated": "2026-12-07T16:13:33.149472Z",
@@ -622,7 +649,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.8904075,
+      "rating": 0.8910062,
       "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
       "updated": "2026-12-07T14:14:52.287069Z",
@@ -649,7 +676,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89999914,
+      "rating": 0.90080285,
       "ratingCount": 55,
       "created": "2026-12-05T13:43:22.678229Z",
       "updated": "2026-12-05T16:11:09.873723Z",
@@ -732,7 +759,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9254517,
+      "rating": 0.9257376,
       "ratingCount": 128,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717Z",
@@ -830,34 +857,6 @@
       "created": "2026-11-30T23:47:42.259717Z",
       "updated": "2026-12-01T12:08:00.258443Z",
       "chartUpdated": "2026-11-30T23:47:42.259717Z",
-      "hidden": false
-    },
-    {
-      "id": 85770,
-      "name": "Pure Ruby",
-      "level": "AT Lv.18",
-      "difficulty": 18.0,
-      "charter": "Link to us",
-      "composer": "SHIKI",
-      "illustrator": "Convert by MVP",
-      "description": "#85769的纯配置差分，本人上传\n@ZENITH_uz#675828",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/8a362d7f-e5ae-44d3-9f8a-c78e00301c65",
-      "preview": "https://phira.5wyxi.com/files/223fcb54-42fc-47ac-b205-50fb83f00761",
-      "file": "https://phira.5wyxi.com/files/6cd39b2c-79ff-4067-8663-ede4f8b2e6cb",
-      "uploader": 4571581,
-      "tags": [
-        "切",
-        "plain"
-      ],
-      "rating": 0.91832435,
-      "ratingCount": 55,
-      "created": "2026-11-30T05:53:04.843345Z",
-      "updated": "2026-11-30T15:53:29.352969Z",
-      "chartUpdated": "2026-11-30T05:53:04.843345Z",
       "hidden": false
     }
   ]
