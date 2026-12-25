@@ -1,6 +1,199 @@
 {
-  "count": 9845,
+  "count": 9847,
   "results": [
+    {
+      "id": 87917,
+      "name": "モニタリング",
+      "level": "AT Lv.16",
+      "difficulty": 16.400002,
+      "charter": "JING*27",
+      "composer": "DECO*27 feat. 初音ミク",
+      "illustrator": "kee",
+      "description": "曲名:モニタリング(Monitoring)\n曲师:DECO*27\n曲绘:kee\n谱师:我\n谱面物量:182\n谱面难度:16.4\n————————————————————————————————\n本来想当生贺谱来着，写的时候已经快来不及了，然后没什么时间写，所以到现在才写完(11.8)好像也可以当3神话贺谱()\n这次试着把多指配置写好点了，也试着创了点新，希望这次不会太差\n*在物量方面有些小巧思，有没有人能发现\n————————————————————————————————\nEnjoy~",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/a8ed02b2-6cdc-4cd9-91f3-9207a38665ba",
+      "preview": "https://phira.5wyxi.com/files/7eb40f33-452c-4d5f-b53f-20320a7e4c5f",
+      "file": "https://phira.5wyxi.com/files/b6fa4d78-9f9a-4b54-8367-a30e54cb8a05",
+      "uploader": 811715,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.83944565,
+      "ratingCount": 0,
+      "created": "2026-12-21T20:29:21.252552Z",
+      "updated": "2026-12-25T03:18:14.794091Z",
+      "chartUpdated": "2026-12-21T20:29:21.252552Z",
+      "hidden": false
+    },
+    {
+      "id": 83969,
+      "name": "えんじぇりっく⇒べる",
+      "level": "IN Lv.16",
+      "difficulty": 14.6,
+      "charter": "天使之铃",
+      "composer": "すずしろ&NEKOZUME",
+      "illustrator": "智柚下和",
+      "description": "这张谱子普遍偏难，小心初见杀哦\n\n这张谱子是从今年的5月份开始写的，但没想到这张谱子会见证phi的结局\n\n不过啊...或许正因为如此，这张谱子才写的有点慢了吧....\n\n那么，就祝愿大家玩的开心！",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/54677ad3-c8f8-4953-9369-30faab3c8d83",
+      "preview": "https://phira.5wyxi.com/files/7e2b6d66-2ddd-48f3-8439-8fb561259280",
+      "file": "https://phira.5wyxi.com/files/1db94310-f13f-4c2c-9ecd-c9e8683f7c1b",
+      "uploader": 429840,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9043083,
+      "ratingCount": 0,
+      "created": "2026-11-15T02:04:32.952209Z",
+      "updated": "2026-12-24T15:12:54.284675245Z",
+      "chartUpdated": "2026-11-15T02:04:32.952209Z",
+      "hidden": false
+    },
+    {
+      "id": 87516,
+      "name": "MOTAGEM NADA TROPICA",
+      "level": "IN Lv.14",
+      "difficulty": 14.3,
+      "charter": "Me1Kasion",
+      "composer": "Eternxlkz",
+      "illustrator": "Kasion edit",
+      "description": "初谱，为本人制作，RS超级小瑞后期增加部分动效，感谢支持",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/f2076cb3-0369-4606-b933-997b958be67b",
+      "preview": "https://phira.5wyxi.com/files/dcb7f7a9-af03-4046-98e6-5c4940288082",
+      "file": "https://phira.5wyxi.com/files/8d99816a-edbb-460e-ade8-e8536aba26d1",
+      "uploader": 2816831,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.90043074,
+      "ratingCount": 0,
+      "created": "2026-12-18T14:34:09.036027Z",
+      "updated": "2026-12-24T15:12:04.966031922Z",
+      "chartUpdated": "2026-12-18T14:34:09.036027Z",
+      "hidden": false
+    },
+    {
+      "id": 88074,
+      "name": "こんなはずじゃなくて",
+      "level": "IN Lv.15",
+      "difficulty": 15.200001,
+      "charter": "tikkit",
+      "composer": "kyiku",
+      "illustrator": "si",
+      "description": "b站：祈梦Tii\n谱面预览BV1MyUpzHEZs\n\n定数｜15.2\n物量｜1160\n耗时｜14d\n写谱时长｜30h\n事件数｜38000+\n\n感谢@Himawarin.#97518 的雪中送碳！最后时刻帮我补了一些动效和表演\n近期比较满意的一张谱面！\n希望你玩的开心！",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/7553f04e-f3e6-455c-ba77-1f925c3b7f0d",
+      "preview": "https://phira.5wyxi.com/files/1537be0b-b8db-425d-9159-53c72346f3c6",
+      "file": "https://phira.5wyxi.com/files/cb18d374-93b2-404b-8af4-176c7aee61ea",
+      "uploader": 683941,
+      "tags": [
+        "kyiku",
+        "regular"
+      ],
+      "rating": 0.8917146,
+      "ratingCount": 0,
+      "created": "2026-12-24T11:59:47.994472Z",
+      "updated": "2026-12-24T15:11:19.197047659Z",
+      "chartUpdated": "2026-12-24T11:59:47.994472Z",
+      "hidden": false
+    },
+    {
+      "id": 88044,
+      "name": "自己肯定感爆上げ↑↑しゅきしゅきソング",
+      "level": "AT Lv.15",
+      "difficulty": 15.0,
+      "charter": "O.K.",
+      "composer": "藤田ことね (CV. 飯田ヒカル)/ヒゲドライバー",
+      "illustrator": "ひとびと",
+      "description": "本人上传\nB站：OK-1511\n追加的AT谱面，配合IN谱食用效果更佳\n视频BV号:BV1rtSHzTEVq",
+      "ranked": false,
+      "reviewed": false,
+      "stable": false,
+      "stableRequest": true,
+      "illustration": "https://phira.5wyxi.com/files/61da10df-c29f-4b0f-8ea6-1184129a07b6",
+      "preview": "https://phira.5wyxi.com/files/fe6eedac-ec25-4333-9e03-fcbd46a314b4",
+      "file": "https://phira.5wyxi.com/files/754ebbac-850f-4c5b-8748-dd2527f39d6e",
+      "uploader": 178,
+      "tags": [
+        "SHUKI",
+        "DAISHUKI",
+        "学园偶像大师",
+        "regular"
+      ],
+      "rating": 0.9270116,
+      "ratingCount": 5,
+      "created": "2026-12-24T05:00:31.338135Z",
+      "updated": "2026-12-24T06:23:54.940296Z",
+      "chartUpdated": "2026-12-24T05:00:31.338135Z",
+      "hidden": false
+    },
+    {
+      "id": 88017,
+      "name": "Tales of Misery",
+      "level": "IN Lv.16",
+      "difficulty": 16.700003,
+      "charter": "Zestsauce",
+      "composer": "ryhki",
+      "illustrator": "豆乳",
+      "description": "高底力需求16上位谱\nB站关注Zestsauce谢谢喵",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/f134f7e5-ac6c-4b3d-93ee-7c60db86ab54",
+      "preview": "https://phira.5wyxi.com/files/648e059a-c030-43f0-a374-fd47bce0bb07",
+      "file": "https://phira.5wyxi.com/files/4518bb5c-2336-403e-9e69-24b755949ac6",
+      "uploader": 91797,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.82407236,
+      "ratingCount": 0,
+      "created": "2026-12-23T13:09:38.917881Z",
+      "updated": "2026-12-24T06:23:34.417799259Z",
+      "chartUpdated": "2026-12-23T13:09:38.917881Z",
+      "hidden": false
+    },
+    {
+      "id": 87982,
+      "name": "GOODWORLD",
+      "level": "IN Lv.15",
+      "difficulty": 15.0,
+      "charter": "ownenr",
+      "composer": "EBIMAYO",
+      "illustrator": "EBIMAYO",
+      "description": "谱师:ownenr（AFOUG）\n可能有还原BGA的成分？\n（你怎么每次写谱都要还原BGA :)",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/04a1094a-3208-4dee-a2a6-2d05596e7ae2",
+      "preview": "https://phira.5wyxi.com/files/6ede2f39-7e49-4d18-bc22-95663223ff24",
+      "file": "https://phira.5wyxi.com/files/29e20ece-84a0-4789-a26d-1f170ee8e245",
+      "uploader": 1363988,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.84743315,
+      "ratingCount": 0,
+      "created": "2026-12-23T03:18:46.453459Z",
+      "updated": "2026-12-24T06:00:52.094658914Z",
+      "chartUpdated": "2026-12-23T03:18:46.453459Z",
+      "hidden": false
+    },
     {
       "id": 85841,
       "name": "STARGAZERS",
@@ -21,10 +214,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7508331,
-      "ratingCount": 0,
+      "rating": 0.6152247,
+      "ratingCount": 11,
       "created": "2026-12-01T05:04:13.189865Z",
-      "updated": "2026-12-24T03:34:46.300201340Z",
+      "updated": "2026-12-24T03:34:46.300201Z",
       "chartUpdated": "2026-12-01T05:04:13.189865Z",
       "hidden": false
     },
@@ -50,7 +243,7 @@
         "高难",
         "regular"
       ],
-      "rating": 0.92682576,
+      "rating": 0.9378987,
       "ratingCount": 24,
       "created": "2026-12-21T06:14:03.194530Z",
       "updated": "2026-12-24T02:53:09.191182304Z",
@@ -77,11 +270,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8932511,
-      "ratingCount": 202,
+      "rating": 0.89415056,
+      "ratingCount": 217,
       "created": "2026-09-21T11:39:26.361189Z",
-      "updated": "2026-12-24T02:52:47.144884789Z",
-      "chartUpdated": "2026-12-24T02:52:47.144884789Z",
+      "updated": "2026-12-24T02:52:47.144884Z",
+      "chartUpdated": "2026-12-24T02:52:47.144884Z",
       "hidden": false
     },
     {
@@ -104,7 +297,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9284656,
+      "rating": 0.94842887,
       "ratingCount": 0,
       "created": "2026-12-20T14:29:47.074509Z",
       "updated": "2026-12-23T12:39:09.851701593Z",
@@ -131,7 +324,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9328168,
+      "rating": 0.936824,
       "ratingCount": 0,
       "created": "2026-11-27T06:08:35.094411Z",
       "updated": "2026-12-23T11:29:46.224502734Z",
@@ -158,7 +351,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92934847,
+      "rating": 0.9368419,
       "ratingCount": 0,
       "created": "2026-11-13T14:57:13.579541Z",
       "updated": "2026-12-23T11:29:36.268577248Z",
@@ -185,7 +378,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.85763186,
+      "rating": 0.8662822,
       "ratingCount": 18,
       "created": "2026-12-21T04:41:06.919667Z",
       "updated": "2026-12-22T14:53:36.059822383Z",
@@ -212,7 +405,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9522275,
+      "rating": 0.95370847,
       "ratingCount": 0,
       "created": "2026-12-22T12:22:20.623286Z",
       "updated": "2026-12-22T13:53:51.213850957Z",
@@ -239,7 +432,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9469149,
+      "rating": 0.9476485,
       "ratingCount": 0,
       "created": "2026-12-22T12:21:13.505249Z",
       "updated": "2026-12-22T13:53:29.342853074Z",
@@ -266,7 +459,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9240325,
+      "rating": 0.92094034,
       "ratingCount": 0,
       "created": "2026-12-22T04:19:59.393443Z",
       "updated": "2026-12-22T04:31:29.539865597Z",
@@ -295,7 +488,7 @@
         "at18",
         "regular"
       ],
-      "rating": 0.8493845,
+      "rating": 0.86044306,
       "ratingCount": 0,
       "created": "2026-12-20T09:23:44.525452Z",
       "updated": "2026-12-22T04:30:56.473616020Z",
@@ -312,9 +505,9 @@
       "illustrator": "さいね",
       "description": "本人上传，B站@某个屑柒#101482",
       "ranked": false,
-      "reviewed": true,
+      "reviewed": false,
       "stable": false,
-      "stableRequest": false,
+      "stableRequest": true,
       "illustration": "https://phira.5wyxi.com/files/f7e56280-fbb3-427f-8fbc-5a4531044501",
       "preview": "https://phira.5wyxi.com/files/743662b3-e833-4590-a8c5-3a7e9aa21b94",
       "file": "https://phira.5wyxi.com/files/2006b1b7-ff5b-4d7a-91ed-68735a562ac7",
@@ -322,10 +515,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9260658,
-      "ratingCount": 0,
+      "rating": 0.920013,
+      "ratingCount": 91,
       "created": "2026-12-18T17:34:13.233079Z",
-      "updated": "2026-12-22T04:04:49.563065496Z",
+      "updated": "2026-12-22T04:04:49.563065Z",
       "chartUpdated": "2026-12-18T17:34:13.233079Z",
       "hidden": false
     },
@@ -350,7 +543,7 @@
         "Opentaiko",
         "regular"
       ],
-      "rating": 0.87144184,
+      "rating": 0.88515264,
       "ratingCount": 0,
       "created": "2026-12-21T15:54:58.780697Z",
       "updated": "2026-12-22T00:50:59.455737667Z",
@@ -377,7 +570,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90253943,
+      "rating": 0.9063867,
       "ratingCount": 0,
       "created": "2026-12-18T03:18:09.178984Z",
       "updated": "2026-12-21T19:24:21.363438925Z",
@@ -404,7 +597,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9087049,
+      "rating": 0.9104673,
       "ratingCount": 0,
       "created": "2026-12-13T14:35:31.272352Z",
       "updated": "2026-12-21T15:53:32.879285Z",
@@ -432,7 +625,7 @@
         "Rizline",
         "regular"
       ],
-      "rating": 0.9323038,
+      "rating": 0.9388083,
       "ratingCount": 0,
       "created": "2026-12-20T17:11:05.984478Z",
       "updated": "2026-12-21T06:58:06.666463Z",
@@ -459,7 +652,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.87823254,
+      "rating": 0.88029206,
       "ratingCount": 0,
       "created": "2026-12-20T13:44:37.530432Z",
       "updated": "2026-12-21T01:13:39.408958892Z",
@@ -486,7 +679,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8847265,
+      "rating": 0.8752457,
       "ratingCount": 1,
       "created": "2026-12-20T08:09:23.367710Z",
       "updated": "2026-12-20T12:34:13.940171Z",
@@ -513,7 +706,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9127557,
+      "rating": 0.91198504,
       "ratingCount": 0,
       "created": "2026-11-21T11:57:15.211222Z",
       "updated": "2026-12-20T09:39:23.277227403Z",
@@ -540,7 +733,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.943775,
+      "rating": 0.9440124,
       "ratingCount": 0,
       "created": "2026-12-20T03:21:41.877322Z",
       "updated": "2026-12-20T03:43:01.516803274Z",
@@ -567,7 +760,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88458586,
+      "rating": 0.8948522,
       "ratingCount": 33,
       "created": "2026-12-19T09:58:59.102740Z",
       "updated": "2026-12-20T02:44:20.235676534Z",
@@ -594,7 +787,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90568405,
+      "rating": 0.9130732,
       "ratingCount": 0,
       "created": "2026-12-19T14:41:56.338692Z",
       "updated": "2026-12-19T17:50:02.130545500Z",
@@ -621,200 +814,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94747984,
+      "rating": 0.949188,
       "ratingCount": 0,
       "created": "2026-12-19T01:23:01.374311Z",
       "updated": "2026-12-19T14:47:23.114802770Z",
       "chartUpdated": "2026-12-19T01:23:01.374311Z",
-      "hidden": false
-    },
-    {
-      "id": 13024,
-      "name": "Twinkle Shower",
-      "level": "IN Lv.13",
-      "difficulty": 13.0,
-      "charter": "ZMYisStar",
-      "composer": "Ju_E",
-      "illustrator": "",
-      "description": null,
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/3442aa6f-5ab2-415c-97ed-553a03b0d53c",
-      "preview": "https://phira.5wyxi.com/files/0f23e492-f9ed-43cc-a9da-39bc16625adb",
-      "file": "https://phira.5wyxi.com/files/9ab8c031-74a6-444f-b72f-e70d4dc07d0d",
-      "uploader": 1292,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.92891574,
-      "ratingCount": 777,
-      "created": "2023-12-31T03:38:13.322962Z",
-      "updated": "2026-12-19T12:50:08.283482918Z",
-      "chartUpdated": "2026-12-19T12:50:08.283482918Z",
-      "hidden": false
-    },
-    {
-      "id": 87604,
-      "name": "Teeth",
-      "level": "AT Lv.16",
-      "difficulty": 16.3,
-      "charter": "软雪Reaser",
-      "composer": "5 Seconds of Summer",
-      "illustrator": "",
-      "description": "新人制谱师，共耗时20h，有一些初见杀，还请见谅\n抖音&b站：软雪Reaser，期待你的喜欢与关注，来陪主播一起成长∧v∧",
-      "ranked": false,
-      "reviewed": false,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/9033de24-d7b9-4bb5-8422-1c63da220b04",
-      "preview": "https://phira.5wyxi.com/files/c9ebae75-7316-4f97-ab65-1f4059749dec",
-      "file": "https://phira.5wyxi.com/files/13323d65-b401-4f44-afb7-0c44d5cb2e22",
-      "uploader": 1267792,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9273593,
-      "ratingCount": 469,
-      "created": "2026-12-19T07:29:39.057023Z",
-      "updated": "2026-12-19T07:53:21.516391Z",
-      "chartUpdated": "2026-12-19T07:29:39.057023Z",
-      "hidden": false
-    },
-    {
-      "id": 87562,
-      "name": "トンデモワンダーズ",
-      "level": "IN Lv.15",
-      "difficulty": 15.800003,
-      "charter": "the Wonders!!",
-      "composer": "sasakure.UK (feat. ワンダーランズ×ショウタイム × KAITO)",
-      "illustrator": "4",
-      "description": "本人上传，B站某个屑柒",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/c5f796ab-086d-4a69-a3eb-717cd8faa5d1",
-      "preview": "https://phira.5wyxi.com/files/af2d2efe-bf84-4173-b594-da70a22341dd",
-      "file": "https://phira.5wyxi.com/files/11c8b735-ce0a-47de-9a66-839ff930d388",
-      "uploader": 101482,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8883576,
-      "ratingCount": 0,
-      "created": "2026-12-19T02:45:21.088617Z",
-      "updated": "2026-12-19T06:30:57.710900233Z",
-      "chartUpdated": "2026-12-19T02:45:21.088617Z",
-      "hidden": false
-    },
-    {
-      "id": 87537,
-      "name": "伊天珀凌",
-      "level": "IN  Lv.16",
-      "difficulty": 16.0,
-      "charter": "Skyward Ech0 0f 7",
-      "composer": "南愁Nanchou",
-      "illustrator": "Issen(Designed By 007)",
-      "description": "B站@钻风想睡觉\n配置改版",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/c57984c7-85ca-4c2a-8e54-781246a71e2c",
-      "preview": "https://phira.5wyxi.com/files/7f1ff7cb-c569-47c1-846e-8e2f71396c70",
-      "file": "https://phira.5wyxi.com/files/395d5df3-a173-40c8-b1c4-5ba982082bfb",
-      "uploader": 260744,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.93340075,
-      "ratingCount": 0,
-      "created": "2026-12-18T17:55:38.319742Z",
-      "updated": "2026-12-18T23:48:43.597815939Z",
-      "chartUpdated": "2026-12-18T17:55:38.319742Z",
-      "hidden": false
-    },
-    {
-      "id": 87471,
-      "name": "Eschatology",
-      "level": "AT Lv.17",
-      "difficulty": 17.0,
-      "charter": "む_Akira a.k.a \"terminate\"",
-      "composer": "Ludicin",
-      "illustrator": "Sherii/Akumerii & Azura Roberts",
-      "description": "B站む_Akira本人上传",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/07fc9b98-a53c-4b1f-8851-2d16d2a66c75",
-      "preview": "https://phira.5wyxi.com/files/1ad2fc4a-84b2-4774-8ef7-ac19d622027b",
-      "file": "https://phira.5wyxi.com/files/eed9bc46-d090-41f5-93e5-829f59f611a6",
-      "uploader": 92993,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.93928355,
-      "ratingCount": 11,
-      "created": "2026-12-18T10:56:42.248578Z",
-      "updated": "2026-12-18T16:48:57.218091Z",
-      "chartUpdated": "2026-12-18T16:48:57.218091Z",
-      "hidden": false
-    },
-    {
-      "id": 87016,
-      "name": "降る星のアスター",
-      "level": "IN Lv.14",
-      "difficulty": 14.699999,
-      "charter": "16yo cute JPOP Chino from Rabbithouse vs. the Kipfel",
-      "composer": "Nemurimachi",
-      "illustrator": "5byte",
-      "description": "@Ex1stenS#1503\n推荐使用3:2比例、1.0-1.1键宽游玩",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/a3fd2c7b-8228-4d87-b810-539049664321",
-      "preview": "https://phira.5wyxi.com/files/9fa40ecf-ef50-4f20-baa2-f06e1f942bff",
-      "file": "https://phira.5wyxi.com/files/04f8ed5f-3551-4844-8fb6-8e79caca14b6",
-      "uploader": 4535428,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.94553196,
-      "ratingCount": 304,
-      "created": "2026-12-12T17:16:32.563192Z",
-      "updated": "2026-12-18T11:31:15.994846953Z",
-      "chartUpdated": "2026-12-12T17:16:32.563192Z",
-      "hidden": false
-    },
-    {
-      "id": 84907,
-      "name": "Titania",
-      "level": "IN Lv.16",
-      "difficulty": 16.0,
-      "charter": "Pancake",
-      "composer": "xi",
-      "illustrator": "",
-      "description": "江江比耶\nBV1ggyez6EF9\n本人上传",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/ac9e82a4-35a9-4114-9ab8-ac1be5c9c4f9",
-      "preview": "https://phira.5wyxi.com/files/4df954f1-7996-4e60-8b7e-5c3e756fad89",
-      "file": "https://phira.5wyxi.com/files/2655fd10-5b44-4b2e-af4c-dc9981542592",
-      "uploader": 251121,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.92999333,
-      "ratingCount": 412,
-      "created": "2026-11-22T12:57:10.690017Z",
-      "updated": "2026-12-18T07:43:07.003070846Z",
-      "chartUpdated": "2026-12-18T07:43:07.003070846Z",
       "hidden": false
     }
   ]
