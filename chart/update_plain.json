@@ -1,6 +1,36 @@
 {
-  "count": 3431,
+  "count": 3432,
   "results": [
+    {
+      "id": 87689,
+      "name": "17th EDM from ??? VS the ???",
+      "level": "Dairacore lv13+",
+      "difficulty": 10.0,
+      "charter": "赤夜",
+      "composer": "yax03",
+      "illustrator": "Convert by MVP",
+      "description": "赤夜谱",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/a517af3a-1e38-4e24-95bf-9032c67fe5ad",
+      "preview": "https://phira.5wyxi.com/files/c3bbff29-3583-4e10-8a00-789c3ec95b7f",
+      "file": "https://phira.5wyxi.com/files/6578c99f-9654-4885-a886-729c7875f82d",
+      "uploader": 1479644,
+      "tags": [
+        "DFC",
+        "双指",
+        "技",
+        "plain"
+      ],
+      "rating": 0.70983166,
+      "ratingCount": 0,
+      "created": "2026-12-19T14:21:39.402958Z",
+      "updated": "2026-12-25T06:29:27.158986643Z",
+      "chartUpdated": "2026-12-19T14:21:39.402958Z",
+      "hidden": false
+    },
     {
       "id": 87947,
       "name": "Forbidden Area",
@@ -21,7 +51,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9225922,
+      "rating": 0.9309032,
       "ratingCount": 0,
       "created": "2026-12-22T11:31:42.582471Z",
       "updated": "2026-12-22T15:14:40.190275802Z",
@@ -48,7 +78,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.88080484,
+      "rating": 0.89448655,
       "ratingCount": 0,
       "created": "2026-12-22T01:46:04.256704Z",
       "updated": "2026-12-22T01:52:03.506311147Z",
@@ -76,7 +106,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.86351436,
+      "rating": 0.851213,
       "ratingCount": 0,
       "created": "2026-12-18T10:29:22.653029Z",
       "updated": "2026-12-20T15:59:31.353475579Z",
@@ -105,7 +135,7 @@
         "LN",
         "plain"
       ],
-      "rating": 0.70983166,
+      "rating": 0.7434371,
       "ratingCount": 0,
       "created": "2026-12-20T03:46:12.709024Z",
       "updated": "2026-12-20T07:05:12.269045172Z",
@@ -133,7 +163,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.7803841,
+      "rating": 0.8257282,
       "ratingCount": 0,
       "created": "2026-12-20T03:53:00.954538Z",
       "updated": "2026-12-20T07:05:06.500991311Z",
@@ -160,7 +190,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.86358505,
+      "rating": 0.86563057,
       "ratingCount": 147,
       "created": "2024-02-18T23:44:01.332073Z",
       "updated": "2026-12-19T12:52:33.483788699Z",
@@ -187,7 +217,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9428164,
+      "rating": 0.94466853,
       "ratingCount": 0,
       "created": "2026-06-06T15:55:57.861368Z",
       "updated": "2026-12-19T07:36:28.551558178Z",
@@ -214,7 +244,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.92545086,
+      "rating": 0.929882,
       "ratingCount": 0,
       "created": "2026-11-25T15:47:39.998802Z",
       "updated": "2026-12-17T16:16:36.038520358Z",
@@ -244,7 +274,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9177489,
+      "rating": 0.9192275,
       "ratingCount": 0,
       "created": "2026-12-12T11:53:39.554828Z",
       "updated": "2026-12-17T16:16:18.543446960Z",
@@ -273,7 +303,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.87856084,
+      "rating": 0.87922037,
       "ratingCount": 0,
       "created": "2026-08-20T14:39:44.773898Z",
       "updated": "2026-12-17T13:50:03.843696444Z",
@@ -301,7 +331,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.900643,
+      "rating": 0.9087386,
       "ratingCount": 0,
       "created": "2026-12-12T08:01:42.372065Z",
       "updated": "2026-12-17T05:30:27.898198048Z",
@@ -328,7 +358,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.5995193,
+      "rating": 0.6039937,
       "ratingCount": 0,
       "created": "2026-11-13T05:20:32.093458Z",
       "updated": "2026-12-15T03:05:57.979634464Z",
@@ -388,7 +418,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.82499236,
+      "rating": 0.840337,
       "ratingCount": 0,
       "created": "2026-12-12T17:55:40.344084Z",
       "updated": "2026-12-13T04:04:49.082251582Z",
@@ -419,7 +449,7 @@
         "东雪莲",
         "plain"
       ],
-      "rating": 0.7940588,
+      "rating": 0.8109617,
       "ratingCount": 0,
       "created": "2026-11-29T10:08:47.968965Z",
       "updated": "2026-12-12T14:41:55.982373735Z",
@@ -447,7 +477,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.9189723,
+      "rating": 0.91950125,
       "ratingCount": 0,
       "created": "2026-12-10T06:27:42.980113Z",
       "updated": "2026-12-12T13:54:27.887070793Z",
@@ -505,7 +535,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9187177,
+      "rating": 0.91385573,
       "ratingCount": 0,
       "created": "2026-11-01T08:01:02.226796Z",
       "updated": "2026-12-11T16:46:26.395040010Z",
@@ -562,7 +592,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.87991786,
+      "rating": 0.8879031,
       "ratingCount": 0,
       "created": "2026-11-28T06:06:38.538803Z",
       "updated": "2026-12-10T15:54:18.089256Z",
@@ -649,7 +679,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.8889544,
+      "rating": 0.88954514,
       "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
       "updated": "2026-12-07T14:14:52.287069Z",
@@ -676,7 +706,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9031383,
+      "rating": 0.89971,
       "ratingCount": 55,
       "created": "2026-12-05T13:43:22.678229Z",
       "updated": "2026-12-05T16:11:09.873723Z",
@@ -732,7 +762,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.8658649,
+      "rating": 0.86687726,
       "ratingCount": 23,
       "created": "2026-11-16T14:04:57.743459Z",
       "updated": "2026-12-02T22:02:49.576681Z",
@@ -759,7 +789,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9257376,
+      "rating": 0.92559886,
       "ratingCount": 128,
       "created": "2026-12-02T13:39:02.138844Z",
       "updated": "2026-12-02T15:18:44.202717Z",
@@ -787,7 +817,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.925252,
+      "rating": 0.92506194,
       "ratingCount": 154,
       "created": "2026-11-30T15:58:58.543792Z",
       "updated": "2026-12-02T13:20:14.479810Z",
@@ -819,44 +849,11 @@
         "研究",
         "plain"
       ],
-      "rating": 0.88296556,
+      "rating": 0.8834411,
       "ratingCount": 29,
       "created": "2026-12-01T14:46:35.526935Z",
       "updated": "2026-12-02T00:16:01.151658Z",
       "chartUpdated": "2026-12-01T14:46:35.526935Z",
-      "hidden": false
-    },
-    {
-      "id": 85827,
-      "name": "异星对决",
-      "level": "Xenomorph Lv.11",
-      "difficulty": 11.1,
-      "charter": "TEC109",
-      "composer": "C-725",
-      "illustrator": "球子列巴&Artemi",
-      "description": "本人上传\n568/1761，97.88%\n本家s拐给你写出来了\n双指低难谱面，多指谨慎游玩",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/5114fe98-abe9-4efb-8296-14433c35dfb8",
-      "preview": "https://phira.5wyxi.com/files/836f952b-69b4-41fe-887f-3324485d5b94",
-      "file": "https://phira.5wyxi.com/files/941d728f-358b-4a13-8cf4-37e6775cbcb4",
-      "uploader": 3992187,
-      "tags": [
-        "滚动的天空",
-        "RS",
-        "DFC",
-        "叠",
-        "技巧式",
-        "位移",
-        "plain"
-      ],
-      "rating": 0.89074814,
-      "ratingCount": 44,
-      "created": "2026-11-30T23:47:42.259717Z",
-      "updated": "2026-12-01T12:08:00.258443Z",
-      "chartUpdated": "2026-11-30T23:47:42.259717Z",
       "hidden": false
     }
   ]
