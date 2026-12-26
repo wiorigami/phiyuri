@@ -14,11 +14,11 @@
   "name": "えんじぇりっく⇒べる",
   "preview": "https://phira.5wyxi.com/files/7e2b6d66-2ddd-48f3-8439-8fb561259280",
   "ranked": false,
-  "rating": 0.9043083,
-  "ratingCount": 17,
-  "reviewed": true,
+  "rating": 0.9344219,
+  "ratingCount": 55,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

@@ -14,11 +14,11 @@
   "name": "モニタリング",
   "preview": "https://phira.5wyxi.com/files/7eb40f33-452c-4d5f-b53f-20320a7e4c5f",
   "ranked": false,
-  "rating": 0.83944565,
-  "ratingCount": 6,
-  "reviewed": true,
+  "rating": 0.89013886,
+  "ratingCount": 122,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "regular"
   ],

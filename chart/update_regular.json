@@ -1,6 +1,114 @@
 {
-  "count": 9847,
+  "count": 9850,
   "results": [
+    {
+      "id": 78646,
+      "name": "瑠璃色",
+      "level": "IN Lv.16",
+      "difficulty": 16.7,
+      "charter": "qsn273",
+      "composer": "Sdklmr、西拜啦",
+      "illustrator": "",
+      "description": "真的是谱师本人上传\n第12次制谱\n完成于26/9/20\nb站 用户名：bili_38853224849\n\n12/12更新：重写了部分段落\n12/24更新：修复了318～501cb的判定bug。改谱比较频繁斯密马赛\n12/26紧急更新：修复了若干bug",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/8b8c506c-e6e2-4fd6-aab9-292af23d8e44",
+      "preview": "https://phira.5wyxi.com/files/4a434732-9847-4d5d-80d3-273537f1109e",
+      "file": "https://phira.5wyxi.com/files/98539140-689a-4ea1-b38d-de779a0abd51",
+      "uploader": 1940576,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.89403856,
+      "ratingCount": 236,
+      "created": "2026-09-21T11:39:26.361189Z",
+      "updated": "2026-12-26T03:40:40.844501341Z",
+      "chartUpdated": "2026-12-26T03:40:40.844501341Z",
+      "hidden": false
+    },
+    {
+      "id": 87651,
+      "name": "Colourful Snow Magic(feat.初音ミク)",
+      "level": "IN Lv.14",
+      "difficulty": 14.6,
+      "charter": "V0idranges",
+      "composer": "Vskzero",
+      "illustrator": "Anamiyo",
+      "description": null,
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/1a82deac-91cc-42e2-968f-87c6bf94abf2",
+      "preview": "https://phira.5wyxi.com/files/ce579216-051e-4da2-9ef3-3981ea4850a4",
+      "file": "https://phira.5wyxi.com/files/22c511bb-08ed-4164-aab3-f5d18d22ec60",
+      "uploader": 2138973,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.80552316,
+      "ratingCount": 0,
+      "created": "2026-12-19T11:31:10.684109Z",
+      "updated": "2026-12-26T03:33:10.723114846Z",
+      "chartUpdated": "2026-12-19T11:31:10.684109Z",
+      "hidden": false
+    },
+    {
+      "id": 88137,
+      "name": "地区 Shangri-LA",
+      "level": "AT  Lv.18",
+      "difficulty": 18.500002,
+      "charter": "失眠青葉",
+      "composer": "Drazically",
+      "illustrator": "山山奇 feat. Jimwaz",
+      "description": "新人二谱，非常好听的歌，这次写了三个月，写特效越来越得心应手了，然后学习借鉴了一些谱的特效，希望大家喜欢",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/1d10dd40-233c-42a2-a2f5-c02d813ef65a",
+      "preview": "https://phira.5wyxi.com/files/cc53d619-1250-41a4-b245-0f694c5673e9",
+      "file": "https://phira.5wyxi.com/files/a6f5b581-acd7-4b3a-86dd-90d8368899c1",
+      "uploader": 4489740,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.93208545,
+      "ratingCount": 0,
+      "created": "2026-12-25T14:59:55.844594Z",
+      "updated": "2026-12-25T16:15:41.538206179Z",
+      "chartUpdated": "2026-12-25T14:59:55.844594Z",
+      "hidden": false
+    },
+    {
+      "id": 86597,
+      "name": "MOTTAI",
+      "level": "IN Lv.14",
+      "difficulty": 14.900003,
+      "charter": "caMO7ΓAI。",
+      "composer": "P丸様。",
+      "illustrator": "真島ゆろ",
+      "description": "新人第三谱喵！希望喜欢！这次尝试了更多绑线动效表演！双指低难谱 大家都能打（应该？）小心初见杀！！本人上传！B站：小山茗子nya（原名小川茗子nya）BV号：BV1z6kUztEtG",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/03418682-c827-49e9-85eb-f92006a593dd",
+      "preview": "https://phira.5wyxi.com/files/04e9e42e-ca1f-46eb-a2b2-24f37fa1aa5c",
+      "file": "https://phira.5wyxi.com/files/111b6c42-a24b-4b7d-93c4-552e635ee0b5",
+      "uploader": 130119,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9341994,
+      "ratingCount": 0,
+      "created": "2026-12-08T06:49:15.387392Z",
+      "updated": "2026-12-25T05:04:21.337284157Z",
+      "chartUpdated": "2026-12-08T06:49:15.387392Z",
+      "hidden": false
+    },
     {
       "id": 87917,
       "name": "モニタリング",
@@ -11,9 +119,9 @@
       "illustrator": "kee",
       "description": "曲名:モニタリング(Monitoring)\n曲师:DECO*27\n曲绘:kee\n谱师:我\n谱面物量:182\n谱面难度:16.4\n————————————————————————————————\n本来想当生贺谱来着，写的时候已经快来不及了，然后没什么时间写，所以到现在才写完(11.8)好像也可以当3神话贺谱()\n这次试着把多指配置写好点了，也试着创了点新，希望这次不会太差\n*在物量方面有些小巧思，有没有人能发现\n————————————————————————————————\nEnjoy~",
       "ranked": false,
-      "reviewed": true,
+      "reviewed": false,
       "stable": false,
-      "stableRequest": false,
+      "stableRequest": true,
       "illustration": "https://phira.5wyxi.com/files/a8ed02b2-6cdc-4cd9-91f3-9207a38665ba",
       "preview": "https://phira.5wyxi.com/files/7eb40f33-452c-4d5f-b53f-20320a7e4c5f",
       "file": "https://phira.5wyxi.com/files/b6fa4d78-9f9a-4b54-8367-a30e54cb8a05",
@@ -21,8 +129,8 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.83944565,
-      "ratingCount": 0,
+      "rating": 0.89013886,
+      "ratingCount": 102,
       "created": "2026-12-21T20:29:21.252552Z",
       "updated": "2026-12-25T03:18:14.794091Z",
       "chartUpdated": "2026-12-21T20:29:21.252552Z",
@@ -38,9 +146,9 @@
       "illustrator": "智柚下和",
       "description": "这张谱子普遍偏难，小心初见杀哦\n\n这张谱子是从今年的5月份开始写的，但没想到这张谱子会见证phi的结局\n\n不过啊...或许正因为如此，这张谱子才写的有点慢了吧....\n\n那么，就祝愿大家玩的开心！",
       "ranked": false,
-      "reviewed": true,
+      "reviewed": false,
       "stable": false,
-      "stableRequest": false,
+      "stableRequest": true,
       "illustration": "https://phira.5wyxi.com/files/54677ad3-c8f8-4953-9369-30faab3c8d83",
       "preview": "https://phira.5wyxi.com/files/7e2b6d66-2ddd-48f3-8439-8fb561259280",
       "file": "https://phira.5wyxi.com/files/1db94310-f13f-4c2c-9ecd-c9e8683f7c1b",
@@ -48,10 +156,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9043083,
-      "ratingCount": 0,
+      "rating": 0.9344219,
+      "ratingCount": 20,
       "created": "2026-11-15T02:04:32.952209Z",
-      "updated": "2026-12-24T15:12:54.284675245Z",
+      "updated": "2026-12-24T15:12:54.284675Z",
       "chartUpdated": "2026-11-15T02:04:32.952209Z",
       "hidden": false
     },
@@ -75,7 +183,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90043074,
+      "rating": 0.9338783,
       "ratingCount": 0,
       "created": "2026-12-18T14:34:09.036027Z",
       "updated": "2026-12-24T15:12:04.966031922Z",
@@ -92,9 +200,9 @@
       "illustrator": "si",
       "description": "b站：祈梦Tii\n谱面预览BV1MyUpzHEZs\n\n定数｜15.2\n物量｜1160\n耗时｜14d\n写谱时长｜30h\n事件数｜38000+\n\n感谢@Himawarin.#97518 的雪中送碳！最后时刻帮我补了一些动效和表演\n近期比较满意的一张谱面！\n希望你玩的开心！",
       "ranked": false,
-      "reviewed": true,
+      "reviewed": false,
       "stable": false,
-      "stableRequest": false,
+      "stableRequest": true,
       "illustration": "https://phira.5wyxi.com/files/7553f04e-f3e6-455c-ba77-1f925c3b7f0d",
       "preview": "https://phira.5wyxi.com/files/1537be0b-b8db-425d-9159-53c72346f3c6",
       "file": "https://phira.5wyxi.com/files/cb18d374-93b2-404b-8af4-176c7aee61ea",
@@ -103,10 +211,10 @@
         "kyiku",
         "regular"
       ],
-      "rating": 0.8917146,
-      "ratingCount": 0,
+      "rating": 0.929292,
+      "ratingCount": 52,
       "created": "2026-12-24T11:59:47.994472Z",
-      "updated": "2026-12-24T15:11:19.197047659Z",
+      "updated": "2026-12-24T15:11:19.197047Z",
       "chartUpdated": "2026-12-24T11:59:47.994472Z",
       "hidden": false
     },
@@ -133,7 +241,7 @@
         "学园偶像大师",
         "regular"
       ],
-      "rating": 0.9270116,
+      "rating": 0.9284459,
       "ratingCount": 5,
       "created": "2026-12-24T05:00:31.338135Z",
       "updated": "2026-12-24T06:23:54.940296Z",
@@ -160,7 +268,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.82407236,
+      "rating": 0.8362272,
       "ratingCount": 0,
       "created": "2026-12-23T13:09:38.917881Z",
       "updated": "2026-12-24T06:23:34.417799259Z",
@@ -187,7 +295,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.84743315,
+      "rating": 0.8793661,
       "ratingCount": 0,
       "created": "2026-12-23T03:18:46.453459Z",
       "updated": "2026-12-24T06:00:52.094658914Z",
@@ -214,8 +322,8 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.6152247,
-      "ratingCount": 11,
+      "rating": 0.61014247,
+      "ratingCount": 55,
       "created": "2026-12-01T05:04:13.189865Z",
       "updated": "2026-12-24T03:34:46.300201Z",
       "chartUpdated": "2026-12-01T05:04:13.189865Z",
@@ -243,38 +351,11 @@
         "高难",
         "regular"
       ],
-      "rating": 0.9378987,
+      "rating": 0.9467382,
       "ratingCount": 24,
       "created": "2026-12-21T06:14:03.194530Z",
       "updated": "2026-12-24T02:53:09.191182304Z",
       "chartUpdated": "2026-12-24T02:53:09.191182304Z",
-      "hidden": false
-    },
-    {
-      "id": 78646,
-      "name": "瑠璃色",
-      "level": "IN Lv.16",
-      "difficulty": 16.7,
-      "charter": "qsn273",
-      "composer": "Sdklmr、西拜啦",
-      "illustrator": "",
-      "description": "真的是谱师本人上传\n第12次制谱\n完成于26/9/20\nb站 用户名：bili_38853224849\n\n12/12更新：重写了部分段落",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/2123bb87-7048-4172-a605-9df7a52e44c8",
-      "preview": "https://phira.5wyxi.com/files/53b56d95-be6c-44cc-a35a-da4a61008e90",
-      "file": "https://phira.5wyxi.com/files/30bea972-7f79-41eb-a773-767e426514b8",
-      "uploader": 1940576,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.89415056,
-      "ratingCount": 217,
-      "created": "2026-09-21T11:39:26.361189Z",
-      "updated": "2026-12-24T02:52:47.144884Z",
-      "chartUpdated": "2026-12-24T02:52:47.144884Z",
       "hidden": false
     },
     {
@@ -297,7 +378,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94842887,
+      "rating": 0.9499255,
       "ratingCount": 0,
       "created": "2026-12-20T14:29:47.074509Z",
       "updated": "2026-12-23T12:39:09.851701593Z",
@@ -324,7 +405,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.936824,
+      "rating": 0.93995714,
       "ratingCount": 0,
       "created": "2026-11-27T06:08:35.094411Z",
       "updated": "2026-12-23T11:29:46.224502734Z",
@@ -351,7 +432,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9368419,
+      "rating": 0.9282869,
       "ratingCount": 0,
       "created": "2026-11-13T14:57:13.579541Z",
       "updated": "2026-12-23T11:29:36.268577248Z",
@@ -378,7 +459,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8662822,
+      "rating": 0.86541367,
       "ratingCount": 18,
       "created": "2026-12-21T04:41:06.919667Z",
       "updated": "2026-12-22T14:53:36.059822383Z",
@@ -405,7 +486,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.95370847,
+      "rating": 0.9520169,
       "ratingCount": 0,
       "created": "2026-12-22T12:22:20.623286Z",
       "updated": "2026-12-22T13:53:51.213850957Z",
@@ -432,7 +513,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9476485,
+      "rating": 0.94774663,
       "ratingCount": 0,
       "created": "2026-12-22T12:21:13.505249Z",
       "updated": "2026-12-22T13:53:29.342853074Z",
@@ -459,7 +540,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92094034,
+      "rating": 0.92711693,
       "ratingCount": 0,
       "created": "2026-12-22T04:19:59.393443Z",
       "updated": "2026-12-22T04:31:29.539865597Z",
@@ -488,7 +569,7 @@
         "at18",
         "regular"
       ],
-      "rating": 0.86044306,
+      "rating": 0.87390655,
       "ratingCount": 0,
       "created": "2026-12-20T09:23:44.525452Z",
       "updated": "2026-12-22T04:30:56.473616020Z",
@@ -515,7 +596,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.920013,
+      "rating": 0.9210049,
       "ratingCount": 91,
       "created": "2026-12-18T17:34:13.233079Z",
       "updated": "2026-12-22T04:04:49.563065Z",
@@ -543,7 +624,7 @@
         "Opentaiko",
         "regular"
       ],
-      "rating": 0.88515264,
+      "rating": 0.8844072,
       "ratingCount": 0,
       "created": "2026-12-21T15:54:58.780697Z",
       "updated": "2026-12-22T00:50:59.455737667Z",
@@ -570,7 +651,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9063867,
+      "rating": 0.9111019,
       "ratingCount": 0,
       "created": "2026-12-18T03:18:09.178984Z",
       "updated": "2026-12-21T19:24:21.363438925Z",
@@ -597,7 +678,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9104673,
+      "rating": 0.91588944,
       "ratingCount": 0,
       "created": "2026-12-13T14:35:31.272352Z",
       "updated": "2026-12-21T15:53:32.879285Z",
@@ -625,7 +706,7 @@
         "Rizline",
         "regular"
       ],
-      "rating": 0.9388083,
+      "rating": 0.9420724,
       "ratingCount": 0,
       "created": "2026-12-20T17:11:05.984478Z",
       "updated": "2026-12-21T06:58:06.666463Z",
@@ -652,7 +733,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88029206,
+      "rating": 0.8922314,
       "ratingCount": 0,
       "created": "2026-12-20T13:44:37.530432Z",
       "updated": "2026-12-21T01:13:39.408958892Z",
@@ -679,7 +760,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8752457,
+      "rating": 0.8654312,
       "ratingCount": 1,
       "created": "2026-12-20T08:09:23.367710Z",
       "updated": "2026-12-20T12:34:13.940171Z",
@@ -706,7 +787,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91198504,
+      "rating": 0.9082029,
       "ratingCount": 0,
       "created": "2026-11-21T11:57:15.211222Z",
       "updated": "2026-12-20T09:39:23.277227403Z",
@@ -733,92 +814,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9440124,
+      "rating": 0.9442318,
       "ratingCount": 0,
       "created": "2026-12-20T03:21:41.877322Z",
       "updated": "2026-12-20T03:43:01.516803274Z",
       "chartUpdated": "2026-12-20T03:21:41.877322Z",
-      "hidden": false
-    },
-    {
-      "id": 87636,
-      "name": "Silentphobia",
-      "level": "AT Lv.19",
-      "difficulty": 19.0,
-      "charter": "EtherealDread",
-      "composer": "t+pazolite VS 削除",
-      "illustrator": " Hanamori Hiro / 花守ひろ",
-      "description": "Liuna VS Betrixx\n@Betrixx#435853 @腐烂淤泥臭蛋糕#1551202",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/dbfc76e7-13a6-4372-8dbd-21c60814f277",
-      "preview": "https://phira.5wyxi.com/files/26332ebf-6319-40bd-8cc4-522816e9a05a",
-      "file": "https://phira.5wyxi.com/files/65d0115b-bcda-4e64-81b1-109a8a6bc75c",
-      "uploader": 435853,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8948522,
-      "ratingCount": 33,
-      "created": "2026-12-19T09:58:59.102740Z",
-      "updated": "2026-12-20T02:44:20.235676534Z",
-      "chartUpdated": "2026-12-20T02:44:20.235676534Z",
-      "hidden": false
-    },
-    {
-      "id": 87691,
-      "name": "Rebellion from the Dark Side",
-      "level": "AT Lv.18",
-      "difficulty": 18.0,
-      "charter": "YMEA x Lage",
-      "composer": "Laur",
-      "illustrator": "UK",
-      "description": "此谱由谱师之一（洋漫YMEA）上传\n和@Lage#852606  的合作谱\n\n这个谱从10月份开稿的，到现在才写完（实际上隔了两个月才开始写的）然后这个Lage写故事版的时候，痔疮犯了疼的在通话里乱叫。\n\n快手xB站 洋漫YMEA\nDY YMEA\n个人QQ群169198220",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/d228a835-1194-4f7a-bc94-c24fefc74484",
-      "preview": "https://phira.5wyxi.com/files/3fb703ba-6cd4-427c-a59b-24142f39e9ec",
-      "file": "https://phira.5wyxi.com/files/547268aa-3d2b-4e0e-ba64-c29cec4f5239",
-      "uploader": 4477288,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9130732,
-      "ratingCount": 0,
-      "created": "2026-12-19T14:41:56.338692Z",
-      "updated": "2026-12-19T17:50:02.130545500Z",
-      "chartUpdated": "2026-12-19T14:41:56.338692Z",
-      "hidden": false
-    },
-    {
-      "id": 87555,
-      "name": "Spin Eternally",
-      "level": "AT Lv.18",
-      "difficulty": 17.0,
-      "charter": "没你牛b行了吧",
-      "composer": "かめりあ",
-      "illustrator": "",
-      "description": "b站没你牛b行了吧，谱师本人上传，求过审",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/7af3048f-abfa-4979-b4e4-a6d1f5067b77",
-      "preview": "https://phira.5wyxi.com/files/efde4a16-bae5-4934-95a9-e1ab03674ddc",
-      "file": "https://phira.5wyxi.com/files/32c6e85a-07fd-43e2-bbb5-133d660aabbb",
-      "uploader": 238982,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.949188,
-      "ratingCount": 0,
-      "created": "2026-12-19T01:23:01.374311Z",
-      "updated": "2026-12-19T14:47:23.114802770Z",
-      "chartUpdated": "2026-12-19T01:23:01.374311Z",
       "hidden": false
     }
   ]

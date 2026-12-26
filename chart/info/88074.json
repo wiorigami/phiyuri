@@ -14,11 +14,11 @@
   "name": "こんなはずじゃなくて",
   "preview": "https://phira.5wyxi.com/files/1537be0b-b8db-425d-9159-53c72346f3c6",
   "ranked": false,
-  "rating": 0.8917146,
-  "ratingCount": 33,
-  "reviewed": true,
+  "rating": 0.929292,
+  "ratingCount": 96,
+  "reviewed": false,
   "stable": false,
-  "stableRequest": false,
+  "stableRequest": true,
   "tags": [
     "kyiku",
     "regular"
