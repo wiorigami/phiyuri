@@ -1,6 +1,148 @@
 {
-  "count": 9850,
+  "count": 9853,
   "results": [
+    {
+      "id": 88310,
+      "name": "Oshama Scramble!",
+      "level": "IN Lv.15",
+      "difficulty": 15.500002,
+      "charter": "叁佰伍拾肆",
+      "composer": "t+pazolite",
+      "illustrator": "百舌谷",
+      "description": "第四届圣杯战争常规谱\n谱师本人上传\n一年半前的存货（",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/5721bd0c-4659-4e42-bc72-c846af9169ac",
+      "preview": "https://phira.5wyxi.com/files/1c10baa6-2094-4a31-8cb7-5ab91f86592c",
+      "file": "https://phira.5wyxi.com/files/e1500971-16b6-4a1e-b098-cd8733f858e7",
+      "uploader": 4711229,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.76758695,
+      "ratingCount": 0,
+      "created": "2026-12-26T16:16:23.046129Z",
+      "updated": "2026-12-27T03:51:44.308041792Z",
+      "chartUpdated": "2026-12-26T16:16:23.046129Z",
+      "hidden": false
+    },
+    {
+      "id": 88309,
+      "name": "风暴之怒(Anger of the Storm)",
+      "level": "IN Lv.16",
+      "difficulty": 16.0,
+      "charter": "354 feat. 南瓜",
+      "composer": "Cheetah Mobile",
+      "illustrator": "Daytinne123",
+      "description": "第四届圣杯战争常规谱\n谱师本人上传\n与 PM南瓜 的合作谱\n一年前的存货（",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/7276eb55-affa-4383-a695-5fbc4067ef5c",
+      "preview": "https://phira.5wyxi.com/files/9f5eaaf8-beb7-441e-ac4b-efdccc69ecbd",
+      "file": "https://phira.5wyxi.com/files/7ea2be01-9aff-4e28-ac0c-1a68599662be",
+      "uploader": 4711229,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.7913506,
+      "ratingCount": 0,
+      "created": "2026-12-26T16:14:23.205026Z",
+      "updated": "2026-12-27T03:51:34.852748338Z",
+      "chartUpdated": "2026-12-26T16:14:23.205026Z",
+      "hidden": false
+    },
+    {
+      "id": 88258,
+      "name": "遗失的心跳",
+      "level": "IN Lv.13",
+      "difficulty": 13.0,
+      "charter": "YAKINDER",
+      "composer": "萧亚轩",
+      "illustrator": "RZ.Team",
+      "description": "老谱重传 感谢wpt大力支持呀\r\n迟来的圣诞快乐\r\n修复bug 更改简介\r\n欢迎各位进去拿谱喵 里面有主播做的资源包等等\r\nhttps://pan.quark.cn/s/9014d3315ccd",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/2d699ab5-311b-4217-8e26-c2b1fd4c9a9d",
+      "preview": "https://phira.5wyxi.com/files/334d8475-1657-4670-9231-1ac3c834ef0e",
+      "file": "https://phira.5wyxi.com/files/1e167a8d-552f-4c6b-92de-7ac233d89e26",
+      "uploader": 2538,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.91795605,
+      "ratingCount": 595,
+      "created": "2026-12-26T11:49:54.610757Z",
+      "updated": "2026-12-27T02:17:37.064570319Z",
+      "chartUpdated": "2026-12-26T11:49:54.610757Z",
+      "hidden": false
+    },
+    {
+      "id": 88254,
+      "name": "泡沫",
+      "level": "IN Lv.13",
+      "difficulty": 13.0,
+      "charter": "TeamSR",
+      "composer": "G.E.M邓紫棋",
+      "illustrator": "G.P.T",
+      "description": "迟来的圣诞快乐\r\n修复bug 更改简介\r\n欢迎各位进去拿谱喵 里面有主播做的资源包等等\r\nhttps://pan.quark.cn/s/9014d3315ccd",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/09b5c541-1058-4915-94c9-4b3b570e4337",
+      "preview": "https://phira.5wyxi.com/files/4e3b15dd-1530-4ac8-95fa-813bbd61052e",
+      "file": "https://phira.5wyxi.com/files/7423e182-83ee-477e-ad8b-529e79c3d26b",
+      "uploader": 2538,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.9106689,
+      "ratingCount": 506,
+      "created": "2026-12-26T11:41:18.218421Z",
+      "updated": "2026-12-27T02:16:38.964498164Z",
+      "chartUpdated": "2026-12-26T11:41:18.218421Z",
+      "hidden": false
+    },
+    {
+      "id": 88311,
+      "name": "リレイアウター（いよわRemix）中继输出者",
+      "level": "AT.sos",
+      "difficulty": 18.600004,
+      "charter": "ZEN_SGOD_ITH",
+      "composer": "いよわ/稲葉曇/歌愛ユキ",
+      "illustrator": "",
+      "description": "此谱为继源汐杯的第二届“缘”汐杯的前瞻欧面\n\n由狐狸写配置\nNO7h1n95en5ea2y补动效\n\n无敌蹭蹭爆\n剩下你们自己看吧   （憋憋   \n\n然后欢迎各位进群来缘汐杯玩呀\n然后就是招人，对，我们啥都缺，嗯\nQ群：1009087479",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/51504177-d13d-44a3-87a8-3ae648f68ac1",
+      "preview": "https://phira.5wyxi.com/files/db825740-2e70-4c8d-9a56-fbea0ebea753",
+      "file": "https://phira.5wyxi.com/files/6f133180-041a-4014-b87f-b3540ebab06a",
+      "uploader": 1382487,
+      "tags": [
+        "sos",
+        "SOS",
+        "源汐杯",
+        "缘汐杯",
+        "高难",
+        "诡谲",
+        "猎奇",
+        "regular"
+      ],
+      "rating": 0.84143823,
+      "ratingCount": 0,
+      "created": "2026-12-26T16:16:26.241468Z",
+      "updated": "2026-12-26T17:30:27.915360500Z",
+      "chartUpdated": "2026-12-26T16:16:26.241468Z",
+      "hidden": false
+    },
     {
       "id": 78646,
       "name": "瑠璃色",
@@ -21,7 +163,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89403856,
+      "rating": 0.89528,
       "ratingCount": 236,
       "created": "2026-09-21T11:39:26.361189Z",
       "updated": "2026-12-26T03:40:40.844501341Z",
@@ -48,7 +190,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.80552316,
+      "rating": 0.9231022,
       "ratingCount": 0,
       "created": "2026-12-19T11:31:10.684109Z",
       "updated": "2026-12-26T03:33:10.723114846Z",
@@ -75,7 +217,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93208545,
+      "rating": 0.94819635,
       "ratingCount": 0,
       "created": "2026-12-25T14:59:55.844594Z",
       "updated": "2026-12-25T16:15:41.538206179Z",
@@ -102,7 +244,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9341994,
+      "rating": 0.933272,
       "ratingCount": 0,
       "created": "2026-12-08T06:49:15.387392Z",
       "updated": "2026-12-25T05:04:21.337284157Z",
@@ -129,7 +271,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89013886,
+      "rating": 0.89872825,
       "ratingCount": 102,
       "created": "2026-12-21T20:29:21.252552Z",
       "updated": "2026-12-25T03:18:14.794091Z",
@@ -156,7 +298,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9344219,
+      "rating": 0.9233849,
       "ratingCount": 20,
       "created": "2026-11-15T02:04:32.952209Z",
       "updated": "2026-12-24T15:12:54.284675Z",
@@ -183,7 +325,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9338783,
+      "rating": 0.9302615,
       "ratingCount": 0,
       "created": "2026-12-18T14:34:09.036027Z",
       "updated": "2026-12-24T15:12:04.966031922Z",
@@ -211,7 +353,7 @@
         "kyiku",
         "regular"
       ],
-      "rating": 0.929292,
+      "rating": 0.9303464,
       "ratingCount": 52,
       "created": "2026-12-24T11:59:47.994472Z",
       "updated": "2026-12-24T15:11:19.197047Z",
@@ -241,8 +383,8 @@
         "学园偶像大师",
         "regular"
       ],
-      "rating": 0.9284459,
-      "ratingCount": 5,
+      "rating": 0.9220163,
+      "ratingCount": 132,
       "created": "2026-12-24T05:00:31.338135Z",
       "updated": "2026-12-24T06:23:54.940296Z",
       "chartUpdated": "2026-12-24T05:00:31.338135Z",
@@ -268,7 +410,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8362272,
+      "rating": 0.8521277,
       "ratingCount": 0,
       "created": "2026-12-23T13:09:38.917881Z",
       "updated": "2026-12-24T06:23:34.417799259Z",
@@ -295,7 +437,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8793661,
+      "rating": 0.89005226,
       "ratingCount": 0,
       "created": "2026-12-23T03:18:46.453459Z",
       "updated": "2026-12-24T06:00:52.094658914Z",
@@ -322,7 +464,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.61014247,
+      "rating": 0.65534115,
       "ratingCount": 55,
       "created": "2026-12-01T05:04:13.189865Z",
       "updated": "2026-12-24T03:34:46.300201Z",
@@ -351,7 +493,7 @@
         "高难",
         "regular"
       ],
-      "rating": 0.9467382,
+      "rating": 0.95050853,
       "ratingCount": 24,
       "created": "2026-12-21T06:14:03.194530Z",
       "updated": "2026-12-24T02:53:09.191182304Z",
@@ -378,7 +520,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9499255,
+      "rating": 0.9495129,
       "ratingCount": 0,
       "created": "2026-12-20T14:29:47.074509Z",
       "updated": "2026-12-23T12:39:09.851701593Z",
@@ -405,7 +547,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93995714,
+      "rating": 0.9365552,
       "ratingCount": 0,
       "created": "2026-11-27T06:08:35.094411Z",
       "updated": "2026-12-23T11:29:46.224502734Z",
@@ -422,9 +564,9 @@
       "illustrator": "",
       "description": "谱师本人上传\nBlilblil/抖音：星辰OvO\n综合难度13.7",
       "ranked": false,
-      "reviewed": true,
+      "reviewed": false,
       "stable": false,
-      "stableRequest": false,
+      "stableRequest": true,
       "illustration": "https://phira.5wyxi.com/files/538ef1df-2d9e-48b9-b40d-ef5ae45d5edc",
       "preview": "https://phira.5wyxi.com/files/5bc6856f-4ffa-4191-9b84-2e937faf8a22",
       "file": "https://phira.5wyxi.com/files/03bfe9f1-d32a-485d-a9b6-6ac8cc3a0ed6",
@@ -432,10 +574,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9282869,
-      "ratingCount": 0,
+      "rating": 0.921788,
+      "ratingCount": 2469,
       "created": "2026-11-13T14:57:13.579541Z",
-      "updated": "2026-12-23T11:29:36.268577248Z",
+      "updated": "2026-12-23T11:29:36.268577Z",
       "chartUpdated": "2026-11-13T14:57:13.579541Z",
       "hidden": false
     },
@@ -486,7 +628,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9520169,
+      "rating": 0.9490627,
       "ratingCount": 0,
       "created": "2026-12-22T12:22:20.623286Z",
       "updated": "2026-12-22T13:53:51.213850957Z",
@@ -513,7 +655,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94774663,
+      "rating": 0.9457064,
       "ratingCount": 0,
       "created": "2026-12-22T12:21:13.505249Z",
       "updated": "2026-12-22T13:53:29.342853074Z",
@@ -540,7 +682,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92711693,
+      "rating": 0.92128897,
       "ratingCount": 0,
       "created": "2026-12-22T04:19:59.393443Z",
       "updated": "2026-12-22T04:31:29.539865597Z",
@@ -569,7 +711,7 @@
         "at18",
         "regular"
       ],
-      "rating": 0.87390655,
+      "rating": 0.8885398,
       "ratingCount": 0,
       "created": "2026-12-20T09:23:44.525452Z",
       "updated": "2026-12-22T04:30:56.473616020Z",
@@ -596,7 +738,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9210049,
+      "rating": 0.92881864,
       "ratingCount": 91,
       "created": "2026-12-18T17:34:13.233079Z",
       "updated": "2026-12-22T04:04:49.563065Z",
@@ -624,7 +766,7 @@
         "Opentaiko",
         "regular"
       ],
-      "rating": 0.8844072,
+      "rating": 0.87880063,
       "ratingCount": 0,
       "created": "2026-12-21T15:54:58.780697Z",
       "updated": "2026-12-22T00:50:59.455737667Z",
@@ -651,7 +793,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9111019,
+      "rating": 0.9115765,
       "ratingCount": 0,
       "created": "2026-12-18T03:18:09.178984Z",
       "updated": "2026-12-21T19:24:21.363438925Z",
@@ -678,147 +820,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91588944,
+      "rating": 0.9140443,
       "ratingCount": 0,
       "created": "2026-12-13T14:35:31.272352Z",
       "updated": "2026-12-21T15:53:32.879285Z",
       "chartUpdated": "2026-12-13T14:35:31.272352Z",
-      "hidden": false
-    },
-    {
-      "id": 87845,
-      "name": "Absolution Pulse",
-      "level": "IN Lv.16",
-      "difficulty": 16.400002,
-      "charter": "|sw-d|ev-r|qw-q|dc-s|",
-      "composer": "nm-y",
-      "illustrator": "山山奇 (Chloe modified)",
-      "description": "该谱面为Never Say Goodbye大合作的前情提要\n\n谱面预览：BV19RbT6SEnd\n\n谱师本人上传\n@终忆#29688\n@Baize1133#448065\n@duckshout#961817\n\n致谢名单：冷小喵丶QwQ，Ex1stenS，Ori_01，bult_0509，叶子林233\n",
-      "ranked": false,
-      "reviewed": false,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/59d974e6-5e54-48d4-a78f-954a952e22ab",
-      "preview": "https://phira.5wyxi.com/files/61afdefe-3a92-44a8-bbd0-de1878b4d910",
-      "file": "https://phira.5wyxi.com/files/45052cd9-5c61-4bc2-b0d3-b43f4530cf42",
-      "uploader": 527774,
-      "tags": [
-        "Rizline",
-        "regular"
-      ],
-      "rating": 0.9420724,
-      "ratingCount": 0,
-      "created": "2026-12-20T17:11:05.984478Z",
-      "updated": "2026-12-21T06:58:06.666463Z",
-      "chartUpdated": "2026-12-20T17:11:05.984478Z",
-      "hidden": false
-    },
-    {
-      "id": 87830,
-      "name": "剑舞",
-      "level": "IN Lv.16",
-      "difficulty": 16.0,
-      "charter": "刃鱼",
-      "composer": "聲無哀樂SWAL",
-      "illustrator": "",
-      "description": "接单稿件#3\n单主：純榆\n\n我：b站@-或非鱼-\n暂不继续接稿",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/a42a91ea-7d37-4610-b4c8-ef3dcc92e69d",
-      "preview": "https://phira.5wyxi.com/files/31ac55df-7f22-4007-a7be-21676b4c4260",
-      "file": "https://phira.5wyxi.com/files/6885091e-6e7e-49c8-9e9d-4e39ee43db70",
-      "uploader": 5942,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8922314,
-      "ratingCount": 0,
-      "created": "2026-12-20T13:44:37.530432Z",
-      "updated": "2026-12-21T01:13:39.408958892Z",
-      "chartUpdated": "2026-12-20T13:44:37.530432Z",
-      "hidden": false
-    },
-    {
-      "id": 87797,
-      "name": "Resurrected Love",
-      "level": "IN Lv.17",
-      "difficulty": 17.2,
-      "charter": "「」",
-      "composer": "北极星_天利 with 北极星_冰白磷",
-      "illustrator": "",
-      "description": null,
-      "ranked": false,
-      "reviewed": false,
-      "stable": false,
-      "stableRequest": true,
-      "illustration": "https://phira.5wyxi.com/files/8ae544e8-b2d1-4f01-b309-960cdfe68254",
-      "preview": "https://phira.5wyxi.com/files/6900fe3d-19bc-4ce6-9622-31ff7f7ea207",
-      "file": "https://phira.5wyxi.com/files/3579ff28-5801-4cde-8724-618572a8f99e",
-      "uploader": 7679,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8654312,
-      "ratingCount": 1,
-      "created": "2026-12-20T08:09:23.367710Z",
-      "updated": "2026-12-20T12:34:13.940171Z",
-      "chartUpdated": "2026-12-20T08:09:23.367710Z",
-      "hidden": false
-    },
-    {
-      "id": 84728,
-      "name": "えねみぃ 敌人",
-      "level": "AT Lv.15",
-      "difficulty": 15.000007,
-      "charter": "x小嘉x",
-      "composer": "匹诺曹p",
-      "illustrator": "",
-      "description": "新人初谱，请多见谅！",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/3522a029-6818-49c8-82ed-93013512bd67",
-      "preview": "https://phira.5wyxi.com/files/f3b73cc2-d449-41e0-bb87-894033d75a83",
-      "file": "https://phira.5wyxi.com/files/a655bf91-53bc-45d6-adc6-e257d4df83d9",
-      "uploader": 2151611,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9082029,
-      "ratingCount": 0,
-      "created": "2026-11-21T11:57:15.211222Z",
-      "updated": "2026-12-20T09:39:23.277227403Z",
-      "chartUpdated": "2026-11-21T11:57:15.211222Z",
-      "hidden": false
-    },
-    {
-      "id": 87748,
-      "name": "恋人",
-      "level": "IN",
-      "difficulty": 11.000004,
-      "charter": "兮梦",
-      "composer": "Ronghao Li",
-      "illustrator": "doubao",
-      "description": "由谱师本人上传\n好多超绝超美的小物料",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/af6f97b6-41f7-4ce1-94dc-c353f93cba69",
-      "preview": "https://phira.5wyxi.com/files/3b58fee9-560f-4d84-a39c-efc937925d89",
-      "file": "https://phira.5wyxi.com/files/f25cb586-0ce8-4c19-9bf8-5de934ca1a78",
-      "uploader": 402067,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9442318,
-      "ratingCount": 0,
-      "created": "2026-12-20T03:21:41.877322Z",
-      "updated": "2026-12-20T03:43:01.516803274Z",
-      "chartUpdated": "2026-12-20T03:21:41.877322Z",
       "hidden": false
     }
   ]
