@@ -1,6 +1,34 @@
 {
-  "count": 9853,
+  "count": 9848,
   "results": [
+    {
+      "id": 88433,
+      "name": "A Memoir of an Odyssey in the Forlorn Past",
+      "level": "IN Lv.16",
+      "difficulty": 16.600002,
+      "charter": "A Memoir of CH8",
+      "composer": "Dashy, v.s. Steven Wan",
+      "illustrator": "Dashy,",
+      "description": "谱师本人上传\r\n物量 2357 4分钟耐力谱\r\nOPTK CH8最新魔王移植\r\n定数 16.6\r\n表演+++",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/95c6d366-c593-4caa-aa8a-f66309c3f53e",
+      "preview": "https://phira.5wyxi.com/files/3be7d07b-986e-4608-aee2-2ca692a96967",
+      "file": "https://phira.5wyxi.com/files/d3966757-f5d2-4d18-8d8a-22c8d4d24c51",
+      "uploader": 1213694,
+      "tags": [
+        "Opentaiko",
+        "regular"
+      ],
+      "rating": 0.8734382,
+      "ratingCount": 0,
+      "created": "2026-12-27T13:33:03.442690Z",
+      "updated": "2026-12-27T13:34:22.764351576Z",
+      "chartUpdated": "2026-12-27T13:33:03.442690Z",
+      "hidden": false
+    },
     {
       "id": 88310,
       "name": "Oshama Scramble!",
@@ -21,7 +49,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.76758695,
+      "rating": 0.9215245,
       "ratingCount": 0,
       "created": "2026-12-26T16:16:23.046129Z",
       "updated": "2026-12-27T03:51:44.308041792Z",
@@ -48,7 +76,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7913506,
+      "rating": 0.8728359,
       "ratingCount": 0,
       "created": "2026-12-26T16:14:23.205026Z",
       "updated": "2026-12-27T03:51:34.852748338Z",
@@ -75,7 +103,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91795605,
+      "rating": 0.9187924,
       "ratingCount": 595,
       "created": "2026-12-26T11:49:54.610757Z",
       "updated": "2026-12-27T02:17:37.064570319Z",
@@ -102,7 +130,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9106689,
+      "rating": 0.9099739,
       "ratingCount": 506,
       "created": "2026-12-26T11:41:18.218421Z",
       "updated": "2026-12-27T02:16:38.964498164Z",
@@ -136,7 +164,7 @@
         "猎奇",
         "regular"
       ],
-      "rating": 0.84143823,
+      "rating": 0.81386733,
       "ratingCount": 0,
       "created": "2026-12-26T16:16:26.241468Z",
       "updated": "2026-12-26T17:30:27.915360500Z",
@@ -163,7 +191,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89528,
+      "rating": 0.8959359,
       "ratingCount": 236,
       "created": "2026-09-21T11:39:26.361189Z",
       "updated": "2026-12-26T03:40:40.844501341Z",
@@ -190,7 +218,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9231022,
+      "rating": 0.9209243,
       "ratingCount": 0,
       "created": "2026-12-19T11:31:10.684109Z",
       "updated": "2026-12-26T03:33:10.723114846Z",
@@ -217,7 +245,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.94819635,
+      "rating": 0.9502647,
       "ratingCount": 0,
       "created": "2026-12-25T14:59:55.844594Z",
       "updated": "2026-12-25T16:15:41.538206179Z",
@@ -244,7 +272,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.933272,
+      "rating": 0.9358507,
       "ratingCount": 0,
       "created": "2026-12-08T06:49:15.387392Z",
       "updated": "2026-12-25T05:04:21.337284157Z",
@@ -271,7 +299,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89872825,
+      "rating": 0.89591235,
       "ratingCount": 102,
       "created": "2026-12-21T20:29:21.252552Z",
       "updated": "2026-12-25T03:18:14.794091Z",
@@ -298,8 +326,8 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9233849,
-      "ratingCount": 20,
+      "rating": 0.92209566,
+      "ratingCount": 85,
       "created": "2026-11-15T02:04:32.952209Z",
       "updated": "2026-12-24T15:12:54.284675Z",
       "chartUpdated": "2026-11-15T02:04:32.952209Z",
@@ -325,7 +353,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9302615,
+      "rating": 0.930516,
       "ratingCount": 0,
       "created": "2026-12-18T14:34:09.036027Z",
       "updated": "2026-12-24T15:12:04.966031922Z",
@@ -353,7 +381,7 @@
         "kyiku",
         "regular"
       ],
-      "rating": 0.9303464,
+      "rating": 0.93267435,
       "ratingCount": 52,
       "created": "2026-12-24T11:59:47.994472Z",
       "updated": "2026-12-24T15:11:19.197047Z",
@@ -383,7 +411,7 @@
         "学园偶像大师",
         "regular"
       ],
-      "rating": 0.9220163,
+      "rating": 0.9225247,
       "ratingCount": 132,
       "created": "2026-12-24T05:00:31.338135Z",
       "updated": "2026-12-24T06:23:54.940296Z",
@@ -410,7 +438,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8521277,
+      "rating": 0.8434939,
       "ratingCount": 0,
       "created": "2026-12-23T13:09:38.917881Z",
       "updated": "2026-12-24T06:23:34.417799259Z",
@@ -437,7 +465,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89005226,
+      "rating": 0.8901897,
       "ratingCount": 0,
       "created": "2026-12-23T03:18:46.453459Z",
       "updated": "2026-12-24T06:00:52.094658914Z",
@@ -464,7 +492,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.65534115,
+      "rating": 0.6389913,
       "ratingCount": 55,
       "created": "2026-12-01T05:04:13.189865Z",
       "updated": "2026-12-24T03:34:46.300201Z",
@@ -493,7 +521,7 @@
         "高难",
         "regular"
       ],
-      "rating": 0.95050853,
+      "rating": 0.9494998,
       "ratingCount": 24,
       "created": "2026-12-21T06:14:03.194530Z",
       "updated": "2026-12-24T02:53:09.191182304Z",
@@ -520,7 +548,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9495129,
+      "rating": 0.94484013,
       "ratingCount": 0,
       "created": "2026-12-20T14:29:47.074509Z",
       "updated": "2026-12-23T12:39:09.851701593Z",
@@ -547,7 +575,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9365552,
+      "rating": 0.9381148,
       "ratingCount": 0,
       "created": "2026-11-27T06:08:35.094411Z",
       "updated": "2026-12-23T11:29:46.224502734Z",
@@ -574,7 +602,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.921788,
+      "rating": 0.92051,
       "ratingCount": 2469,
       "created": "2026-11-13T14:57:13.579541Z",
       "updated": "2026-12-23T11:29:36.268577Z",
@@ -601,7 +629,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.86541367,
+      "rating": 0.86213356,
       "ratingCount": 18,
       "created": "2026-12-21T04:41:06.919667Z",
       "updated": "2026-12-22T14:53:36.059822383Z",
@@ -628,7 +656,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9490627,
+      "rating": 0.94865936,
       "ratingCount": 0,
       "created": "2026-12-22T12:22:20.623286Z",
       "updated": "2026-12-22T13:53:51.213850957Z",
@@ -655,7 +683,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9457064,
+      "rating": 0.9452497,
       "ratingCount": 0,
       "created": "2026-12-22T12:21:13.505249Z",
       "updated": "2026-12-22T13:53:29.342853074Z",
@@ -682,7 +710,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92128897,
+      "rating": 0.9081523,
       "ratingCount": 0,
       "created": "2026-12-22T04:19:59.393443Z",
       "updated": "2026-12-22T04:31:29.539865597Z",
@@ -711,7 +739,7 @@
         "at18",
         "regular"
       ],
-      "rating": 0.8885398,
+      "rating": 0.895795,
       "ratingCount": 0,
       "created": "2026-12-20T09:23:44.525452Z",
       "updated": "2026-12-22T04:30:56.473616020Z",
@@ -738,39 +766,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92881864,
+      "rating": 0.9239893,
       "ratingCount": 91,
       "created": "2026-12-18T17:34:13.233079Z",
       "updated": "2026-12-22T04:04:49.563065Z",
       "chartUpdated": "2026-12-18T17:34:13.233079Z",
-      "hidden": false
-    },
-    {
-      "id": 87912,
-      "name": "FunkBoi",
-      "level": "IN Lv.15",
-      "difficulty": 15.800003,
-      "charter": "YSTAR-T",
-      "composer": "SenPi",
-      "illustrator": "Opentaiko Art Team",
-      "description": "谱师本人上传\n物量1000＋高密度120分钟协调测试\n定数15.8",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/7910fbb3-0279-465c-a698-e68ed3f906c0",
-      "preview": "https://phira.5wyxi.com/files/c7c25207-99e7-496a-b4aa-b0555f69f6b2",
-      "file": "https://phira.5wyxi.com/files/4a036116-c95b-4d69-be86-758ddf05d147",
-      "uploader": 1213694,
-      "tags": [
-        "Opentaiko",
-        "regular"
-      ],
-      "rating": 0.87880063,
-      "ratingCount": 0,
-      "created": "2026-12-21T15:54:58.780697Z",
-      "updated": "2026-12-22T00:50:59.455737667Z",
-      "chartUpdated": "2026-12-21T15:54:58.780697Z",
       "hidden": false
     },
     {
@@ -793,7 +793,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9115765,
+      "rating": 0.91050094,
       "ratingCount": 0,
       "created": "2026-12-18T03:18:09.178984Z",
       "updated": "2026-12-21T19:24:21.363438925Z",
@@ -820,7 +820,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9140443,
+      "rating": 0.9181572,
       "ratingCount": 0,
       "created": "2026-12-13T14:35:31.272352Z",
       "updated": "2026-12-21T15:53:32.879285Z",
