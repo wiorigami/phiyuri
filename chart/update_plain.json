@@ -1,6 +1,37 @@
 {
-  "count": 3435,
+  "count": 3436,
   "results": [
+    {
+      "id": 87012,
+      "name": "DiSANiMATE",
+      "level": "DESOLATION",
+      "difficulty": 18.800005,
+      "charter": "C · A",
+      "composer": "seatrus",
+      "illustrator": "-",
+      "description": "BPM:154-250\n难点主要中段和尾杀 有点难",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/2c7074c1-3653-47d9-a348-47dfda3a6100",
+      "preview": "https://phira.5wyxi.com/files/52f4ad57-a4a7-4b3f-89ec-5fd710b60c1c",
+      "file": "https://phira.5wyxi.com/files/5eeed43c-683b-4dd7-be87-a0fe56e1030e",
+      "uploader": 1873159,
+      "tags": [
+        "高难",
+        "键盘",
+        "5k",
+        "6k",
+        "plain"
+      ],
+      "rating": 0.7434371,
+      "ratingCount": 0,
+      "created": "2026-12-12T16:13:21.238578Z",
+      "updated": "2026-12-27T11:54:00.181121348Z",
+      "chartUpdated": "2026-12-12T16:13:21.238578Z",
+      "hidden": false
+    },
     {
       "id": 87724,
       "name": "Dear Eternity",
@@ -22,7 +53,7 @@
         "5K",
         "plain"
       ],
-      "rating": null,
+      "rating": 0.86983716,
       "ratingCount": 0,
       "created": "2026-12-19T19:21:30.504125Z",
       "updated": "2026-12-27T02:25:50.716771350Z",
@@ -54,7 +85,7 @@
         "katly随手鸭",
         "plain"
       ],
-      "rating": 0.80552316,
+      "rating": 0.8257282,
       "ratingCount": 0,
       "created": "2026-09-01T13:35:25.085694Z",
       "updated": "2026-12-26T10:49:40.329594161Z",
@@ -87,7 +118,7 @@
         "shader",
         "plain"
       ],
-      "rating": 0.7922038,
+      "rating": 0.832209,
       "ratingCount": 0,
       "created": "2026-12-20T11:49:26.060461Z",
       "updated": "2026-12-26T10:41:51.495235966Z",
@@ -116,7 +147,7 @@
         "双指",
         "plain"
       ],
-      "rating": 0.80552316,
+      "rating": 0.8423025,
       "ratingCount": 0,
       "created": "2026-12-25T10:33:15.104438Z",
       "updated": "2026-12-26T05:34:09.723210889Z",
@@ -146,7 +177,7 @@
         "技",
         "plain"
       ],
-      "rating": 0.7434371,
+      "rating": 0.8104455,
       "ratingCount": 0,
       "created": "2026-12-19T14:21:39.402958Z",
       "updated": "2026-12-25T06:29:27.158986643Z",
@@ -173,7 +204,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9325877,
+      "rating": 0.92953956,
       "ratingCount": 0,
       "created": "2026-12-22T11:31:42.582471Z",
       "updated": "2026-12-22T15:14:40.190275802Z",
@@ -200,7 +231,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8860489,
+      "rating": 0.88646245,
       "ratingCount": 0,
       "created": "2026-12-22T01:46:04.256704Z",
       "updated": "2026-12-22T01:52:03.506311147Z",
@@ -228,7 +259,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.85312253,
+      "rating": 0.8551413,
       "ratingCount": 0,
       "created": "2026-12-18T10:29:22.653029Z",
       "updated": "2026-12-20T15:59:31.353475579Z",
@@ -257,7 +288,7 @@
         "LN",
         "plain"
       ],
-      "rating": 0.7434371,
+      "rating": 0.76623267,
       "ratingCount": 0,
       "created": "2026-12-20T03:46:12.709024Z",
       "updated": "2026-12-20T07:05:12.269045172Z",
@@ -285,7 +316,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.8423025,
+      "rating": 0.856128,
       "ratingCount": 0,
       "created": "2026-12-20T03:53:00.954538Z",
       "updated": "2026-12-20T07:05:06.500991311Z",
@@ -312,7 +343,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8621461,
+      "rating": 0.86202157,
       "ratingCount": 147,
       "created": "2024-02-18T23:44:01.332073Z",
       "updated": "2026-12-19T12:52:33.483788699Z",
@@ -366,7 +397,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9367491,
+      "rating": 0.93833613,
       "ratingCount": 0,
       "created": "2026-11-25T15:47:39.998802Z",
       "updated": "2026-12-17T16:16:36.038520358Z",
@@ -396,7 +427,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.92938703,
+      "rating": 0.9283386,
       "ratingCount": 0,
       "created": "2026-12-12T11:53:39.554828Z",
       "updated": "2026-12-17T16:16:18.543446960Z",
@@ -425,7 +456,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.88575417,
+      "rating": 0.89433545,
       "ratingCount": 0,
       "created": "2026-08-20T14:39:44.773898Z",
       "updated": "2026-12-17T13:50:03.843696444Z",
@@ -453,7 +484,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.9000134,
+      "rating": 0.894362,
       "ratingCount": 0,
       "created": "2026-12-12T08:01:42.372065Z",
       "updated": "2026-12-17T05:30:27.898198048Z",
@@ -508,7 +539,7 @@
         "",
         "plain"
       ],
-      "rating": 0.9191711,
+      "rating": 0.9287016,
       "ratingCount": 0,
       "created": "2026-12-03T03:48:16.114259Z",
       "updated": "2026-12-13T09:35:39.232374782Z",
@@ -599,7 +630,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.92031527,
+      "rating": 0.9201281,
       "ratingCount": 0,
       "created": "2026-12-10T06:27:42.980113Z",
       "updated": "2026-12-12T13:54:27.887070793Z",
@@ -630,7 +661,7 @@
         "合作谱",
         "plain"
       ],
-      "rating": 0.8257282,
+      "rating": 0.8423025,
       "ratingCount": 0,
       "created": "2026-06-29T09:26:58.215158Z",
       "updated": "2026-12-12T09:20:15.382259851Z",
@@ -657,7 +688,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9081073,
+      "rating": 0.91019875,
       "ratingCount": 0,
       "created": "2026-11-01T08:01:02.226796Z",
       "updated": "2026-12-11T16:46:26.395040010Z",
@@ -801,7 +832,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.88796085,
+      "rating": 0.88808495,
       "ratingCount": 56,
       "created": "2026-12-07T09:22:59.197787Z",
       "updated": "2026-12-07T14:14:52.287069Z",
@@ -828,38 +859,11 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9034217,
+      "rating": 0.9048282,
       "ratingCount": 55,
       "created": "2026-12-05T13:43:22.678229Z",
       "updated": "2026-12-05T16:11:09.873723Z",
       "chartUpdated": "2026-12-05T13:43:22.678229Z",
-      "hidden": false
-    },
-    {
-      "id": 15698,
-      "name": "有兽焉主题曲",
-      "level": "4K",
-      "difficulty": 30.0,
-      "charter": "喜食天禄",
-      "composer": "洛天依",
-      "illustrator": "",
-      "description": "b站@喜食天禄",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/96fd250a-5cf2-4fff-8e1c-020845072bb4",
-      "preview": "https://phira.5wyxi.com/files/bbc3236f-5fc2-4a0b-97d3-ee476f83b978",
-      "file": "https://phira.5wyxi.com/files/417fddb7-c31d-4fee-940a-5bf1c1c5db00",
-      "uploader": 4797,
-      "tags": [
-        "plain"
-      ],
-      "rating": 0.92528427,
-      "ratingCount": 128,
-      "created": "2024-02-15T01:19:41.719670Z",
-      "updated": "2026-12-04T04:15:47.637103Z",
-      "chartUpdated": "2024-02-15T01:19:41.719670Z",
       "hidden": false
     }
   ]
