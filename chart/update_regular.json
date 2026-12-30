@@ -2,6 +2,91 @@
   "count": 9856,
   "results": [
     {
+      "id": 87462,
+      "name": "ゆるして猫!! ♥ 棉花あめ",
+      "level": "IN Lv.14",
+      "difficulty": 14.0,
+      "charter": "Kamoi",
+      "composer": "iyan D1KE",
+      "illustrator": "",
+      "description": "本人上传\n请支持@B站 kamoioff\n祝鸽猫生日快乐呀！",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/bd05636a-bad1-4285-9e02-15810a1b0dc6",
+      "preview": "https://phira.5wyxi.com/files/ea1234a1-9e00-4f22-a3ee-2c5345bf4da7",
+      "file": "https://phira.5wyxi.com/files/14e18916-f1d6-4e05-bc9e-c50b017f6bbd",
+      "uploader": 165742,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.8734974,
+      "ratingCount": 0,
+      "created": "2026-12-18T09:06:26.399705Z",
+      "updated": "2026-12-29T15:12:56.474187286Z",
+      "chartUpdated": "2026-12-18T09:06:26.399705Z",
+      "hidden": false
+    },
+    {
+      "id": 88520,
+      "name": "ZENITHALIZE(alternative guitar solo ver.)",
+      "level": "Re:AT⁸ Lv.18",
+      "difficulty": 18.0,
+      "charter": "BIG Liuna",
+      "composer": "void feat. Gt.Eba",
+      "illustrator": "JoNa1er",
+      "description": "本人上传，成人作\n@巧奈尔JoNa1er#2174320（曲绘制作）\n",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/417ec344-7223-427c-b12d-93198a329747",
+      "preview": "https://phira.5wyxi.com/files/a6b7cfec-4563-44e8-87a1-e11463ff28ee",
+      "file": "https://phira.5wyxi.com/files/8d77615b-c6aa-4fa0-87ef-cd0ce85ea7de",
+      "uploader": 4293451,
+      "tags": [
+        "高难",
+        "Jack",
+        "4k",
+        "键盘",
+        "regular"
+      ],
+      "rating": 0.90034795,
+      "ratingCount": 0,
+      "created": "2026-12-28T17:37:15.961935Z",
+      "updated": "2026-12-29T10:22:51.639563627Z",
+      "chartUpdated": "2026-12-28T17:37:15.961935Z",
+      "hidden": false
+    },
+    {
+      "id": 88526,
+      "name": "好想玩原神",
+      "level": "AT  Lv.16",
+      "difficulty": 16.700003,
+      "charter": "好想玩屁啦",
+      "composer": "ApateSosiick/落烨/78Records",
+      "illustrator": "78Records (Chole modified)",
+      "description": "神曲，我懂得欣赏。\n\r\nneta了一些谱和歌曲里面采样的梗，不知道能不能看出来。\r\n\n紧急修复了谱面的bug!现在应该不会出现重叠键了！应该\r\n球球申核了，曲绘码成这样就让我过吧，我太想要流量了(taffy端着碗哭.gif)",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/4123291d-b03b-47d3-b7b8-20c9483f4165",
+      "preview": "https://phira.5wyxi.com/files/59009e40-ebc5-46cb-b8f6-58c691809bb5",
+      "file": "https://phira.5wyxi.com/files/48d1e8ac-d361-4edc-ad6f-2c9b02414ba7",
+      "uploader": 4489740,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.925041,
+      "ratingCount": 0,
+      "created": "2026-12-29T03:53:03.713630Z",
+      "updated": "2026-12-29T09:42:31.730313478Z",
+      "chartUpdated": "2026-12-29T03:53:03.713630Z",
+      "hidden": false
+    },
+    {
       "id": 88092,
       "name": "Pop (Holiday Ver.)",
       "level": "SP  Lv.14",
@@ -24,10 +109,10 @@
         "Christmas",
         "regular"
       ],
-      "rating": 0.88215774,
-      "ratingCount": 0,
+      "rating": 0.9299552,
+      "ratingCount": 23,
       "created": "2026-12-24T15:39:46.931794Z",
-      "updated": "2026-12-29T02:07:23.718271230Z",
+      "updated": "2026-12-29T02:07:23.718271Z",
       "chartUpdated": "2026-12-24T15:39:46.931794Z",
       "hidden": false
     },
@@ -51,10 +136,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.76758695,
-      "ratingCount": 0,
+      "rating": 0.798803,
+      "ratingCount": 2,
       "created": "2026-12-27T15:54:41.691502Z",
-      "updated": "2026-12-28T15:13:47.655117562Z",
+      "updated": "2026-12-28T15:13:47.655117Z",
       "chartUpdated": "2026-12-27T15:54:41.691502Z",
       "hidden": false
     },
@@ -78,10 +163,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8694423,
-      "ratingCount": 0,
+      "rating": 0.88113254,
+      "ratingCount": 23,
       "created": "2026-10-31T16:00:21.325281Z",
-      "updated": "2026-12-28T14:32:17.211804792Z",
+      "updated": "2026-12-28T14:32:17.211804Z",
       "chartUpdated": "2026-10-31T16:00:21.325281Z",
       "hidden": false
     },
@@ -105,10 +190,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.81233406,
-      "ratingCount": 0,
+      "rating": 0.8652252,
+      "ratingCount": 9,
       "created": "2026-11-05T13:06:02.851614Z",
-      "updated": "2026-12-28T14:32:01.473274579Z",
+      "updated": "2026-12-28T14:32:01.473274Z",
       "chartUpdated": "2026-11-05T13:06:02.851614Z",
       "hidden": false
     },
@@ -132,10 +217,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7936516,
-      "ratingCount": 0,
+      "rating": 0.77034646,
+      "ratingCount": 10,
       "created": "2026-12-19T15:03:16.756754Z",
-      "updated": "2026-12-28T14:31:43.377999625Z",
+      "updated": "2026-12-28T14:31:43.377999Z",
       "chartUpdated": "2026-12-19T15:03:16.756754Z",
       "hidden": false
     },
@@ -159,10 +244,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89418733,
-      "ratingCount": 0,
+      "rating": 0.8878946,
+      "ratingCount": 21,
       "created": "2026-12-19T19:09:55.056561Z",
-      "updated": "2026-12-28T14:30:56.513884001Z",
+      "updated": "2026-12-28T14:30:56.513884Z",
       "chartUpdated": "2026-12-19T19:09:55.056561Z",
       "hidden": false
     },
@@ -186,10 +271,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7922038,
-      "ratingCount": 0,
+      "rating": 0.7640645,
+      "ratingCount": 6,
       "created": "2026-12-21T11:06:04.601826Z",
-      "updated": "2026-12-28T14:30:30.999208591Z",
+      "updated": "2026-12-28T14:30:30.999208Z",
       "chartUpdated": "2026-12-21T11:06:04.601826Z",
       "hidden": false
     },
@@ -213,10 +298,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8989113,
-      "ratingCount": 0,
+      "rating": 0.90669465,
+      "ratingCount": 29,
       "created": "2026-12-26T01:00:22.087507Z",
-      "updated": "2026-12-28T13:55:51.247034089Z",
+      "updated": "2026-12-28T13:55:51.247034Z",
       "chartUpdated": "2026-12-26T01:00:22.087507Z",
       "hidden": false
     },
@@ -240,10 +325,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8972921,
-      "ratingCount": 0,
+      "rating": 0.9084189,
+      "ratingCount": 18,
       "created": "2026-12-28T12:30:01.837801Z",
-      "updated": "2026-12-28T12:52:52.319944512Z",
+      "updated": "2026-12-28T12:52:52.319944Z",
       "chartUpdated": "2026-12-28T12:30:01.837801Z",
       "hidden": false
     },
@@ -267,10 +352,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8555853,
-      "ratingCount": 0,
+      "rating": 0.8760765,
+      "ratingCount": 20,
       "created": "2026-12-28T09:47:51.262339Z",
-      "updated": "2026-12-28T12:51:56.391320341Z",
+      "updated": "2026-12-28T12:51:56.391320Z",
       "chartUpdated": "2026-12-28T09:47:51.262339Z",
       "hidden": false
     },
@@ -295,10 +380,10 @@
         "Opentaiko",
         "regular"
       ],
-      "rating": 0.9150418,
-      "ratingCount": 0,
+      "rating": 0.91760576,
+      "ratingCount": 48,
       "created": "2026-12-27T13:33:03.442690Z",
-      "updated": "2026-12-27T13:34:22.764351576Z",
+      "updated": "2026-12-27T13:34:22.764351Z",
       "chartUpdated": "2026-12-27T13:33:03.442690Z",
       "hidden": false
     },
@@ -322,10 +407,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90702665,
-      "ratingCount": 0,
+      "rating": 0.9068425,
+      "ratingCount": 150,
       "created": "2026-12-26T16:16:23.046129Z",
-      "updated": "2026-12-27T03:51:44.308041792Z",
+      "updated": "2026-12-27T03:51:44.308041Z",
       "chartUpdated": "2026-12-26T16:16:23.046129Z",
       "hidden": false
     },
@@ -349,10 +434,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8680269,
-      "ratingCount": 0,
+      "rating": 0.8716881,
+      "ratingCount": 103,
       "created": "2026-12-26T16:14:23.205026Z",
-      "updated": "2026-12-27T03:51:34.852748338Z",
+      "updated": "2026-12-27T03:51:34.852748Z",
       "chartUpdated": "2026-12-26T16:14:23.205026Z",
       "hidden": false
     },
@@ -376,10 +461,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92003787,
-      "ratingCount": 595,
+      "rating": 0.92047554,
+      "ratingCount": 2289,
       "created": "2026-12-26T11:49:54.610757Z",
-      "updated": "2026-12-27T02:17:37.064570319Z",
+      "updated": "2026-12-27T02:17:37.064570Z",
       "chartUpdated": "2026-12-26T11:49:54.610757Z",
       "hidden": false
     },
@@ -403,10 +488,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9060336,
-      "ratingCount": 506,
+      "rating": 0.90717614,
+      "ratingCount": 1468,
       "created": "2026-12-26T11:41:18.218421Z",
-      "updated": "2026-12-27T02:16:38.964498164Z",
+      "updated": "2026-12-27T02:16:38.964498Z",
       "chartUpdated": "2026-12-26T11:41:18.218421Z",
       "hidden": false
     },
@@ -437,10 +522,10 @@
         "猎奇",
         "regular"
       ],
-      "rating": 0.83308136,
-      "ratingCount": 0,
+      "rating": 0.834098,
+      "ratingCount": 25,
       "created": "2026-12-26T16:16:26.241468Z",
-      "updated": "2026-12-26T17:30:27.915360500Z",
+      "updated": "2026-12-26T17:30:27.915360Z",
       "chartUpdated": "2026-12-26T16:16:26.241468Z",
       "hidden": false
     },
@@ -464,11 +549,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89672863,
-      "ratingCount": 236,
+      "rating": 0.89742994,
+      "ratingCount": 301,
       "created": "2026-09-21T11:39:26.361189Z",
-      "updated": "2026-12-26T03:40:40.844501341Z",
-      "chartUpdated": "2026-12-26T03:40:40.844501341Z",
+      "updated": "2026-12-26T03:40:40.844501Z",
+      "chartUpdated": "2026-12-26T03:40:40.844501Z",
       "hidden": false
     },
     {
@@ -491,10 +576,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92274356,
-      "ratingCount": 0,
+      "rating": 0.9238023,
+      "ratingCount": 97,
       "created": "2026-12-19T11:31:10.684109Z",
-      "updated": "2026-12-26T03:33:10.723114846Z",
+      "updated": "2026-12-26T03:33:10.723114Z",
       "chartUpdated": "2026-12-19T11:31:10.684109Z",
       "hidden": false
     },
@@ -518,10 +603,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9394048,
-      "ratingCount": 0,
+      "rating": 0.936979,
+      "ratingCount": 167,
       "created": "2026-12-25T14:59:55.844594Z",
-      "updated": "2026-12-25T16:15:41.538206179Z",
+      "updated": "2026-12-25T16:15:41.538206Z",
       "chartUpdated": "2026-12-25T14:59:55.844594Z",
       "hidden": false
     },
@@ -545,10 +630,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93237966,
-      "ratingCount": 0,
+      "rating": 0.9319324,
+      "ratingCount": 406,
       "created": "2026-12-08T06:49:15.387392Z",
-      "updated": "2026-12-25T05:04:21.337284157Z",
+      "updated": "2026-12-25T05:04:21.337284Z",
       "chartUpdated": "2026-12-08T06:49:15.387392Z",
       "hidden": false
     },
@@ -572,8 +657,8 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89425874,
-      "ratingCount": 102,
+      "rating": 0.89546233,
+      "ratingCount": 311,
       "created": "2026-12-21T20:29:21.252552Z",
       "updated": "2026-12-25T03:18:14.794091Z",
       "chartUpdated": "2026-12-21T20:29:21.252552Z",
@@ -599,8 +684,8 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9176041,
-      "ratingCount": 85,
+      "rating": 0.91875964,
+      "ratingCount": 120,
       "created": "2026-11-15T02:04:32.952209Z",
       "updated": "2026-12-24T15:12:54.284675Z",
       "chartUpdated": "2026-11-15T02:04:32.952209Z",
@@ -626,10 +711,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.93207824,
-      "ratingCount": 0,
+      "rating": 0.9303929,
+      "ratingCount": 341,
       "created": "2026-12-18T14:34:09.036027Z",
-      "updated": "2026-12-24T15:12:04.966031922Z",
+      "updated": "2026-12-24T15:12:04.966031Z",
       "chartUpdated": "2026-12-18T14:34:09.036027Z",
       "hidden": false
     },
@@ -654,8 +739,8 @@
         "kyiku",
         "regular"
       ],
-      "rating": 0.9337398,
-      "ratingCount": 52,
+      "rating": 0.93184733,
+      "ratingCount": 200,
       "created": "2026-12-24T11:59:47.994472Z",
       "updated": "2026-12-24T15:11:19.197047Z",
       "chartUpdated": "2026-12-24T11:59:47.994472Z",
@@ -684,8 +769,8 @@
         "学园偶像大师",
         "regular"
       ],
-      "rating": 0.91737276,
-      "ratingCount": 132,
+      "rating": 0.9187718,
+      "ratingCount": 226,
       "created": "2026-12-24T05:00:31.338135Z",
       "updated": "2026-12-24T06:23:54.940296Z",
       "chartUpdated": "2026-12-24T05:00:31.338135Z",
@@ -711,10 +796,10 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.85050154,
-      "ratingCount": 0,
+      "rating": 0.8513189,
+      "ratingCount": 99,
       "created": "2026-12-23T13:09:38.917881Z",
-      "updated": "2026-12-24T06:23:34.417799259Z",
+      "updated": "2026-12-24T06:23:34.417799Z",
       "chartUpdated": "2026-12-23T13:09:38.917881Z",
       "hidden": false
     },
@@ -738,94 +823,11 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88273376,
-      "ratingCount": 0,
+      "rating": 0.88489956,
+      "ratingCount": 127,
       "created": "2026-12-23T03:18:46.453459Z",
-      "updated": "2026-12-24T06:00:52.094658914Z",
+      "updated": "2026-12-24T06:00:52.094658Z",
       "chartUpdated": "2026-12-23T03:18:46.453459Z",
-      "hidden": false
-    },
-    {
-      "id": 85841,
-      "name": "STARGAZERS",
-      "level": "AT Lv.18",
-      "difficulty": 18.0,
-      "charter": "Astellar / Tyarnl_679",
-      "composer": "proxime()",
-      "illustrator": "57_dayo",
-      "description": "YYW Team 三周年供谱\n眺望明日的星空，愿我们一起前行\n\n曲目来源：vivid/stasis\n原游戏 Steam 链接：\nhttps://store.steampowered.com/app/2093940/\n本谱面为非官方同人创作。",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/61616fd7-741d-4a8d-92a9-6589e7b6afc3",
-      "preview": "https://phira.5wyxi.com/files/aac6d12c-d574-4e82-8e8b-cfd893cb42f6",
-      "file": "https://phira.5wyxi.com/files/50f7236b-79a7-44f5-be5e-5e35b610ba38",
-      "uploader": 4035649,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.5703688,
-      "ratingCount": 55,
-      "created": "2026-12-01T05:04:13.189865Z",
-      "updated": "2026-12-24T03:34:46.300201Z",
-      "chartUpdated": "2026-12-01T05:04:13.189865Z",
-      "hidden": false
-    },
-    {
-      "id": 87862,
-      "name": "Risanautr",
-      "level": "AT Lv.18?",
-      "difficulty": 18.0,
-      "charter": "RinFall (decorated by xixu&STORM)",
-      "composer": "CS4W",
-      "illustrator": "秋源时雨&异界SAMA",
-      "description": "感谢@Necrologist#977148 (表演师)和@SL⑥-RinFall#558 (配置师)的合作与帮助！\n本谱面作为第四届圣杯战争比赛表演赛圈谱面登场，难度极大，正式赛中需各位选手在phira侧达到某一成就后才可供选取！\n比赛群1125367727，比赛采用rks分组形式，确保每个实力段的人都有机会冲刺圣杯奖励！欢迎各位大蛇前来支持！\n另外附注个人手刹悬赏：凭借手刹证明可以找我(无水之溪旭)个人领取48.7r奖励！(不过真的有人类能做到这个吗OAO)",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/32e50254-3ac7-4078-b555-17749a3ee194",
-      "preview": "https://phira.5wyxi.com/files/e63494f7-e62b-4dd8-adbd-d0bd8d2f88f9",
-      "file": "https://phira.5wyxi.com/files/c424ff98-b4f6-4255-9b9e-6e00d37870a8",
-      "uploader": 4656927,
-      "tags": [
-        "多指",
-        "高难",
-        "regular"
-      ],
-      "rating": 0.9505059,
-      "ratingCount": 24,
-      "created": "2026-12-21T06:14:03.194530Z",
-      "updated": "2026-12-24T02:53:09.191182304Z",
-      "chartUpdated": "2026-12-24T02:53:09.191182304Z",
-      "hidden": false
-    },
-    {
-      "id": 87837,
-      "name": "Ars",
-      "level": "IN  Lv.16",
-      "difficulty": 16.300001,
-      "charter": "SHS",
-      "composer": "Link\"0＆MoAE:.＆Connexio＆RYOQUCHA",
-      "illustrator": "ARTIFACTS:ASCENSIØN",
-      "description": "本人上传，B站&视频号&抖音 ICE不吃艾斯",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/ba967c99-a68a-4190-b729-46f9cadc7367",
-      "preview": "https://phira.5wyxi.com/files/ba103821-729c-40af-9d62-4551947559e4",
-      "file": "https://phira.5wyxi.com/files/aa8558a1-085f-4c2b-873c-b02d258adb0a",
-      "uploader": 1487585,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.9452221,
-      "ratingCount": 0,
-      "created": "2026-12-20T14:29:47.074509Z",
-      "updated": "2026-12-23T12:39:09.851701593Z",
-      "chartUpdated": "2026-12-20T14:29:47.074509Z",
       "hidden": false
     }
   ]
