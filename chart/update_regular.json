@@ -2,6 +2,60 @@
   "count": 9856,
   "results": [
     {
+      "id": 88601,
+      "name": "See You Move",
+      "level": "AT  Lv.17+",
+      "difficulty": 17.900002,
+      "charter": "人帅青葉大",
+      "composer": "Lusumi",
+      "illustrator": "Eternity Between",
+      "description": "擅自使用了#38655的曲绘，若涉及版权问题请立刻联系我更换\r\n依旧是学习借鉴抄袭neta致敬了一些谱面，本人上传，希望各位喜欢",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/66a492d5-79f9-4fb8-bc5c-57c55832d497",
+      "preview": "https://phira.5wyxi.com/files/1c4d03cf-565c-4352-80e7-d7026f72ad1f",
+      "file": "https://phira.5wyxi.com/files/f347f632-4241-4280-816a-ac7400e0b89d",
+      "uploader": 4489740,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.7702763,
+      "ratingCount": 0,
+      "created": "2026-12-30T11:31:20.078446Z",
+      "updated": "2026-12-31T04:25:18.308635486Z",
+      "chartUpdated": "2026-12-30T11:31:20.078446Z",
+      "hidden": false
+    },
+    {
+      "id": 88281,
+      "name": "Memory of Dystopia",
+      "level": "IN Lv.15",
+      "difficulty": 15.0,
+      "charter": "XLucky feat. NullTopia & Silvely",
+      "composer": "ARForest",
+      "illustrator": "",
+      "description": "@Xl-Xlucky#2949399(参与了部分段落)\n@SilvElyMO苍沫#572101(参与了部分段落)\n\nhttps://b23.tv/eNkjKmI",
+      "ranked": false,
+      "reviewed": false,
+      "stable": false,
+      "stableRequest": true,
+      "illustration": "https://phira.5wyxi.com/files/85158fab-6274-411f-8bdc-d9add9e96908",
+      "preview": "https://phira.5wyxi.com/files/bc1bd4d1-902a-4854-aede-c5dbc703f476",
+      "file": "https://phira.5wyxi.com/files/6f805924-159f-4a3e-bb43-23ea5f93a5a7",
+      "uploader": 3746716,
+      "tags": [
+        "regular"
+      ],
+      "rating": 0.8518499,
+      "ratingCount": 3,
+      "created": "2026-12-26T13:30:09.599068Z",
+      "updated": "2026-12-30T11:38:48.620504Z",
+      "chartUpdated": "2026-12-26T13:30:09.599068Z",
+      "hidden": false
+    },
+    {
       "id": 87462,
       "name": "ゆるして猫!! ♥ 棉花あめ",
       "level": "IN Lv.14",
@@ -21,7 +75,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8734974,
+      "rating": 0.92966634,
       "ratingCount": 0,
       "created": "2026-12-18T09:06:26.399705Z",
       "updated": "2026-12-29T15:12:56.474187286Z",
@@ -52,7 +106,7 @@
         "键盘",
         "regular"
       ],
-      "rating": 0.90034795,
+      "rating": 0.9140539,
       "ratingCount": 0,
       "created": "2026-12-28T17:37:15.961935Z",
       "updated": "2026-12-29T10:22:51.639563627Z",
@@ -79,7 +133,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.925041,
+      "rating": 0.9183152,
       "ratingCount": 0,
       "created": "2026-12-29T03:53:03.713630Z",
       "updated": "2026-12-29T09:42:31.730313478Z",
@@ -109,7 +163,7 @@
         "Christmas",
         "regular"
       ],
-      "rating": 0.9299552,
+      "rating": 0.9366297,
       "ratingCount": 23,
       "created": "2026-12-24T15:39:46.931794Z",
       "updated": "2026-12-29T02:07:23.718271Z",
@@ -136,7 +190,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.798803,
+      "rating": 0.8701231,
       "ratingCount": 2,
       "created": "2026-12-27T15:54:41.691502Z",
       "updated": "2026-12-28T15:13:47.655117Z",
@@ -163,7 +217,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.88113254,
+      "rating": 0.8962164,
       "ratingCount": 23,
       "created": "2026-10-31T16:00:21.325281Z",
       "updated": "2026-12-28T14:32:17.211804Z",
@@ -190,7 +244,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8652252,
+      "rating": 0.8931451,
       "ratingCount": 9,
       "created": "2026-11-05T13:06:02.851614Z",
       "updated": "2026-12-28T14:32:01.473274Z",
@@ -217,7 +271,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.77034646,
+      "rating": 0.79324347,
       "ratingCount": 10,
       "created": "2026-12-19T15:03:16.756754Z",
       "updated": "2026-12-28T14:31:43.377999Z",
@@ -244,7 +298,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8878946,
+      "rating": 0.90119725,
       "ratingCount": 21,
       "created": "2026-12-19T19:09:55.056561Z",
       "updated": "2026-12-28T14:30:56.513884Z",
@@ -271,7 +325,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.7640645,
+      "rating": 0.822836,
       "ratingCount": 6,
       "created": "2026-12-21T11:06:04.601826Z",
       "updated": "2026-12-28T14:30:30.999208Z",
@@ -298,7 +352,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90669465,
+      "rating": 0.90762895,
       "ratingCount": 29,
       "created": "2026-12-26T01:00:22.087507Z",
       "updated": "2026-12-28T13:55:51.247034Z",
@@ -325,7 +379,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9084189,
+      "rating": 0.9157686,
       "ratingCount": 18,
       "created": "2026-12-28T12:30:01.837801Z",
       "updated": "2026-12-28T12:52:52.319944Z",
@@ -352,7 +406,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8760765,
+      "rating": 0.8886451,
       "ratingCount": 20,
       "created": "2026-12-28T09:47:51.262339Z",
       "updated": "2026-12-28T12:51:56.391320Z",
@@ -380,7 +434,7 @@
         "Opentaiko",
         "regular"
       ],
-      "rating": 0.91760576,
+      "rating": 0.9163976,
       "ratingCount": 48,
       "created": "2026-12-27T13:33:03.442690Z",
       "updated": "2026-12-27T13:34:22.764351Z",
@@ -407,7 +461,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9068425,
+      "rating": 0.90634847,
       "ratingCount": 150,
       "created": "2026-12-26T16:16:23.046129Z",
       "updated": "2026-12-27T03:51:44.308041Z",
@@ -434,7 +488,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.8716881,
+      "rating": 0.8416125,
       "ratingCount": 103,
       "created": "2026-12-26T16:14:23.205026Z",
       "updated": "2026-12-27T03:51:34.852748Z",
@@ -461,7 +515,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.92047554,
+      "rating": 0.91958827,
       "ratingCount": 2289,
       "created": "2026-12-26T11:49:54.610757Z",
       "updated": "2026-12-27T02:17:37.064570Z",
@@ -488,7 +542,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.90717614,
+      "rating": 0.9068476,
       "ratingCount": 1468,
       "created": "2026-12-26T11:41:18.218421Z",
       "updated": "2026-12-27T02:16:38.964498Z",
@@ -522,7 +576,7 @@
         "猎奇",
         "regular"
       ],
-      "rating": 0.834098,
+      "rating": 0.82568175,
       "ratingCount": 25,
       "created": "2026-12-26T16:16:26.241468Z",
       "updated": "2026-12-26T17:30:27.915360Z",
@@ -549,7 +603,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89742994,
+      "rating": 0.8966652,
       "ratingCount": 301,
       "created": "2026-09-21T11:39:26.361189Z",
       "updated": "2026-12-26T03:40:40.844501Z",
@@ -576,7 +630,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9238023,
+      "rating": 0.92785454,
       "ratingCount": 97,
       "created": "2026-12-19T11:31:10.684109Z",
       "updated": "2026-12-26T03:33:10.723114Z",
@@ -603,7 +657,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.936979,
+      "rating": 0.9341562,
       "ratingCount": 167,
       "created": "2026-12-25T14:59:55.844594Z",
       "updated": "2026-12-25T16:15:41.538206Z",
@@ -630,7 +684,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9319324,
+      "rating": 0.932863,
       "ratingCount": 406,
       "created": "2026-12-08T06:49:15.387392Z",
       "updated": "2026-12-25T05:04:21.337284Z",
@@ -657,7 +711,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.89546233,
+      "rating": 0.896166,
       "ratingCount": 311,
       "created": "2026-12-21T20:29:21.252552Z",
       "updated": "2026-12-25T03:18:14.794091Z",
@@ -684,7 +738,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.91875964,
+      "rating": 0.92232805,
       "ratingCount": 120,
       "created": "2026-11-15T02:04:32.952209Z",
       "updated": "2026-12-24T15:12:54.284675Z",
@@ -711,7 +765,7 @@
       "tags": [
         "regular"
       ],
-      "rating": 0.9303929,
+      "rating": 0.929331,
       "ratingCount": 341,
       "created": "2026-12-18T14:34:09.036027Z",
       "updated": "2026-12-24T15:12:04.966031Z",
@@ -739,7 +793,7 @@
         "kyiku",
         "regular"
       ],
-      "rating": 0.93184733,
+      "rating": 0.92815477,
       "ratingCount": 200,
       "created": "2026-12-24T11:59:47.994472Z",
       "updated": "2026-12-24T15:11:19.197047Z",
@@ -769,65 +823,11 @@
         "学园偶像大师",
         "regular"
       ],
-      "rating": 0.9187718,
+      "rating": 0.914094,
       "ratingCount": 226,
       "created": "2026-12-24T05:00:31.338135Z",
       "updated": "2026-12-24T06:23:54.940296Z",
       "chartUpdated": "2026-12-24T05:00:31.338135Z",
-      "hidden": false
-    },
-    {
-      "id": 88017,
-      "name": "Tales of Misery",
-      "level": "IN Lv.16",
-      "difficulty": 16.700003,
-      "charter": "Zestsauce",
-      "composer": "ryhki",
-      "illustrator": "豆乳",
-      "description": "高底力需求16上位谱\nB站关注Zestsauce谢谢喵",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/f134f7e5-ac6c-4b3d-93ee-7c60db86ab54",
-      "preview": "https://phira.5wyxi.com/files/648e059a-c030-43f0-a374-fd47bce0bb07",
-      "file": "https://phira.5wyxi.com/files/4518bb5c-2336-403e-9e69-24b755949ac6",
-      "uploader": 91797,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.8513189,
-      "ratingCount": 99,
-      "created": "2026-12-23T13:09:38.917881Z",
-      "updated": "2026-12-24T06:23:34.417799Z",
-      "chartUpdated": "2026-12-23T13:09:38.917881Z",
-      "hidden": false
-    },
-    {
-      "id": 87982,
-      "name": "GOODWORLD",
-      "level": "IN Lv.15",
-      "difficulty": 15.0,
-      "charter": "ownenr",
-      "composer": "EBIMAYO",
-      "illustrator": "EBIMAYO",
-      "description": "谱师:ownenr（AFOUG）\n可能有还原BGA的成分？\n（你怎么每次写谱都要还原BGA :)",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/04a1094a-3208-4dee-a2a6-2d05596e7ae2",
-      "preview": "https://phira.5wyxi.com/files/6ede2f39-7e49-4d18-bc22-95663223ff24",
-      "file": "https://phira.5wyxi.com/files/29e20ece-84a0-4789-a26d-1f170ee8e245",
-      "uploader": 1363988,
-      "tags": [
-        "regular"
-      ],
-      "rating": 0.88489956,
-      "ratingCount": 127,
-      "created": "2026-12-23T03:18:46.453459Z",
-      "updated": "2026-12-24T06:00:52.094658Z",
-      "chartUpdated": "2026-12-23T03:18:46.453459Z",
       "hidden": false
     }
   ]
