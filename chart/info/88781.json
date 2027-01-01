@@ -1,0 +1,27 @@
+{
+  "chartUpdated": "2027-01-01T04:53:03.507612Z",
+  "charter": "121",
+  "composer": "星街すいせい",
+  "created": "2027-01-01T04:53:03.507612Z",
+  "description": null,
+  "difficulty": 14.7,
+  "file": "https://phira.5wyxi.com/files/4584297f-f5d2-48e4-bf6b-f4c4565b3562",
+  "hidden": false,
+  "id": 88781,
+  "illustration": "https://phira.5wyxi.com/files/8442f9db-542b-41b7-a7f3-fbfe52e4dd1c",
+  "illustrator": "uk",
+  "level": "IN",
+  "name": "ビビデバ",
+  "preview": "https://phira.5wyxi.com/files/03da6348-b5f0-4675-868d-5ca8d29334b8",
+  "ranked": false,
+  "rating": 0.7803841,
+  "ratingCount": 2,
+  "reviewed": false,
+  "stable": false,
+  "stableRequest": true,
+  "tags": [
+    "regular"
+  ],
+  "updated": "2027-01-01T04:58:51.280666Z",
+  "uploader": 12497
+}
