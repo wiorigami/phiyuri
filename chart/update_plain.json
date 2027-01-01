@@ -1,6 +1,33 @@
 {
-  "count": 3437,
+  "count": 3435,
   "results": [
+    {
+      "id": 88682,
+      "name": "涙色の狂愛",
+      "level": "AT Lv.17",
+      "difficulty": 17.700003,
+      "charter": "娄华风流_",
+      "composer": "FLAVOREALM!味之领域/LeoMusic-Effect/Colorpen/Taiyang",
+      "illustrator": "Convert by MVP",
+      "description": "元旦兼生贺谱 各位游玩愉快",
+      "ranked": false,
+      "reviewed": true,
+      "stable": false,
+      "stableRequest": false,
+      "illustration": "https://phira.5wyxi.com/files/87e01758-94a0-4ebf-b75a-73372d4a19e9",
+      "preview": "https://phira.5wyxi.com/files/96e0a72d-3595-4d3c-b781-77270b86b8a8",
+      "file": "https://phira.5wyxi.com/files/d40db03e-9ccf-4ab2-b54e-61b249b0833e",
+      "uploader": 21891,
+      "tags": [
+        "plain"
+      ],
+      "rating": 0.8257282,
+      "ratingCount": 0,
+      "created": "2026-12-31T11:57:18.504599Z",
+      "updated": "2026-12-31T15:09:14.046463531Z",
+      "chartUpdated": "2026-12-31T11:57:18.504599Z",
+      "hidden": false
+    },
     {
       "id": 84870,
       "name": "Heavenly Calling",
@@ -22,7 +49,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.8687294,
+      "rating": 0.8946747,
       "ratingCount": 0,
       "created": "2026-11-22T09:38:56.270994Z",
       "updated": "2026-12-30T01:26:20.133315058Z",
@@ -53,7 +80,7 @@
         "6k",
         "plain"
       ],
-      "rating": 0.8504025,
+      "rating": 0.88371223,
       "ratingCount": 4,
       "created": "2026-12-12T16:13:21.238578Z",
       "updated": "2026-12-27T11:54:00.181121Z",
@@ -81,7 +108,7 @@
         "5K",
         "plain"
       ],
-      "rating": 0.88077885,
+      "rating": 0.87400025,
       "ratingCount": 14,
       "created": "2026-12-19T19:21:30.504125Z",
       "updated": "2026-12-27T02:25:50.716771Z",
@@ -175,7 +202,7 @@
         "双指",
         "plain"
       ],
-      "rating": 0.856128,
+      "rating": 0.86439836,
       "ratingCount": 5,
       "created": "2026-12-25T10:33:15.104438Z",
       "updated": "2026-12-26T05:34:09.723210Z",
@@ -232,7 +259,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.92828244,
+      "rating": 0.9307887,
       "ratingCount": 91,
       "created": "2026-12-22T11:31:42.582471Z",
       "updated": "2026-12-22T15:14:40.190275Z",
@@ -259,7 +286,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.89230406,
+      "rating": 0.89151776,
       "ratingCount": 165,
       "created": "2026-12-22T01:46:04.256704Z",
       "updated": "2026-12-22T01:52:03.506311Z",
@@ -287,7 +314,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.85644156,
+      "rating": 0.8608439,
       "ratingCount": 611,
       "created": "2026-12-18T10:29:22.653029Z",
       "updated": "2026-12-20T15:59:31.353475Z",
@@ -316,7 +343,7 @@
         "LN",
         "plain"
       ],
-      "rating": 0.76623267,
+      "rating": 0.74556524,
       "ratingCount": 5,
       "created": "2026-12-20T03:46:12.709024Z",
       "updated": "2026-12-20T07:05:12.269045Z",
@@ -344,7 +371,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.856128,
+      "rating": 0.8678234,
       "ratingCount": 6,
       "created": "2026-12-20T03:53:00.954538Z",
       "updated": "2026-12-20T07:05:06.500991Z",
@@ -371,7 +398,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.85882354,
+      "rating": 0.8596341,
       "ratingCount": 172,
       "created": "2024-02-18T23:44:01.332073Z",
       "updated": "2026-12-19T12:52:33.483788Z",
@@ -398,7 +425,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.95353407,
+      "rating": 0.94453657,
       "ratingCount": 43,
       "created": "2026-06-06T15:55:57.861368Z",
       "updated": "2026-12-19T07:36:28.551558Z",
@@ -425,7 +452,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.93669975,
+      "rating": 0.93539184,
       "ratingCount": 101,
       "created": "2026-11-25T15:47:39.998802Z",
       "updated": "2026-12-17T16:16:36.038520Z",
@@ -455,7 +482,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.93107325,
+      "rating": 0.93581104,
       "ratingCount": 66,
       "created": "2026-12-12T11:53:39.554828Z",
       "updated": "2026-12-17T16:16:18.543446Z",
@@ -484,7 +511,7 @@
         "4K",
         "plain"
       ],
-      "rating": 0.9017238,
+      "rating": 0.90610373,
       "ratingCount": 37,
       "created": "2026-08-20T14:39:44.773898Z",
       "updated": "2026-12-17T13:50:03.843696Z",
@@ -512,7 +539,7 @@
         "切",
         "plain"
       ],
-      "rating": 0.9051764,
+      "rating": 0.9077993,
       "ratingCount": 26,
       "created": "2026-12-12T08:01:42.372065Z",
       "updated": "2026-12-17T05:30:27.898198Z",
@@ -630,7 +657,7 @@
         "东雪莲",
         "plain"
       ],
-      "rating": 0.80744004,
+      "rating": 0.81449383,
       "ratingCount": 21,
       "created": "2026-11-29T10:08:47.968965Z",
       "updated": "2026-12-12T14:41:55.982373Z",
@@ -658,7 +685,7 @@
         "4k",
         "plain"
       ],
-      "rating": 0.92092,
+      "rating": 0.92073053,
       "ratingCount": 98,
       "created": "2026-12-10T06:27:42.980113Z",
       "updated": "2026-12-12T13:54:27.887070Z",
@@ -716,7 +743,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.9193807,
+      "rating": 0.91895676,
       "ratingCount": 41,
       "created": "2026-11-01T08:01:02.226796Z",
       "updated": "2026-12-11T16:46:26.395040Z",
@@ -773,7 +800,7 @@
         "高难",
         "plain"
       ],
-      "rating": 0.89492923,
+      "rating": 0.8956693,
       "ratingCount": 11,
       "created": "2026-11-28T06:06:38.538803Z",
       "updated": "2026-12-10T15:54:18.089256Z",
@@ -800,7 +827,7 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8541193,
+      "rating": 0.8605775,
       "ratingCount": 17,
       "created": "2026-11-21T19:31:14.926529Z",
       "updated": "2026-12-10T15:13:41.980902Z",
@@ -827,44 +854,11 @@
       "tags": [
         "plain"
       ],
-      "rating": 0.8863266,
+      "rating": 0.8771692,
       "ratingCount": 22,
       "created": "2026-09-11T13:39:42.884774Z",
       "updated": "2026-12-07T16:13:33.149472Z",
       "chartUpdated": "2026-09-11T13:39:42.884774Z",
-      "hidden": false
-    },
-    {
-      "id": 86524,
-      "name": "Inverted World",
-      "level": "Vertigo Lv.8",
-      "difficulty": 8.500002,
-      "charter": "TEC109",
-      "composer": "ARForest",
-      "illustrator": "Mechari（青鸟 Modified）",
-      "description": "本人上传\n392/1314，97.81%\n是可爱的低难综合谱哦\n双指低难谱面",
-      "ranked": false,
-      "reviewed": true,
-      "stable": false,
-      "stableRequest": false,
-      "illustration": "https://phira.5wyxi.com/files/7064c73c-5b03-402b-a7ad-57e20b0c8485",
-      "preview": "https://phira.5wyxi.com/files/015632b1-2303-46be-bf70-503a8c49f808",
-      "file": "https://phira.5wyxi.com/files/8ab1eb41-fe81-4cae-baca-469ad328d374",
-      "uploader": 4614205,
-      "tags": [
-        "DFC",
-        "乱",
-        "读谱",
-        "出张",
-        "爆发",
-        "切",
-        "plain"
-      ],
-      "rating": 0.88698924,
-      "ratingCount": 195,
-      "created": "2026-12-07T09:22:59.197787Z",
-      "updated": "2026-12-07T14:14:52.287069Z",
-      "chartUpdated": "2026-12-07T09:22:59.197787Z",
       "hidden": false
     }
   ]
